@@ -1,0 +1,11 @@
+test_changed_upstream (__main__.Recovery.test_changed_upstream) ... ok
+test_corrupt_part (__main__.Recovery.test_corrupt_part) ... ok
+test_inside_repo (__main__.Recovery.test_inside_repo) ... ok
+test_no_overwrite (__main__.Recovery.test_no_overwrite) ... ok
+test_repeat (__main__.Recovery.test_repeat) ... ok
+test_unavailable_source (__main__.Recovery.test_unavailable_source) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.019s
+
+OK

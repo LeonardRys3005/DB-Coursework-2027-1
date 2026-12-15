@@ -1,0 +1,15 @@
+{
+  "revision": "8971c9b5daad3e6edc8174ba326b36bbc73e3a08",
+  "mode": "selected_inputs",
+  "full_warehouse_rebuilt": false,
+  "sources": [
+    {
+      "id": "B5",
+      "status": "restored",
+      "path": "warehouse_ampliado/datos_crudos/B5/denue_09_csv.zip",
+      "bytes": 45439249,
+      "sha256": "ae608f30118f6313e9d537ea22918b2c9e9a3d3f19c2ddf5907f55dbb1642b19",
+      "md5": "e78bf537a5fb6d89d864ffa03b933ec1"
+    }
+  ]
+}

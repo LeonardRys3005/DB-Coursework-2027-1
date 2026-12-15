@@ -1,0 +1,18 @@
+# Partial 3 — verified deployment and reproduction
+
+15 December 2026. The [local execution record](../pruebas/parcial-3/estado.txt) confirms the precondition of 17 base tables, the addition of two views, restricted-role tests, public HTTP 200 and the matching registration. The application remains on the same public ngrok address, using the isolated database from P2, not the original project database. Two new containers run the P3 API and gateway. See [architecture](../arquitectura/parcial-3.svg).
+
+## Reproduction
+
+Use the pinned [TRAZEX base source](https://github.com/adamighti2/TRAZEX-Proyecto-P2/tree/61bbc9dea95e2bf45112f5d4dfecbe4cbd3098c5), the [P1 EER reinforcement](../sql/05_refuerzo_eer.sql), and the [exact P3 code](../../../codigo/parcial-3/LEEME.md). The latter is the historical pre-run README; actual outcomes are in this record. On an isolated PostgreSQL 16 database apply 01–04 in order and the P1 reinforcement, then the P3 [migration](../../../codigo/parcial-3/trazex/06_consultas_demo.sql). Use synthetic seed data only. Run [P3 tests](../../../codigo/parcial-3/trazex/pruebas_p3.sql) and [27 read-only SQL queries](../../../codigo/parcial-3/trazex/consultas_p3.sql) with psql `-X -v ON_ERROR_STOP=1`. Run the P3 Python app with the original image/dependencies and private environment variables for the restricted `trazex_app` role. Use the P3 gateway in front of it and an authorized tunnel to the gateway port 8081. Never expose PostgreSQL or use real data. The [Windows script](../../../codigo/parcial-3/CERRAR-P3.ps1) records the exact one-time upgrade procedure for the previously verified P2 containers; do not rerun it against the already upgraded environment. Its assumptions include P2 client ID 9 and no P3 record yet. The rollback script changes routing, not saved records.
+
+The public demo accepts only the fixed P3 tuple. It has already been inserted (ID 10); submitting it again shows duplicate rejection. Demonstrate the saved row and read-only reports without deleting or modifying evidence. A fresh isolated seeded database is needed to reproduce the first successful insert. No production or general-purpose registration is claimed.
+
+## Observed results
+
+- Public HTML HTTP 200; GET with tracking query string also works in local gateway tests. HTTP smoke test checked `/api/clientes`, `/api/expedientes`, `/api/requisitos` and rejected arbitrary writes before and after gateway alias switch.
+- Mobile screenshots confirm the new P3 UI, successful ID 10, list of five clients, one operation in progress with three outstanding mandatory requirements, and duplicate RFC rejection.
+- [Matching SELECT output](../pruebas/parcial-3/select-registro-p3.csv) confirms ID 10, RFC DEM261215P3A, name Cliente prueba P3, email p3@example.invalid. This is raw CSV, not a screenshot.
+- [Migration output](../pruebas/parcial-3/migracion-06.txt), [permission and report tests](../pruebas/parcial-3/pruebas-pg-p3.txt), [HTTP before](../pruebas/parcial-3/http-antes-intercambio.txt), [HTTP after](../pruebas/parcial-3/http-despues-intercambio.txt) and [27 query outputs](../pruebas/parcial-3/consultas-p3-postgres.txt). No errors in the supplied SQL output; all 27 numbered queries returned results, including empty sets where appropriate. No claim of every Practice 9–12 requirement or of concurrency verification.
+
+Availability remains dependent on the laptop and tunnel. No secrets are included. The API and gateway are limited academic demonstration components, not a production security audit. Python 3.12 and psycopg 3.2.9 are inherited from the earlier verified P2 image; the script reused that image. PostgreSQL 16 is the same P2 instance. Exact current patch versions were not independently queried in this run.

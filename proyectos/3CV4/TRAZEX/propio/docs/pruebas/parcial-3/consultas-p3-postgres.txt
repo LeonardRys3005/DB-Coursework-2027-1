@@ -1,0 +1,181 @@
+Pager usage is off.
+BEGIN
+SET
+01 Regimenes distintos en las politicas, por direccion y version
+ direccion | numero_version 
+-----------+----------------
+ IMP       |              1
+(1 row)
+
+02 Paises destino y estados de expedientes, orden doble
+ pais_destino |   estado   
+--------------+------------
+ MX           | EN_GESTION
+(1 row)
+
+03 Clientes de demostracion por patron RFC
+ id_cliente |     rfc      
+------------+--------------
+          1 | DEM260101A01
+          2 | DEM260101B02
+          3 | DEM260101C03
+          9 | DEM26121454C
+         10 | DEM261215P3A
+(5 rows)
+
+04 Partidas de valor unitario en intervalo
+ id_operacion | num_partida | valor_unitario 
+--------------+-------------+----------------
+            1 |           1 |       350.0000
+(1 row)
+
+05 Politicas publicadas sin fecha final, direccion admitida
+ id_politica | direccion 
+-------------+-----------
+           1 | IMP
+(1 row)
+
+06 Totales de partidas y valores por moneda
+ moneda | partidas |     total     
+--------+----------+---------------
+ USD    |        1 | 7000.00000000
+(1 row)
+
+07 Distribucion de cantidades y valores, nulos excluidos por agregados
+         avg         |   min    |   max    | con_fraccion | total 
+---------------------+----------+----------+--------------+-------
+ 20.0000000000000000 | 350.0000 | 350.0000 |            0 |     1
+(1 row)
+
+08 Operaciones agrupadas por estado
+   estado   | total 
+------------+-------
+ EN_GESTION |     1
+(1 row)
+
+09 Requisitos obligatorios por operacion
+ id_operacion | total 
+--------------+-------
+            1 |     3
+(1 row)
+
+10 Partidas por pais con suma positiva
+ pais_origen | cantidad 
+-------------+----------
+ CN          |  20.0000
+(1 row)
+
+11 Reunión interna de clientes y expedientes
+     rfc      |    folio     
+--------------+--------------
+ DEM260101A01 | TRX-DEMO-001
+(1 row)
+
+12 Reunión externa conserva clientes sin expediente
+     rfc      |    folio     
+--------------+--------------
+ DEM260101A01 | TRX-DEMO-001
+ DEM260101B02 | 
+ DEM260101C03 | 
+ DEM26121454C | 
+ DEM261215P3A | 
+(5 rows)
+
+13 Autorrelacion de empleados con supervisor, conserva ausencia de supervisor
+ numero_empleado | supervisor 
+-----------------+------------
+ E001            | 
+ E002            | 
+(2 rows)
+
+14 Reunión de expedientes, clientes, empleados y politicas
+    folio     |     rfc      | numero_empleado | direccion 
+--------------+--------------+-----------------+-----------
+ TRX-DEMO-001 | DEM260101A01 | E001            | IMP
+(1 row)
+
+15 Catalogo de paises de operaciones y partidas
+ pais 
+------
+ CN
+ MX
+(2 rows)
+
+16 Clientes activos sin expediente, diferencia de conjuntos
+ id_cliente 
+------------
+          2
+          3
+          9
+         10
+(4 rows)
+
+17 Clientes que tienen expediente en gestion
+     rfc      
+--------------
+ DEM260101A01
+(1 row)
+
+18 Partidas de valor unitario superior a algun valor de referencia real
+ id_operacion | num_partida 
+--------------+-------------
+            1 |           1
+(1 row)
+
+19 Partidas de valor unitario mayor o igual a todos los valores de su moneda USD
+ id_operacion | num_partida | valor_unitario 
+--------------+-------------+----------------
+            1 |           1 |       350.0000
+(1 row)
+
+20 Expedientes con al menos una partida, agregacion derivada
+    folio     | n 
+--------------+---
+ TRX-DEMO-001 | 1
+(1 row)
+
+21 Media del avance por estado de expediente
+   estado   |          avg           
+------------+------------------------
+ EN_GESTION | 0.00000000000000000000
+(1 row)
+
+22 Clientes con operaciones, EXISTS correlacionado
+     rfc      
+--------------
+ DEM260101A01
+(1 row)
+
+23 Clientes sin operaciones, NOT EXISTS correlacionado
+     rfc      
+--------------
+ DEM260101B02
+ DEM260101C03
+ DEM26121454C
+ DEM261215P3A
+(4 rows)
+
+24 Operaciones que tienen requisitos y satisfacen todos los obligatorios, doble NOT EXISTS
+ folio 
+-------
+(0 rows)
+
+25 Conteos de requisitos por expediente mediante CTE
+    folio     | requisitos 
+--------------+------------
+ TRX-DEMO-001 |          3
+(1 row)
+
+26 Ranking de avance documental con empates
+    folio     | avance_documental | rango 
+--------------+-------------------+-------
+ TRX-DEMO-001 |              0.00 |     1
+(1 row)
+
+27 Valor acumulado por moneda y expediente
+ id_operacion | num_partida | moneda |     valor     |   acumulado   
+--------------+-------------+--------+---------------+---------------
+            1 |           1 | USD    | 7000.00000000 | 7000.00000000
+(1 row)
+
+ROLLBACK

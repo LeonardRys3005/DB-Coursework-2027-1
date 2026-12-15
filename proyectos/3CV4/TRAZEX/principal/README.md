@@ -60,6 +60,10 @@ The last four images are rendered reports, not screenshots of RelaX. They do not
 
 [Two improvement proposals and acceptance criteria](docs/mejoras/propuestas-p2.md). They remain proposals for Partial 3; issue links and implementation evidence have not yet been created. Independent labels required for real deficit-alert validation have not been obtained.
 
+## Partial 3
+
+[Implementation, before/after results and reproduction](docs/mejoras/resultados-p3.md). The new code is included alongside the portfolio and uses the pinned updated warehouse source. The real historical B5 input was recovered and verified; [raw recovery JSON](docs/pruebas/parcial-3/recuperacion-b5.json). A subsequent [local file and SHA-256 verification screenshot](docs/img/parcial-3/01-recuperacion-b5.png) confirms the same size (45,439,249 bytes) and SHA-256 on 15 December 2026. The deficit-alert evaluation was executed on synthetic data: [terminal capture](docs/img/parcial-3/02-alertas.png) and [actual JSON](docs/pruebas/parcial-3/alertas-resultado.json). This is an auxiliary technical prototype; integration into the updated warehouse and scientific validation using independent real labels are incomplete. Full warehouse reconstruction and Water RelaX comparison have not been established. See the [exact source](../codigo/parcial-3/agua/recuperar_historico.py) and [alert evaluator](../codigo/parcial-3/agua/evaluacion_alertas.py). Video pending.
+
 ## Contributions and credits
 
 The original warehouse and manuscript are credited to their authors in the [reading summary](docs/articulos/lectura-original.md); data sources are SACMEX and Open-Meteo. The reused upstream SQL is distributed under the [MIT License](docs/articulos/LICENSE). The student's later work on the expanded warehouse is documented in the [TRAZEX repository](https://github.com/adamighti2/TRAZEX-Proyecto-P2/blob/61bbc9dea95e2bf45112f5d4dfecbe4cbd3098c5/aportaciones.md). ChatGPT (OpenAI) was used during project development and documentation.

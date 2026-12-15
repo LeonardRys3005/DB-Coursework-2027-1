@@ -1,0 +1,1 @@
+Browser test not executed: Chromium blocked localhost navigation (ERR_BLOCKED_BY_ADMINISTRATOR). HTTP integration tests and JavaScript syntax check passed separately. No browser screenshot claimed.

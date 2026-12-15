@@ -39,6 +39,22 @@ The current evidence for this period is linked to exact source revisions. The pu
 | [Backend connection report](propio/docs/img/parcial-2/03-backend-sgbd.png) · [Matching SELECT](propio/docs/img/parcial-2/04-select-registro.png) | [Selection](principal/docs/img/parcial-2/consulta-01.png) · [Projection](principal/docs/img/parcial-2/consulta-02.png) · [Join](principal/docs/img/parcial-2/consulta-03.png) |
 | [Actual deployment architecture](propio/docs/arquitectura/parcial-2.svg) · [Public application](https://quadrant-truck-unbiased.ngrok-free.dev/) | [Dimensional normalization](principal/docs/img/parcial-2/modelo-o-normalizacion.png) |
 
+## Partial 3
+
+| Project | Results |
+| --- | --- |
+| [TRAZEX](propio/README.md#partial-3) | Public P3 registration, direct SELECT, progress and documentary reports, duplicate rejection, 27 executed SQL queries. |
+| [Water consumption in Mexico City](principal/README.md#partial-3) | Real B5 recovery and synthetic technical alert evaluation. Real independent validation and warehouse integration of the second improvement remain incomplete. |
+
+[Architecture](propio/docs/arquitectura/parcial-3.svg) · [Exact code](codigo/parcial-3/LEEME.md) · [Water before/after results](principal/docs/mejoras/resultados-p3.md).
+
+| TRAZEX | Water |
+| --- | --- |
+| [Public entry](propio/docs/img/parcial-3/01-acceso-publico.png) · [Registration](propio/docs/img/parcial-3/02-registro.png) · [Clients](propio/docs/img/parcial-3/03-clientes.png) | [B5 recovery JSON](principal/docs/pruebas/parcial-3/recuperacion-b5.json) · [Recovered file and SHA-256](principal/docs/img/parcial-3/01-recuperacion-b5.png) |
+| [Expeditions](propio/docs/img/parcial-3/04-expedientes.png) · [Documents](propio/docs/img/parcial-3/05-control-documental.png) · [Duplicate rejection](propio/docs/img/parcial-3/06-rfc-duplicado.png) | [Synthetic alert evaluation](principal/docs/img/parcial-3/02-alertas.png) |
+
+Video of both projects: pending. The PR is not yet opened. The public demo is temporary and depends on the running laptop and tunnel. The limitations from P2 remain documented.
+
 ## Contributions and credits
 
 Individual coursework. ChatGPT (OpenAI) was used during project development and documentation. See [contributions](https://github.com/adamighti2/TRAZEX-Proyecto-P2/blob/61bbc9dea95e2bf45112f5d4dfecbe4cbd3098c5/aportaciones.md). The models are revised reconstructions, and the original Water project is credited in its project sheet.

@@ -69,6 +69,21 @@ The [verified model](docs/modelos/relacional.svg), [base schema](https://github.
 - [Relational algebra](https://github.com/adamighti2/TRAZEX-Proyecto-P2/blob/61bbc9dea95e2bf45112f5d4dfecbe4cbd3098c5/practica6-8/algebra.md), [RelaX group](https://github.com/adamighti2/TRAZEX-Proyecto-P2/blob/61bbc9dea95e2bf45112f5d4dfecbe4cbd3098c5/practica6-8/relax/grupo.txt), [SQL queries](https://github.com/adamighti2/TRAZEX-Proyecto-P2/tree/61bbc9dea95e2bf45112f5d4dfecbe4cbd3098c5/practica6-8/consultas), [RelaX evidence](https://github.com/adamighti2/TRAZEX-Proyecto-P2/tree/61bbc9dea95e2bf45112f5d4dfecbe4cbd3098c5/practica6-8/evidencias/relax) and [recorded comparison](https://github.com/adamighti2/TRAZEX-Proyecto-P2/blob/61bbc9dea95e2bf45112f5d4dfecbe4cbd3098c5/practica6-8/evidencias/relax/comparacion.txt): all 16 historical comparisons were reported successful. These are previous execution records, not a new run of the current demo.
 - [Containerized reproduction](https://github.com/adamighti2/TRAZEX-Proyecto-P2/tree/61bbc9dea95e2bf45112f5d4dfecbe4cbd3098c5/practica6-8), [historical CI run](https://github.com/adamighti2/TRAZEX-Proyecto-P2/actions/runs/47041822370) at commit `77426a93fea1f8dd19f62f8f73b24042b70798c8` and [previous presentation](https://github.com/adamighti2/TRAZEX-Proyecto-P2/blob/61bbc9dea95e2bf45112f5d4dfecbe4cbd3098c5/presentacion.html).
 
+## Partial 3
+
+[Public P3 application](https://quadrant-truck-unbiased.ngrok-free.dev/) verified 15 December 2026. The registration, client list and two new reports are served by the updated Python API; the database uses the existing PostgreSQL schema and two new reporting views. The same ngrok endpoint routes to the new protected gateway. The 17-table design is preserved; the migration creates views and changes view permissions only, so no revised EER or relational diagram is introduced. [Updated deployment architecture](docs/arquitectura/parcial-3.svg) · [Reproduction and observed results](docs/despliegue/parcial-3.md) · [Exact P3 source and original verification scripts](../codigo/parcial-3/LEEME.md).
+
+| Evidence | Observation |
+| --- | --- |
+| [Public entry](docs/img/parcial-3/01-acceso-publico.png) | P3 page from mobile browser |
+| [Successful registration](docs/img/parcial-3/02-registro.png) | ID 10, RFC DEM261215P3A |
+| [Clients](docs/img/parcial-3/03-clientes.png) | Five saved synthetic records |
+| [Expeditions](docs/img/parcial-3/04-expedientes.png) | One operation, three mandatory requirements, zero satisfied |
+| [Documentary report](docs/img/parcial-3/05-control-documental.png) | Three required document types |
+| [Duplicate validation](docs/img/parcial-3/06-rfc-duplicado.png) | RFC duplicate rejected |
+
+[Matching SELECT CSV](docs/pruebas/parcial-3/select-registro-p3.csv) confirms the saved row. [27 SQL queries](../codigo/parcial-3/trazex/consultas_p3.sql) and [real outputs](docs/pruebas/parcial-3/consultas-p3-postgres.txt) cover selections, aggregates, joins, sets, subqueries, CTEs and window functions. This evidence does not establish the entire integrated Practice 9–12 block. The demo only accepts one predefined fictional tuple; since it is already saved, repeating it demonstrates uniqueness rather than a new successful registration. The video is pending.
+
 ## Contributions and credits
 
 Esparza Ramón Fernando Adán — individual project. See [documented contributions](https://github.com/adamighti2/TRAZEX-Proyecto-P2/blob/61bbc9dea95e2bf45112f5d4dfecbe4cbd3098c5/aportaciones.md). ChatGPT (OpenAI) was used during project development and documentation. Diagram sources are revised reconstructions, not historical October submissions.
