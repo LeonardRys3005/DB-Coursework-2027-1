@@ -1,0 +1,5 @@
+GitHub user: adamighti2
+Origin: https://github.com/adamighti2/Data_Warehouse_IJCOPI.git
+HEAD: 8971c9b5daad3e6edc8174ba326b36bbc73e3a08
+Sparse checkout, partial clone of exact fork revision; not full warehouse checkout.
+Manuscript Git blob: 9053334f43ebd43aec53c990c46059b02929d545

@@ -1,0 +1,41 @@
+Comparison: archived historical CSVs vs 2026-12-14 SQL snapshot reproduction.
+Archive SHA-256: 5199458c2b814152548473019692cde85b8ee6c92bcbff3b8225419b386831e0
+Historical text normalization: CP850 bytes decoded as UTF-8 when valid; no file rewritten.
+
+09_sequia_zm.csv
+Historical member: EXPOSICION_TRAZEX_8DIC/RESPALDO/Resultados_Agua/09_sequia_zm.csv
+Historical SHA-256: 0077c6dda0b30f83e42fef21f0b6fc1ffdb4008e7f86e35617d801b80ce2197f
+Reproduced SHA-256: 94829abf8bef62410cdc69942f7f1e2d953b19b9cce7faf5b055048d92c30365
+Rows historical/reproduced: 27531 27531
+Headers and widths match: True
+Raw matching rows: 27531
+Matching rows after repair: 27531
+Unmatched rows after repair (historical/reproduced): 0 0
+Distinct reproduced rows: 27531
+Result: PASS
+
+10_calidad_zm.csv
+Historical member: EXPOSICION_TRAZEX_8DIC/RESPALDO/Resultados_Agua/10_calidad_zm.csv
+Historical SHA-256: 0468ac79c4d1c8493076da5d7dcaccadd8da9c87784b2ad49b10aba5bdc41794
+Reproduced SHA-256: 6fe78b46dede4bf63d69078f1836f62180f5d2744a2a638e7ac94b20d0e28d9e
+Rows historical/reproduced: 133 133
+Headers and widths match: True
+Raw matching rows: 54
+Matching rows after repair: 133
+Unmatched rows after repair (historical/reproduced): 0 0
+Distinct reproduced rows: 133
+Result: PASS
+
+14_vecinos_municipio.csv
+Historical member: EXPOSICION_TRAZEX_8DIC/RESPALDO/Resultados_Agua/14_vecinos_municipio.csv
+Historical SHA-256: 67c292a5b6d71c32b2705c962ee6736b1fb10c2b9dd5d8c58eeebbbd3f66abd9
+Reproduced SHA-256: 024c0c92494374b10fe56fd5afb40f46bc007559e6df3080d466fed52c33c65f
+Rows historical/reproduced: 326 326
+Headers and widths match: True
+Raw matching rows: 0
+Matching rows after repair: 326
+Unmatched rows after repair (historical/reproduced): 0 0
+Distinct reproduced rows: 326
+Result: PASS
+
+Overall: PASS
