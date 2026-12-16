@@ -1,0 +1,12 @@
+test_expedientes (__main__.HTTP.test_expedientes) ... ok
+test_register_and_duplicate (__main__.HTTP.test_register_and_duplicate) ... ok
+test_reject_arbitrary (__main__.HTTP.test_reject_arbitrary) ... ok
+test_requisitos (__main__.HTTP.test_requisitos) ... ok
+test_root (__main__.HTTP.test_root) ... ok
+test_tracking (__main__.HTTP.test_tracking) ... ok
+test_unknown (__main__.HTTP.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.042s
+
+OK

@@ -1,0 +1,21 @@
+﻿Actual execution: 2026-12-14T11:35:22.0013834-06:00
+No existing repository or database will be modified. Water existing database, if present, queried read-only.
+TRAZEX source verified: 61bbc9dea95e2bf45112f5d4dfecbe4cbd3098c5
+TRAZEX PostgreSQL: PASS (base tests, P1 reinforcement and 7 cases, regression).
+GET OK: 3 synthetic clients
+Forbidden demo payload rejected: HTTP 400
+Rendered evidence: 03-backend-sgbd.png (from report, not terminal screenshot)
+Existing Water query unavailable: Existing water container not running
+09_sequia_zm actual rows=27531; reference=27531
+Rendered evidence: consulta-01.png (from report, not terminal screenshot)
+10_calidad_zm actual rows=133; reference=133
+Rendered evidence: consulta-02.png (from report, not terminal screenshot)
+14_vecinos_municipio actual rows=326; reference=326
+Rendered evidence: consulta-03.png (from report, not terminal screenshot)
+Water query mode: Reproduction using the six-table historical snapshot in practica6-8/agua-datos/agua-datos.zip; NOT a new full warehouse load.
+Updated Water clone: 8971c9b5daad3e6edc8174ba326b36bbc73e3a08; Sparse checkout, partial clone of exact fork revision; not full warehouse checkout.
+Captured: 01-articulo-actualizado.png (dw_agua_IJCOPI_v3_grafo - Word)
+Captured: clon-adamighti2.png (Data_Warehouse_IJCOPI-P2 - Explorador de archivos)
+Rendered evidence: modelo-o-normalizacion.png (from report, not terminal screenshot)
+Public demonstration incomplete: No public tunnel URL received
+Demo stopped; no public endpoint verified.

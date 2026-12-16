@@ -1,0 +1,11 @@
+Docker: 29.8.0
+DB image: sha256:13f151d1b726b0a744b0e1e3fb6c9a3c389c3fadf78f3a9b5649f9bb8e60c4f6
+Web image: sha256:c23a67ca19621acfa2c2fba288ad92b9c82a51a65a8d738974d4e7b0963eb75b
+Network: p2demo-a279bdb870-net
+No host ports published.
+Python: 3.12.16
+psycopg: 3.2.9
+DB host: db
+Database / role / version: ('trazex', 'trazex_app', '16.15 (Debian 16.15-1.pgdg13+2)')
+Client count: 3
+Backend uses server-side environment variables; no password printed.

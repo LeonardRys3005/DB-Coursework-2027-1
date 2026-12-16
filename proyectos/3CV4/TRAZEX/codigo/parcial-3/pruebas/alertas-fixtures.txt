@@ -1,0 +1,13 @@
+test_ap_ties (__main__.Alerts.test_ap_ties) ... ok
+test_equal_budget (__main__.Alerts.test_equal_budget) ... ok
+test_invalid_unknown (__main__.Alerts.test_invalid_unknown) ... ok
+test_leakage (__main__.Alerts.test_leakage) ... ok
+test_mixed_origin (__main__.Alerts.test_mixed_origin) ... ok
+test_null_confirmed (__main__.Alerts.test_null_confirmed) ... ok
+test_same_source (__main__.Alerts.test_same_source) ... ok
+test_zero_missing (__main__.Alerts.test_zero_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.072s
+
+OK

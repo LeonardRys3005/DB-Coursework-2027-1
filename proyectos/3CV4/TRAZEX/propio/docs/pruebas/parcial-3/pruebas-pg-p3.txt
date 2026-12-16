@@ -1,0 +1,30 @@
+BEGIN
+SET
+    rol     |  base  
+------------+--------
+ trazex_app | trazex
+(1 row)
+
+ id_cliente |     rfc      |        razon_social        |        correo         
+------------+--------------+----------------------------+-----------------------
+          1 | DEM260101A01 | Cliente demostración Alfa  | alfa@example.invalid
+          2 | DEM260101B02 | Cliente demostración Beta  | beta@example.invalid
+          3 | DEM260101C03 | Cliente demostración Gamma | gamma@example.invalid
+          9 | DEM26121454C | Cliente prueba P2          | p2@example.invalid
+(4 rows)
+
+ id_operacion |    folio     |   estado   | obligatorios | satisfechos | avance_documental 
+--------------+--------------+------------+--------------+-------------+-------------------
+            1 | TRX-DEMO-001 | EN_GESTION |            3 |           0 |              0.00
+(1 row)
+
+    folio     | codigo |      nombre       | obligatorio | cantidad_minima | validos | satisfecho 
+--------------+--------+-------------------+-------------+-----------------+---------+------------
+ TRX-DEMO-001 | EMP    | Lista de empaque  | t           |               1 |       0 | f
+ TRX-DEMO-001 | FAC    | Factura comercial | t           |               1 |       0 | f
+ TRX-DEMO-001 | PED    | Pedimento         | t           |               1 |       0 | f
+(3 rows)
+
+DO
+ROLLBACK
+psql:/tmp/p3-ejecutar.sql:14: NOTICE:  P3: reporte documental y permisos correctos

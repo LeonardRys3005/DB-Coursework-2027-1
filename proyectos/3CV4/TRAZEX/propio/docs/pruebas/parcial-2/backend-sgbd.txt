@@ -1,0 +1,6 @@
+Python: 3.12.16
+psycopg: 3.2.9
+DB host: db
+Database / role / version: ('trazex', 'trazex_app', '16.15 (Debian 16.15-1.pgdg13+2)')
+Client count: 3
+Backend uses server-side environment variables; no password printed.

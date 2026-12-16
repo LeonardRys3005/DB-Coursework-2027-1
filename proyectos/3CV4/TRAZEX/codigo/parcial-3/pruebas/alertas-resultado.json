@@ -1,0 +1,68 @@
+{
+  "mode": "sintetico",
+  "scientific_validation_established": false,
+  "grain": "territory-period",
+  "adjustment_rows": 24,
+  "test_rows": 40,
+  "eligible_rows": 34,
+  "eligible_fraction": 0.85,
+  "label_coverage": 0.925,
+  "meter_coverage": 0.72,
+  "status_counts": {
+    "cero_observado": 2,
+    "deficit": 13,
+    "exceso": 21,
+    "sin_medicion_utilizable": 4
+  },
+  "positive_labels": 3,
+  "budget": 6,
+  "before": {
+    "alerts": 6,
+    "tp": 2,
+    "precision": 0.3333333333333333,
+    "recall": 0.6666666666666666,
+    "ap": 0.37142857142857144
+  },
+  "after": {
+    "alerts": 6,
+    "tp": 3,
+    "precision": 0.5,
+    "recall": 1.0,
+    "ap": 1.0
+  },
+  "bootstrap_95_descriptive": {
+    "baseline": {
+      "precision": [
+        0.0,
+        0.6666666666666666
+      ],
+      "recall": [
+        0.0,
+        1.0
+      ],
+      "ap": [
+        0.08333333333333333,
+        0.9047619047619047
+      ]
+    },
+    "deficit": {
+      "precision": [
+        0.0,
+        1.0
+      ],
+      "recall": [
+        1.0,
+        1.0
+      ],
+      "ap": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "uncertainty_note": "300 territorial cluster resamples, descriptive; does not establish real-world performance.",
+  "input_sha256": {
+    "mediciones-sinteticas.csv": "2c5fed1389ab9db0aeabf8bcf12ae21e0426f87d95bfcba3f5e896c70a5f6631",
+    "incidentes-sinteticos.csv": "d364085e5abeb5e2cd32f8049bf6aad85a35fac6ce5572a04588950263da7e43"
+  }
+}

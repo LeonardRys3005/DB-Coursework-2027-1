@@ -1,0 +1,24 @@
+﻿Execution: 2026-12-15T15:58:13.1670876-06:00
+Only isolated P2 demo may be updated; no original database, volumes or ngrok token accessed for publication. No Git push.
+Existing P2 isolated environment found. Reusing its local image.
+Captured real terminal: agua-mejora-02-alertas.png
+Alert evaluation executed on synthetic inputs; no real independent labels.
+Capture omitted (agua-mejora-01-recuperacion.png): terminal not foreground
+B5 real bytes restored and verified; no full warehouse reconstruction.
+Applying two read-only views to the isolated demo. Original P2 tables and records retained.
+/ 200 P3 HTML
+/?utm_source=test 200 P3 HTML
+/api/clientes 200 4 rows
+/api/expedientes 200 1 rows
+/api/requisitos 200 3 rows
+Allowlist and invalid write verified. No valid record submitted.
+/ 200 P3 HTML
+/?utm_source=test 200 P3 HTML
+/api/clientes 200 4 rows
+/api/expedientes 200 1 rows
+/api/requisitos 200 3 rows
+Allowlist and invalid write verified. No valid record submitted.
+Public P3 HTML returned HTTP 200 from Windows.
+P3 registration verified by SELECT: ID 10, RFC DEM261215P3A. Mobile origin requires screenshots.
+27 read-only SQL queries executed (if no SQL error above). Not the whole integrated Practice 9-12.
+P3 remains online using original ngrok tunnel; keep laptop, Docker and ngrok running.
