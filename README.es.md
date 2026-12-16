@@ -52,8 +52,8 @@ Los equipos están ordenados por grupo. Abre un equipo para ver lo que entregó 
 <p align="center">
   <img src="https://img.shields.io/badge/31%20equipos-6F1D46?style=for-the-badge" alt="31 equipos" loading="lazy">
   <img src="https://img.shields.io/badge/69%20estudiantes-116466?style=for-the-badge" alt="69 estudiantes" loading="lazy">
-  <img src="https://img.shields.io/badge/886%20capturas-B42339?style=for-the-badge" alt="886 capturas" loading="lazy">
-  <img src="https://img.shields.io/badge/94%20pull%20requests-4B5563?style=for-the-badge" alt="94 pull requests" loading="lazy">
+  <img src="https://img.shields.io/badge/908%20capturas-B42339?style=for-the-badge" alt="908 capturas" loading="lazy">
+  <img src="https://img.shields.io/badge/97%20pull%20requests-4B5563?style=for-the-badge" alt="97 pull requests" loading="lazy">
 </p>
 
 ### Grupo 3BV1
@@ -2275,6 +2275,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/77"><img src="https://img.shields.io/badge/PR%20%2377-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #77" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/80"><img src="https://img.shields.io/badge/PR%20%2380-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #80" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/109"><img src="https://img.shields.io/badge/PR%20%23109-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #109" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/116"><img src="https://img.shields.io/badge/PR%20%23116-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #116" loading="lazy"></a>
 </p>
 
 #### Parcial 1 · Modelos y artículo asignado
@@ -3040,7 +3041,7 @@ A browser-based observatory that compares earthquake sequences across four North
 </details>
 
 <details>
-<summary><b>Danonnninoooo / Zuzuuuu2729</b> · Semanal Autos · Sismos de México · <i>32 capturas</i></summary>
+<summary><b>Danonnninoooo / Zuzuuuu2729</b> · Semanal Autos · Sismos de México · <i>34 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Danonnninoooo"><img src="https://img.shields.io/badge/Danonnninoooo-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Danonnninoooo" loading="lazy"></a>
@@ -3052,6 +3053,7 @@ A browser-based observatory that compares earthquake sequences across four North
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/88"><img src="https://img.shields.io/badge/PR%20%2388-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #88" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/105"><img src="https://img.shields.io/badge/PR%20%23105-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #105" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/110"><img src="https://img.shields.io/badge/PR%20%23110-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #110" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/113"><img src="https://img.shields.io/badge/PR%20%23113-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #113" loading="lazy"></a>
 </p>
 
 #### Parcial 1 · Modelos y artículo asignado
@@ -3063,9 +3065,9 @@ A browser-based observatory that compares earthquake sequences across four North
 
 **Semanal Autos · 4 capturas**
 
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/01-er.png" alt="ER original de la renta semanal" width="400" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/02-eer.png" alt="EER de la práctica 2" width="400" loading="lazy"> |
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/01-er.svg" alt="ER clásico corregido de la renta semanal" width="400" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/02-eer.svg" alt="EER corregido con especialización de EMPLEADO" width="400" loading="lazy"> |
 | --- | --- |
-| ER original de la renta semanal | EER de la práctica 2 |
+| ER clásico corregido de la renta semanal | EER corregido con especialización de EMPLEADO |
 
 | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/03-relacional.png" alt="Modelo relacional del primer parcial" width="400" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/04-landing-publica.jpg" alt="Página de presentación en GitHub Pages" width="400" loading="lazy"> |
 | --- | --- |
@@ -3082,6 +3084,15 @@ A browser-based observatory that compares earthquake sequences across four North
 | Carpeta local de la descarga parcial de revisión | DDL de las cuatro dimensiones y la tabla de hechos |
 
 [Presentación del primer parcial](https://github.com/Danonnninoooo/practica-1-bases-de-datos/blob/561333f96fb610c0465d79973fed89e3e1a94e6b/exposicion/presentacion-del-proyecto.pdf) · [Fichas de lectura](https://github.com/Danonnninoooo/practica-1-bases-de-datos/blob/561333f96fb610c0465d79973fed89e3e1a94e6b/exposicion/fichas-articulos.md) · [Código de la portada actualizada](https://github.com/Danonnninoooo/practica-1-bases-de-datos/blob/0b43d2bb0ecef13d06dfe750626e1ce5e6f8c9bb/index.html)
+
+##### Más evidencia del equipo
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/01-er.png" width="400" alt="Er" loading="lazy"><br><sub>Er</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/02-eer.png" width="400" alt="Eer" loading="lazy"><br><sub>Eer</sub></td>
+</tr>
+</table>
 
 #### Parcial 2 · Aplicación pública y álgebra relacional
 
@@ -3518,11 +3529,12 @@ A star-schema data warehouse of Mexico City water consumption and weather data i
 </details>
 
 <details>
-<summary><b>adamighti2</b> · TRAZEX · customs operation files · Mexico City water consumption data warehouse (Data_Warehouse_static) · <i>8 capturas</i></summary>
+<summary><b>adamighti2</b> · TRAZEX · customs operation files · Mexico City water consumption data warehouse (Data_Warehouse_static) · <i>28 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/adamighti2"><img src="https://img.shields.io/badge/adamighti2-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="adamighti2" loading="lazy"></a>
   <a href="proyectos/3CV4/TRAZEX/README.md"><img src="https://img.shields.io/badge/Portafolio%20del%20equipo-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/112"><img src="https://img.shields.io/badge/PR%20%23112-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #112" loading="lazy"></a>
 </p>
 
 #### Parcial 1 · Modelos y artículo asignado
@@ -3546,19 +3558,45 @@ A star-schema data warehouse of Mexico City water consumption and weather data i
 #### Proyecto propio · TRAZEX · customs operation files
 
 <p>
-  <a href="proyectos/3CV4/TRAZEX/propio/README.md"><img src="https://img.shields.io/badge/P%C3%A1gina%20del%20proyecto-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+  <a href="proyectos/3CV4/TRAZEX/propio/README.md#partial-2"><img src="https://img.shields.io/badge/P%C3%A1gina%20del%20proyecto-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
   <a href="https://github.com/adamighti2/TRAZEX-Proyecto-P2/tree/61bbc9dea95e2bf45112f5d4dfecbe4cbd3098c5"><img src="https://img.shields.io/badge/C%C3%B3digo%20fuente%20en%20la%20revisi%C3%B3n-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Código fuente en la revisión" loading="lazy"></a>
 </p>
 
-_El equipo no entregó capturas en este parcial._
+<table>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-2/01-app-publica.jpg" width="400" alt="App publica" loading="lazy"><br><sub>App publica</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-2/02-registro-publico.jpg" width="400" alt="Registro publico" loading="lazy"><br><sub>Registro publico</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-2/03-backend-sgbd.png" width="400" alt="Backend sgbd" loading="lazy"><br><sub>Backend sgbd</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-2/04-select-registro.png" width="400" alt="Select registro" loading="lazy"><br><sub>Select registro</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-2/05-ngrok-activo.png" width="400" alt="Ngrok activo" loading="lazy"><br><sub>Ngrok activo</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-2/06-origen-v3.png" width="400" alt="Origen v3" loading="lazy"><br><sub>Origen v3</sub></td>
+</tr>
+</table>
 
 #### Proyecto asignado · Mexico City water consumption data warehouse (Data_Warehouse_static)
 
 <p>
-  <a href="proyectos/3CV4/TRAZEX/principal/README.md"><img src="https://img.shields.io/badge/P%C3%A1gina%20del%20proyecto-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+  <a href="proyectos/3CV4/TRAZEX/principal/README.md#partial-2"><img src="https://img.shields.io/badge/P%C3%A1gina%20del%20proyecto-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
 </p>
 
-_El equipo no entregó capturas en este parcial._
+<table>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-2/01-articulo-actualizado.png" width="400" alt="Articulo actualizado" loading="lazy"><br><sub>Articulo actualizado</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-2/02-clon-adamighti2.png" width="400" alt="Clon adamighti2" loading="lazy"><br><sub>Clon adamighti2</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-2/consulta-01.png" width="400" alt="Consulta 01" loading="lazy"><br><sub>Consulta 01</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-2/consulta-02.png" width="400" alt="Consulta 02" loading="lazy"><br><sub>Consulta 02</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-2/consulta-03.png" width="400" alt="Consulta 03" loading="lazy"><br><sub>Consulta 03</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-2/modelo-o-normalizacion.png" width="400" alt="Modelo o normalizacion" loading="lazy"><br><sub>Modelo o normalizacion</sub></td>
+</tr>
+</table>
 
 #### Parcial 3 · Aplicación terminada y mejoras
 
@@ -3567,20 +3605,38 @@ _El equipo no entregó capturas en este parcial._
 Sistema para organizar expedientes de operaciones aduanales de una agencia de comercio exterior: clientes, empleados, operaciones, requisitos, documentos versionados, embarques e incidencias. El alumno entregó los modelos ER, EER y relacional, una migración de integridad en PostgreSQL 16 con pruebas aprobadas y una landing pública. Solo entregó el Parcial 1.
 
 <p>
-  <a href="proyectos/3CV4/TRAZEX/propio/README.md"><img src="https://img.shields.io/badge/P%C3%A1gina%20del%20proyecto-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+  <a href="proyectos/3CV4/TRAZEX/propio/README.md#partial-3"><img src="https://img.shields.io/badge/P%C3%A1gina%20del%20proyecto-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
 </p>
 
-_El equipo no entregó capturas en este parcial._
+<table>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-3/01-acceso-publico.png" width="400" alt="Acceso publico" loading="lazy"><br><sub>Acceso publico</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-3/02-registro.png" width="400" alt="Registro" loading="lazy"><br><sub>Registro</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-3/03-clientes.png" width="400" alt="Clientes" loading="lazy"><br><sub>Clientes</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-3/04-expedientes.png" width="400" alt="Expedientes" loading="lazy"><br><sub>Expedientes</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-3/05-control-documental.png" width="400" alt="Control documental" loading="lazy"><br><sub>Control documental</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-3/06-rfc-duplicado.png" width="400" alt="Rfc duplicado" loading="lazy"><br><sub>Rfc duplicado</sub></td>
+</tr>
+</table>
 
 #### Proyecto asignado · Mexico City water consumption data warehouse (Data_Warehouse_static)
 
 Almacén de consumo de agua del artículo de ICOKG 2026, en su revisión archivada. El alumno documentó el manuscrito original, la revisión congelada del repositorio, la carpeta descargada y el esquema SQL original.
 
 <p>
-  <a href="proyectos/3CV4/TRAZEX/principal/README.md"><img src="https://img.shields.io/badge/P%C3%A1gina%20del%20proyecto-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+  <a href="proyectos/3CV4/TRAZEX/principal/README.md#partial-3"><img src="https://img.shields.io/badge/P%C3%A1gina%20del%20proyecto-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
 </p>
 
-_El equipo no entregó capturas en este parcial._
+<table>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-3/01-recuperacion-b5.png" width="400" alt="Recuperacion b5" loading="lazy"><br><sub>Recuperacion b5</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-3/02-alertas.png" width="400" alt="Alertas" loading="lazy"><br><sub>Alertas</sub></td>
+</tr>
+</table>
 
 </details>
 

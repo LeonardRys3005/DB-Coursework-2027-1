@@ -24,7 +24,7 @@ Semester 2027-1 | Group 3CV4 | IPN - ESCOM
 - Team repository management.
 - Collaboration in the preparation of audiovisual material.
 
-### Carlos Rivera Martínez
+### Carlos Rivera Martínez(13carlosrm-glitch)
 
 - Participation in database coursework and practical activities.
 - Collaboration in ER, EER and relational modeling.

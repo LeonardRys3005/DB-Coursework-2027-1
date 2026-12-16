@@ -1,0 +1,10 @@
+¿Qué severidad de sequía se registró por municipio y fecha?
+π s.cve_mun,t.fecha,c.severidad (σ m.en_zm_ciudad_mexico=true (((s ⋈ s.id_tiempo=t.id_tiempo t) ⋈ s.id_categoria=c.id_categoria c) ⋈ s.cve_mun=m.cve_mun m))
+Total: 27531 filas. Primeras tres: [('09002', datetime.date(2003, 1, 31), 0), ('09003', datetime.date(2003, 1, 31), 0), ('09004', datetime.date(2003, 1, 31), 0)]
+¿Qué sitios de calidad del agua tienen latitud conocida?
+π s.id_sitio,s.clave_sitio,s.tipo_agua,s.nombre,s.municipio,s.latitud,s.longitud,s.periodo,s.semaforo,s.contaminantes (σ m.en_zm_ciudad_mexico=true ∧ s.latitud IS NOT NULL (s ⋈ s.cve_mun=m.cve_mun m))
+Total: 133 filas. Primeras tres: [(884, 'DLHID1437', 'subterranea', 'POZO EL REFUGIO', 'ATOTONILCO DE TULA', Decimal('20.008750'), Decimal('-99.189620'), '2012-2025', 'ROJO', 'CF, PB, CONDUC, DT,'), (888, 'DLHID1460M1', 'subterranea', 'POZO BOXFI', 'ATOTONILCO DE TULA', Decimal('20.001830'), Decimal('-99.217639'), '2012-2025', 'AMARILLO', 'DT, FE,'), (1580, 'OCAVM0016RNL21', 'subterranea', 'POZO 4200 RANCHO SAN MATEO (SAN MARTÍN DE LAS PIRÁMIDES)', 'SAN MARTIN DE LAS PIRAMIDES', Decimal('19.664394'), Decimal('-98.820064'), '2012-2025', 'VERDE', None)]
+¿Qué municipios comparten frontera?
+π v.cve_mun,m.nom_mun,m.nom_ent,v.cve_vecino,n.nom_mun→vecino,n.nom_ent→entidad_vecino,v.frontera_km ((v ⋈ v.cve_mun=m.cve_mun m) ⋈ v.cve_vecino=n.cve_mun n)
+Total: 326 filas. Primeras tres: [('09002', 'Azcapotzalco', 'Ciudad de México', '09005', 'Gustavo A. Madero', 'Ciudad de México', Decimal('4.44')), ('09002', 'Azcapotzalco', 'Ciudad de México', '09015', 'Cuauhtémoc', 'Ciudad de México', Decimal('2.701')), ('09002', 'Azcapotzalco', 'Ciudad de México', '09016', 'Miguel Hidalgo', 'Ciudad de México', Decimal('5.732'))]
+Las tres consultas de Agua coinciden en conteo con la ejecución anterior.

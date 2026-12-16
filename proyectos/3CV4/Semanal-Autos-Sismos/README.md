@@ -36,9 +36,9 @@
 
 **Semanal Autos · 4 capturas**
 
-| [![ER original de la renta semanal](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png) | [![EER de la práctica 2](propio/docs/img/parcial-1/02-eer.png)](propio/docs/img/parcial-1/02-eer.png) |
+| [![ER clásico corregido de la renta semanal](propio/docs/img/parcial-1/01-er.svg)](propio/docs/img/parcial-1/01-er.svg) | [![EER corregido con especialización de EMPLEADO](propio/docs/img/parcial-1/02-eer.svg)](propio/docs/img/parcial-1/02-eer.svg) |
 | --- | --- |
-| ER original de la renta semanal | EER de la práctica 2 |
+| ER clásico corregido de la renta semanal | EER corregido con especialización de EMPLEADO |
 
 | [![Modelo relacional del primer parcial](propio/docs/img/parcial-1/03-relacional.png)](propio/docs/img/parcial-1/03-relacional.png) | [![Página de presentación en GitHub Pages](propio/docs/img/parcial-1/04-landing-publica.jpg)](propio/docs/img/parcial-1/04-landing-publica.jpg) |
 | --- | --- |
