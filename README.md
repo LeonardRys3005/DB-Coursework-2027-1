@@ -1,63 +1,101 @@
-# Portafolio · Bases de Datos 2027-1 · Grupo GRUPO · Equipo EQUIPO
+# Database projects · Despacho IT
 
-> Reemplaza `GRUPO`, `EQUIPO`, `USUARIO`, `REPO` y los `[COMPLETAR]`. Convención de enlaces: `{R}` = `https://github.com/USUARIO/REPO/blob/v1.0-final` (etiqueta que contiene el código y los scripts SQL exactos de esta entrega).
+Semester 2027-1 · 3CV2 · IPN · ESCOM
 
-## Equipo y aportaciones
+<p align="center">
+  <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
+  <a href="#partial-2"><img alt="See Partial 2" src="https://img.shields.io/badge/Partial%202-6F1D46?style=for-the-badge"></a>
+  <a href="#partial-3"><img alt="See Partial 3" src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge"></a>
+</p>
 
-| Integrante | Boleta | Aportaciones |
-|---|---|---|
-| [COMPLETAR nombre] | [COMPLETAR] | Todo el trabajo del equipo (equipo de una persona): diseño ER/EER, modelo relacional y DDL, datos sintéticos, aplicación web, pruebas, despliegue, lectura y mejoras del almacén asignado. |
+Format reference · [Android coursework repository](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1) · [Android project README example](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/blob/main/plantillas/README_PROYECTO.md)
 
-## Proyectos
+| Team member | GitHub | Contribution |
+| --- | --- | --- |
+| Leonardo Joel Reyes González | [@LeonardRys3005](https://github.com/LeonardRys3005) | Both projects, Partials 1–3 (see each project README) |
+| Leonardo Gonzalez Tosqui | Worked through [@LeonardRys3005](https://github.com/LeonardRys3005) | Research and writing of the project documents |
 
-| | Proyecto propio | Proyecto asignado |
-|---|---|---|
-| Tema | Gestión de asuntos de un despacho jurídico civil/familiar de la CDMX (PostgreSQL 16) | Almacén de datos de consumo de agua de la CDMX (esquema en estrella) |
-| Ficha | [ficha-proyecto-propio.md](ficha-proyecto-propio.md) | [ficha-proyecto-asignado.md](ficha-proyecto-asignado.md) |
-| Código | `{R}/` (este repositorio) | Fork de `gabrielhuav/Data_Warehouse_IJCOPI`: [COMPLETAR URL del fork y etiqueta] |
-| Landing / sitio | [COMPLETAR URL de GitHub Pages] | [COMPLETAR URL de GitHub Pages del fork] |
+[Team pull request](TEAM_PR_URL). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
-## Video de demostración
-[COMPLETAR — pendiente]: enlace de YouTube (visible para cualquiera con el enlace) y marcas de tiempo.
-- Proyecto propio: 00:00 [COMPLETAR]
-- Proyecto asignado: [COMPLETAR mm:ss]
+## Partial 1
 
-## Evidencias por parcial
+| Project | Evidence |
+| --- | --- |
+| [Original project · Law-firm case management database](propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
+| [Assigned project · CDMX water-consumption data warehouse](principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
 
-### Primer parcial
-| # | Elemento | Proyecto propio | Proyecto asignado |
-|---|---|---|---|
-| 1 | Idea, problema, alcance | [ficha §1](ficha-proyecto-propio.md#1-idea-problema-y-alcance) | [ficha §1](ficha-proyecto-asignado.md#1-repositorio-y-lectura-del-artículo) |
-| 2 | ER y EER | `img/er-despacho-chen.svg` (editable: `.drawio`) y [ficha §2](ficha-proyecto-propio.md#2-modelos-er-y-eer) | — |
-| 3 | Conversión al relacional y DDL | [ficha §3](ficha-proyecto-propio.md#3-conversión-del-eer-al-modelo-relacional), `{R}/db/migrations/001-esquema.sql` | — |
-| 4 | Landing page | [COMPLETAR URL pública] | [COMPLETAR] |
-| 5 | Presentaciones / fichas de lectura | [COMPLETAR enlace a la presentación del primer parcial] | [COMPLETAR enlace a las fichas de lectura] |
-| 6 | Capturas | `evidencias-capturas/parcial1/` (4 propias + 4 asignadas, con pie) | |
+### Gallery · Partial 1
 
-### Segundo parcial
-| # | Elemento | Proyecto propio | Proyecto asignado |
-|---|---|---|---|
-| 1 | Aplicación pública + registro verificado con SELECT | [ficha §4](ficha-proyecto-propio.md#4-aplicación-pública-y-arquitectura), URL: [COMPLETAR URL ngrok del momento de la prueba] | — |
-| 2 | Diagrama de arquitectura | `img/arquitectura.png` / `img/arquitectura.mmd` | — |
-| 3 | Normalización (P6-8) y consulta en RelaX | `{R}/normalizacion/normalizacion.md`, `{R}/algebra/algebra.md`, `{R}/relax/consultas-relax.txt` | `{R}/normalizacion/almacen-y-formas-normales.md`, `{R}/asignado/consultas-asignado.md`, `{R}/asignado/relax/` |
-| 4 | Manuscrito actualizado | — | Agua · manuscrito v3 con grafo: [ficha §2](ficha-proyecto-asignado.md#2-manuscrito-actualizado-v3-con-grafo) |
-| 5 | Propuestas de mejora | — | [ficha §3](ficha-proyecto-asignado.md#3-mejoras-propuestas-y-su-prueba) |
-| 6 | Capturas | `evidencias-capturas/parcial2/` | incluye la captura del clon de cada integrante |
+| Original project · 4 captures | Assigned project · 2 captures |
+| --- | --- |
+| [![ER diagram](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>ER diagram | [![Downloaded local project folder](principal/docs/img/parcial-1/03-carpeta-descargada.png)](principal/docs/img/parcial-1/03-carpeta-descargada.png)<br>Downloaded folder |
+| [![EER diagram](propio/docs/img/parcial-1/02-eer.png)](propio/docs/img/parcial-1/02-eer.png)<br>EER diagram | [![Source, data, or schema](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)<br>Source, data, or schema in the repository or article |
+| [![Complete relational model](propio/docs/img/parcial-1/03-relacional.png)](propio/docs/img/parcial-1/03-relacional.png)<br>Complete relational model | |
+| [![Public landing page](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>Public landing page | |
 
-### Tercer parcial
-| # | Elemento | Proyecto propio | Proyecto asignado |
-|---|---|---|---|
-| 1 | Versión final y cómo reproducirla | [ficha §5](ficha-proyecto-propio.md#5-versión-final-y-cómo-reproducirla) | — |
-| 2 | Mejoras implementadas y verificadas | — | [ficha §4](ficha-proyecto-asignado.md#4-mejoras-implementadas-y-verificadas) y `{R}/asignado/mejoras/` |
-| 3 | Modelos finales | [ficha §6](ficha-proyecto-propio.md#6-modelos-finales) | sin cambios al esquema (las mejoras agregan restricciones, una vista y un rol) |
-| 4 | Prácticas del bloque integrado (hasta la 11) | [ficha §7](ficha-proyecto-propio.md#7-prácticas-aplicables-y-actividades-adicionales) | |
-| 5 | Capturas finales | `evidencias-capturas/parcial3/` (5 propias + 1 por mejora) | |
+## Partial 2
 
-## Cómo probar (resumen)
-```bash
-git clone https://github.com/USUARIO/REPO && cd REPO && git checkout v1.0-final
-cp .env.example .env
-docker compose run --build --rm pruebas      # recrea la base, carga datos, corre 23 pasos; debe terminar con "TODO BIEN"
-docker compose up --build                    # app en http://localhost:8000
-```
-Las credenciales reales **no** están en el repositorio (`.env` está ignorado por git).
+| Project | Evidence |
+| --- | --- |
+| [Original project · Law-firm case management database](propio/README.md#partial-2) | Public web application, backend connection to the DBMS. [Deployment architecture diagram](propio/docs/img/parcial-2/architecture.png) |
+| [Assigned project · CDMX water-consumption data warehouse](principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
+
+### Gallery · Partial 2
+
+| Original project · 3 captures | Assigned project |
+| --- | --- |
+| [![Entry screen of the public application](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Entry screen of the public application | [![Updated manuscript](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript |
+| [![Test record submitted through the public application](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the public application | [![Repository cloned by a team member](principal/docs/img/parcial-2/clon-LeonardRys3005.png)](principal/docs/img/parcial-2/clon-LeonardRys3005.png)<br>Clone on LeonardRys3005's PC |
+| [![Backend connection to the DBMS](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | [![Relational algebra query with its result](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query 1 and result |
+| | [![Relational algebra query 2](principal/docs/img/parcial-2/consulta-02.png)](principal/docs/img/parcial-2/consulta-02.png)<br>Relational algebra query 2 and result |
+| | [![Relational algebra query 3](principal/docs/img/parcial-2/consulta-03.png)](principal/docs/img/parcial-2/consulta-03.png)<br>Relational algebra query 3 and result |
+
+## Partial 3
+
+Both projects are shown in one YouTube demo (up to 15 minutes per project). Each project's button links to the timestamp where its demo starts.
+
+### Original project · Law-firm case management database
+
+A PostgreSQL 16 database with a Flask web application for a civil/family law firm in Mexico City: cases, parties, lawyers, filings, legal deadlines and hearings, with the business rules (valid identifiers, deadlines, working-day hearings, audit log, least-privilege roles) enforced inside the database. Published through an ngrok tunnel; one command rebuilds and tests everything (23 automated steps). The team built the design, schema, synthetic data, application and tests.
+
+<p>
+  <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
+  <a href="https://github.com/LeonardRys3005/Proyecto_Base_de_Datos/tree/v1.0-final"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
+  <a href="https://pushcart-encrust-cement.ngrok-free.dev/"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
+  <a href="https://youtu.be/rR3nHCo7K6k?t=0"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
+</p>
+
+[Team contributions](https://github.com/LeonardRys3005/Proyecto_Base_de_Datos/commits/main) · [GitHub Pages](https://leonardrys3005.github.io/Proyecto_Base_de_Datos/)
+
+#### Demo video
+
+
+[Watch the original project demo on YouTube](https://youtu.be/rR3nHCo7K6k?t=0)
+
+### Assigned project · CDMX water-consumption data warehouse
+
+A star-schema warehouse of water consumption by neighborhood and climate in Mexico City (manuscript "Agua · v3 con grafo"). The team documented its relational algebra and normal forms and implemented three improvements, each verified before and after on the same data: domain constraints, a single-grain view that resolves the 70,886-rows-vs-10,641-combinations finding, and a read-only role.
+
+<p>
+  <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
+  <a href="https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI/tree/b7ca7c73abbb60805320920d38dc73883f05c868"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github"></a>
+  <a href="https://leonardrys3005.github.io/Data_Warehouse_IJCOPI/ijcopi/mapa-zm.html?ind=m_litros"><img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-116466?style=for-the-badge"></a>
+  <a href="https://youtu.be/rR3nHCo7K6k?t=295"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
+</p>
+
+[Team contributions](https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI/commits/main)
+
+#### Demo video
+
+
+[Watch the assigned project demo on YouTube](https://youtu.be/rR3nHCo7K6k?t=295)
+
+### Gallery · Partial 3
+
+| Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
+| --- | --- |
+| [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![M1 domain constraints](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>M1 · Domain constraints · [Before-and-after verification](principal/README.md#evidence-for-partial-3) |
+| [![Registration in the final application](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful registration | [![M2 single-grain view](principal/docs/img/parcial-3/mejora-02.png)](principal/docs/img/parcial-3/mejora-02.png)<br>M2 · Single-grain view · [Before-and-after verification](principal/README.md#evidence-for-partial-3) |
+| [![Query result in the final application](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | [![M3 read-only role](principal/docs/img/parcial-3/mejora-03.png)](principal/docs/img/parcial-3/mejora-03.png)<br>M3 · Read-only role · [Before-and-after verification](principal/README.md#evidence-for-partial-3) |
+| [![Report in the final application](propio/docs/img/parcial-3/04-reporte.png)](propio/docs/img/parcial-3/04-reporte.png)<br>Report (case detail) | |
+| [![Validation in the final application](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png)<br>Validation with test data | |
