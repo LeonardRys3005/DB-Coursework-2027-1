@@ -38,13 +38,13 @@ Wait for a healthy database, successful configurar and semilla jobs and a runnin
 
 ### Database diagrams
 
-**Enhanced entity–relationship model** · [Full-size PNG](docs/eer.png) · [Editable SVG](docs/eer.svg)
+**Enhanced entity–relationship model** · [Full-size PNG](docs/eer.png)
 
 Read each hierarchy from top to bottom for specialization or from bottom to top for generalization. A circle marked **o** allows overlapping subtypes. A circle marked **d** requires disjoint subtypes. A double line requires membership in a subtype, while a single line makes it optional. In the relationship panels, each (min, max) pair counts the participation of the adjacent entity.
 
 [![EER with person roles, animal species, medical visit subtypes and domain relationships](docs/eer.png)](docs/eer.png)
 
-**Relational model** · [Full-size PNG](docs/schema.png) · [Editable SVG](docs/schema.svg)
+**Relational model** · [Full-size PNG](docs/schema.png)
 
 Arrows run from foreign key to primary key. Read the number at the far end to count matching rows. Each burgundy branch represents a subtype whose primary key also references its parent. A parent has zero or one row in each individual subtype table. The rule across the whole family depends on the specialization.
 
@@ -132,7 +132,7 @@ WHERE a.id_animal = :animal_id AND a.nombre = 'HR3BV1Demo';
 
 Open Canela’s profile, record a vaccine, check the next dose, approve the pending application and reopen the animal to confirm the adoption. Compare the filtered report against its CSV. To verify rejection, use the [capacity tests](https://github.com/GaelZamudio/huella-red/blob/54be13bd8da94d9aac4dc765982279b7523f71e2/web/test_estancias.py) for two attempts at the last available place.
 
-[Guided demo](https://github.com/GaelZamudio/huella-red/tree/54be13bd8da94d9aac4dc765982279b7523f71e2#guided-demo) · [Editable final schema](docs/schema.svg) · [Full-size export](docs/schema.png) · [Practices 9–12](https://github.com/GaelZamudio/bd-practicas-9-12/tree/c802fded18dcca127ec5ba1738bd8785d957e9a8/practica9-12) · [Database checks](https://github.com/GaelZamudio/bd-practicas-9-12/tree/c802fded18dcca127ec5ba1738bd8785d957e9a8/practica9-12/pruebas)
+[Guided demo](https://github.com/GaelZamudio/huella-red/tree/54be13bd8da94d9aac4dc765982279b7523f71e2#guided-demo) · [Full-size export](docs/schema.png) · [Practices 9–12](https://github.com/GaelZamudio/bd-practicas-9-12/tree/c802fded18dcca127ec5ba1738bd8785d957e9a8/practica9-12) · [Database checks](https://github.com/GaelZamudio/bd-practicas-9-12/tree/c802fded18dcca127ec5ba1738bd8785d957e9a8/practica9-12/pruebas)
 
 The final schema adds the account table to the 23 domain tables. The [database diagrams](#database-diagrams) show the conceptual rules and all 29 foreign keys after the twelve migrations. The practice database uses a different synthetic population. Development mode does not certify the separate University exercise.
 

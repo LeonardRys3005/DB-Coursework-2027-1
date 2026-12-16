@@ -1,0 +1,171 @@
+erDiagram
+    salones { int id_salon PK
+        varchar clave_salon "UNIQUE"
+        varchar edificio
+        varchar planta
+        int capacidad
+        varchar codigo_svg "UNIQUE" }
+    docentes { int id_docente PK
+        varchar num_empleado "UNIQUE"
+        varchar nombre
+        varchar apellido_paterno
+        varchar correo "UNIQUE"
+        varchar especialidad }
+    grupos { int id_grupo PK
+        int grado
+        char letra
+        varchar ciclo_escolar
+        int id_docente_titular FK
+        int id_salon FK "UNIQUE" }
+    materias { int id_materia PK
+        varchar clave_materia "UNIQUE"
+        varchar nombre
+        int grado_sugerido }
+    tutores { int id_tutor PK
+        varchar nombre
+        varchar apellido_paterno
+        varchar correo "UNIQUE"
+        varchar telefono
+        varchar parentesco }
+    alumnos { int id_alumno PK
+        char curp "UNIQUE"
+        varchar nombre
+        varchar apellido_paterno
+        date fecha_nacimiento
+        int id_tutor FK
+        int id_grupo FK
+        numeric total_pagado_acumulado }
+    alumno_tutores { int id_alumno PK,FK
+        int id_tutor PK,FK "UNIQUE"
+        boolean es_principal }
+    horarios { int id_horario PK
+        int id_grupo FK
+        int id_materia FK
+        int id_docente FK
+        int id_salon FK
+        varchar dia_semana
+        time hora_inicio
+        time hora_fin }
+    usuarios { int id_usuario PK
+        varchar usuario "UNIQUE"
+        varchar correo "UNIQUE"
+        char password_hash
+        varchar rol
+        int id_docente FK "UNIQUE"
+        int id_alumno FK "UNIQUE"
+        boolean activo }
+    personal { int id_empleado PK
+        varchar clave_empleado "UNIQUE"
+        varchar nombre
+        varchar puesto
+        numeric salario
+        varchar area
+        boolean activo }
+    periodos_colegiatura { int id_periodo PK
+        varchar nombre_periodo "UNIQUE"
+        numeric monto_base
+        date fecha_limite }
+    pagos_colegiatura { int id_pago PK
+        int id_alumno FK
+        int id_periodo FK
+        timestamp fecha_pago
+        numeric monto_pagado
+        varchar metodo_pago
+        varchar estatus
+        varchar referencia "UNIQUE" }
+    calificaciones { int id_calificacion PK
+        int id_alumno FK
+        int id_materia FK
+        smallint creditos
+        numeric calificacion
+        varchar ciclo_escolar }
+    recados { int id_recado PK
+        int id_grupo FK
+        int id_alumno FK
+        int id_tutor FK
+        int id_docente FK
+        varchar tipo
+        varchar asunto
+        text mensaje
+        varchar tipo_respuesta
+        varchar estatus }
+    recado_respuestas { int id_respuesta PK
+        int id_recado FK
+        int id_alumno FK
+        int id_tutor FK
+        varchar estado_respuesta
+        text texto_respuesta
+        timestamp fecha_respuesta }
+    registros_enfermeria { int id_atencion PK
+        int id_alumno FK
+        int id_usuario_atiende FK
+        timestamp fecha_hora
+        varchar motivo
+        text observaciones
+        boolean requirio_aviso_tutor
+        varchar estatus }
+    ventas_cafeteria { int id_venta PK
+        varchar folio "UNIQUE"
+        timestamp fecha_hora
+        int id_alumno FK
+        varchar concepto
+        numeric total
+        int id_usuario_registra FK }
+    reportes_mantenimiento { int id_reporte PK
+        varchar folio "UNIQUE"
+        varchar ubicacion
+        text descripcion
+        date fecha_reporte
+        varchar estado
+        int id_usuario_registra FK }
+    auditoria_calificaciones { int id_auditoria PK
+        varchar operacion
+        name usuario_bd
+        timestamp fecha_hora
+        int id_calificacion
+        jsonb datos_anteriores
+        jsonb datos_nuevos }
+    reportes_mantenimiento_historico { int id_reporte PK
+        varchar folio "UNIQUE"
+        varchar ubicacion
+        text descripcion
+        date fecha_reporte
+        varchar estado
+        int id_usuario_registra
+        timestamp fecha_archivado }
+    bitacora_accesos_escolares { bigint id_acceso PK
+        int id_alumno FK
+        date fecha_evento
+        time hora_evento
+        varchar tipo_evento
+        varchar puerta
+        varchar observacion }
+
+    docentes ||--o{ grupos : "titular"
+    salones ||--o| grupos : "asignado"
+    grupos ||--o{ alumnos : "integra"
+    tutores ||--o{ alumnos : "principal"
+    alumnos ||--o{ alumno_tutores : "tiene_max_2"
+    tutores ||--o| alumno_tutores : "exclusivo"
+    grupos ||--o{ horarios : "cursa"
+    materias ||--o{ horarios : "imparte"
+    docentes ||--o{ horarios : "da_clase"
+    salones ||--o{ horarios : "ocupa"
+    docentes ||--o| usuarios : "cuenta"
+    alumnos ||--o| usuarios : "cuenta"
+    alumnos ||--o{ pagos_colegiatura : "paga"
+    periodos_colegiatura ||--o{ pagos_colegiatura : "corresponde"
+    alumnos ||--o{ calificaciones : "obtiene"
+    materias ||--o{ calificaciones : "evalua"
+    docentes ||--o{ recados : "envia"
+    grupos ||--o{ recados : "destinatario"
+    alumnos ||--o{ recados : "destinatario"
+    recados ||--o{ recado_respuestas : "recibe"
+    alumnos ||--o{ recado_respuestas : "responde"
+    tutores ||--o{ recado_respuestas : "firma"
+    alumnos ||--o{ registros_enfermeria : "atendido"
+    usuarios ||--o{ registros_enfermeria : "registra"
+    alumnos ||--o{ ventas_cafeteria : "compra"
+    usuarios ||--o{ ventas_cafeteria : "cobra"
+    usuarios ||--o{ reportes_mantenimiento : "levanta"
+    alumnos ||--o{ bitacora_accesos_escolares : "registra"

@@ -71,7 +71,7 @@ Farmacia VitalMed is an end-to-end pharmacy management web application built wit
 
 #### Demo video
 
-[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](https://www.youtube.com/@naxxinivaldezadame)
+[![Original project demo video thumbnail](https://img.shields.io/static/v1?label=&message=Watch%20the%20demo&color=B42339&style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@naxxinivaldezadame)
 
 [Watch the original project demo on YouTube](https://www.youtube.com/@naxxinivaldezadame)
 
@@ -90,7 +90,7 @@ The Municipal Public Works Data Warehouse (`PublicMunicipalWorks_IJCOPI`) models
 
 #### Demo video
 
-[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](https://www.youtube.com/@naxxinivaldezadame)
+[![Assigned project demo video thumbnail](https://img.shields.io/static/v1?label=&message=Watch%20the%20demo&color=B42339&style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@naxxinivaldezadame)
 
 [Watch the assigned project demo on YouTube](https://www.youtube.com/@naxxinivaldezadame)
 

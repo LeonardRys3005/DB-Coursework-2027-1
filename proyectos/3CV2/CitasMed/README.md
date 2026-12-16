@@ -13,7 +13,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
 | Ian Andrew Aguilar García (`2026630300`) | [@ZoulessAG](https://github.com/ZoulessAG) | Database design, DDL/DML migrations, relational algebra/calculus, SQL queries, triggers/procedures, Docker & CI (`CitasMed`), portfolio integration |
-| Alondra Quintanar Sánchez (`2026630237`) | [@AlooXoX](https://github.com/AlooXoX) | Assigned project fork & improvements (`Seismic_Data_Geosciences`), normalization/algebra & P9–12 individual queries, demo video |
+| Alondra Quintanar Sánchez (`2026630237`) | [@AlooXoX](https://github.com/AlooXoX) | Assigned project fork & improvements (`Seismic_Data_Geosciences`), normalization/algebra & P9–12 individual queries, demo video Assigned project |
 | Joel Sánchez Palma (`2026630122`) | [@alcatel04](https://github.com/alcatel04) | Docker environment setup, P3/P5/P6–12 schema changes & individual queries, manuscript R3 analysis |
 | Kevin Edú Vega Treviño (`2026630108`) | [@ElSlowee](https://github.com/ElSlowee) | EER modeling, expanded requirements, P3/P5/P6–12 individual queries, PR review & merge |
 
@@ -96,7 +96,7 @@ Implemented two improvements on top of the updated R3 observatory: (1) normalize
 
 [![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](https://www.youtube.com/watch?v=Z_7UMVTjtz4)
 
-[Watch the assigned project demo on YouTube](https://www.youtube.com/watch?v=Z_7UMVTjtz4)
+[Watch the assigned project demo on YouTube](https://www.youtube.com/watch?v=Z_7UMVTjtz4) 
 
 ### Gallery · Partial 3
 

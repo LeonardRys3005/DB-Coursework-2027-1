@@ -1,0 +1,18 @@
+flowchart TB
+    NAV["Navegador Web (fuera de red local)"]
+    subgraph Pages["GitHub Pages (HTTPS / DNS)"]
+        GHP["sebastmc.github.io/Primer-Entrega-de-Proyecto/<br/>index.html | padres.html | alumnos.html"]
+    end
+    subgraph Prod["Produccion Cloud"]
+        RENDER["Render Web Service (HTTPS / DNS)<br/>Python 3.12-slim + Flask 3.0.3 + Gunicorn 23.0.0<br/>psycopg2-binary 2.9.9 | 27 rutas REST + /health"]
+        NEON[("Neon Serverless PostgreSQL<br/>Red privada | TLS sslmode=require")]
+        RENDER -->|"DATABASE_URL (TLS :5432)"| NEON
+    end
+    subgraph Local["Docker Compose Local"]
+        API["primaria_api :5000 (Flask + Gunicorn)"]
+        DB[("primaria_db (PostgreSQL 16-alpine)<br/>Interno :5432 / Host :5435")]
+        API -->|"Bridge db:5432"| DB
+    end
+    NAV -->|"HTTPS GET"| GHP
+    GHP -->|"HTTPS Fetch JSON"| RENDER
+    NAV -.->|"http://localhost:5000"| API

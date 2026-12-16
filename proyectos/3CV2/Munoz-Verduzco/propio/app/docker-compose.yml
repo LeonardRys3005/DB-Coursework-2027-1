@@ -1,0 +1,46 @@
+# Clínica Veterinaria: base de datos PostgreSQL + aplicación web PHP/Apache.
+# Nombre propio del proyecto: así sus contenedores y su volumen no se mezclan
+# con los de otros proyectos (por ejemplo, el de sismos).
+name: clinica-vet
+
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:?Falta POSTGRES_DB en .env}
+      POSTGRES_USER: ${POSTGRES_USER:?Falta POSTGRES_USER en .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Falta POSTGRES_PASSWORD en .env}
+      # Las lee 06-permisos.sql para crear los usuarios usr_app, usr_consulta y usr_admin
+      VET_APP_PASS: ${VET_APP_PASS:?Falta VET_APP_PASS en .env}
+      VET_CONSULTA_PASS: ${VET_CONSULTA_PASS:?Falta VET_CONSULTA_PASS en .env}
+      VET_ADMIN_PASS: ${VET_ADMIN_PASS:?Falta VET_ADMIN_PASS en .env}
+    volumes:
+      - vet_pgdata:/var/lib/postgresql/data      # aquí viven los datos (persisten)
+      - ./db/initdb:/docker-entrypoint-initdb.d:ro   # scripts SQL: solo corren al crear la base vacía
+      - ./db/datos:/datos:ro                          # CSV que lee 05-datos.sql
+    ports:
+      - "127.0.0.1:5435:5432"    # solo para conectar pgAdmin desde tu equipo
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  web:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy     # la web espera a que la base esté lista
+    environment:
+      DB_HOST: db                       # nombre del servicio de arriba
+      DB_PORT: "5432"
+      DB_NAME: ${POSTGRES_DB}
+      DB_USER: usr_app                  # usuario con permisos mínimos (no postgres)
+      DB_PASS: ${VET_APP_PASS}
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+
+volumes:
+  vet_pgdata:

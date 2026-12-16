@@ -1,0 +1,373 @@
+:root {
+  --ink: #0f3d3e;
+  --paper: #f4f8f7;
+  --white: #fff;
+  --leaf: #2f9e8c;
+  --leaf-d: #1f7568;
+  --sun: #f2b84b;
+  --line: #d5e2df;
+  --muted: #4a6867;
+  --warn: #c4552d;
+  --display: "Bricolage Grotesque", "Trebuchet MS", Arial, sans-serif;
+  --body: "Public Sans", "Segoe UI", Arial, sans-serif;
+}
+
+* { 
+  box-sizing: border-box; 
+  margin: 0; 
+  padding: 0; 
+}
+
+body {
+  font-family: var(--body);
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.5;
+  font-size: 1rem;
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100vh;
+}
+
+:focus-visible { 
+  outline: 3px solid var(--sun); 
+  outline-offset: 2px; 
+  border-radius: 4px; 
+}
+
+button { 
+  font: inherit; 
+  cursor: pointer; 
+}
+
+/* Lateral / Navegación */
+aside {
+  background: var(--ink);
+  color: #dcebe8;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.title 
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+/* Opcional: Quitar el margen por defecto del h1 para que quede perfectamente alineado */
+.title h1 {
+  margin: 0;
+  font-size: 2.25rem; /* Ajusta el tamaño de letra si es necesario */
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.15rem;
+  color: #fff;
+  padding: 0 8px;
+}
+
+.brand svg { 
+  width: 32px; 
+  height: 32px; 
+  flex: none; 
+}
+
+nav { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 4px; 
+}
+
+nav a { 
+  color: #dcebe8; 
+  text-decoration: none; 
+  padding: 11px 12px; 
+  border-radius: 10px; 
+  font-weight: 500; 
+}
+
+nav a:hover { 
+  background: rgba(255, 255, 255, 0.08); 
+}
+
+nav a[aria-current=page] { 
+  background: var(--sun); 
+  color: var(--ink); 
+  font-weight: 600; 
+}
+
+/* Contenido Principal */
+main { 
+  padding: 32px 40px 56px; 
+  min-width: 0; 
+}
+
+.top { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: flex-start; 
+  gap: 16px; 
+  flex-wrap: wrap; 
+  margin-bottom: 28px; 
+}
+
+h1 { 
+  font-family: var(--display); 
+  font-weight: 800; 
+  font-size: 2rem; 
+  line-height: 1.1; 
+  letter-spacing: -.01em; 
+}
+
+.sub { 
+  color: var(--muted); 
+  margin-top: 4px; 
+}
+
+/* Tarjetas de Resumen */
+.resumen { 
+  display: flex; 
+  gap: 14px; 
+  flex-wrap: wrap; 
+  margin-bottom: 24px; 
+}
+
+.dato { 
+  background: var(--white); 
+  border: 1.5px solid var(--ink); 
+  border-radius: 14px; 
+  padding: 14px 20px; 
+  min-width: 150px; 
+}
+
+.dato b 
+{ 
+  font-family: var(--display); 
+  font-size: 1.9rem; 
+  display: block; 
+  line-height: 1; 
+}
+
+.dato span 
+{ 
+  color: var(--muted); 
+  font-size: .92rem; 
+}
+
+/* Contenedores y Tablas */
+.panel 
+{ 
+  background: var(--white); 
+  border: 1.5px solid var(--ink); 
+  border-radius: 16px; 
+  overflow: hidden; 
+}
+
+.scroll 
+{ 
+  overflow-x: auto; 
+}
+
+table 
+{ 
+  width: 100%; 
+  border-collapse: collapse; 
+  min-width: 560px; 
+}
+
+th, td 
+{ 
+  text-align: left; 
+  padding: 13px 18px; 
+  border-bottom: 1px solid var(--line); 
+  vertical-align: top; 
+}
+
+th 
+{ 
+  font-weight: 600; 
+  color: var(--muted); 
+  font-size: .92rem; 
+  background: #eef5f3; 
+}
+
+tr:last-child td { 
+  border-bottom: 0; 
+}
+
+tbody tr.fila { 
+  cursor: pointer; 
+}
+
+tbody tr.fila:hover { 
+  background: #f2f9f7; 
+}
+
+/* Etiquetas (Tags) */
+.tag { 
+  display: inline-block; 
+  padding: 2px 10px; 
+  border-radius: 999px; 
+  font-size: .84rem; 
+  font-weight: 600; 
+  background: #e2f1ee; 
+  color: var(--leaf-d); 
+}
+
+.tag.alerta { 
+  background: #fbe6dc; 
+  color: var(--warn); 
+}
+
+.tag.aviso { 
+  background: #fcefd0; 
+  color: #7a5200; 
+}
+
+.tag.gris { 
+  background: #e8eeed; 
+  color: var(--muted); 
+}
+
+/* Botones */
+.btn, .btn-edit, .btn-delete, .btn-primary {
+  display: inline-block;
+  font: inherit;
+  font-weight: 600;
+  font-size: .9rem;
+  line-height: 1;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1.5px solid var(--ink);
+  background: var(--white);
+  color: var(--ink);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .15s, color .15s, transform .1s;
+}
+
+.btn:hover, .btn-edit:hover, .btn-delete:hover, .btn-primary:hover {
+  transform: translateY(-1px);
+}
+
+.btn:active, .btn-edit:active, .btn-delete:active, .btn-primary:active {
+  transform: translateY(0);
+}
+
+/* Editar: amarillo */
+.btn-edit:hover 
+{ 
+  background: var(--sun); 
+}
+
+/* Eliminar: rojo suave, que se llena al pasar el mouse */
+.btn-delete 
+{ 
+  color: var(--warn); border-color: var(--warn);
+}
+.btn-delete:hover { background: var(--warn); color: var(--white); }
+
+/* Acción principal (Guardar, Agregar): verde */
+.btn-primary { background: var(--leaf); border-color: var(--leaf-d); color: var(--white); }
+.btn-primary:hover { background: var(--leaf-d); }
+
+/* Para poner Editar y Eliminar en una fila, uno junto al otro */
+.acciones { display: flex; gap: 8px; align-items: center; }
+.acciones form { margin: 0; }
+
+@media (max-width: 860px) {
+  body { 
+    grid-template-columns: 1fr; 
+  }
+  aside { 
+    position: static; 
+    height: auto; 
+    flex-direction: row; 
+    flex-wrap: wrap; 
+    align-items: center; 
+    gap: 12px; 
+    padding: 14px; 
+  }
+  nav { 
+    flex-direction: row; 
+    flex-wrap: wrap; 
+  }
+  main { 
+    padding: 24px 16px 48px; 
+  }
+}
+
+/* --- Estilos para Formularios (Crear / Editar) --- */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 24px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group.full-width {
+  grid-column: span 2;
+}
+
+.form-group label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+
+.form-group input,
+.form-group textarea {
+  font-family: var(--body);
+  font-size: 0.95rem;
+  padding: 10px 14px;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+  color: var(--ink);
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--leaf);
+  background: var(--white);
+}
+
+.form-actions {
+  grid-column: span 2;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 10px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .form-group.full-width,
+  .form-actions {
+    grid-column: span 1;
+  }
+}

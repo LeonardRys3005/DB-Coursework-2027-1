@@ -1,0 +1,1 @@
+imagenes parcial 2

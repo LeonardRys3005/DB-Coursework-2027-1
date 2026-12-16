@@ -1,0 +1,27 @@
+# Database projects · TRAZEX
+
+Semester 2027-1 · 3CV4 · IPN · ESCOM
+
+| Team member | GitHub | Contribution |
+| --- | --- | --- |
+| Esparza Ramón Fernando Adán | [@adamighti2](https://github.com/adamighti2) | Individual project; documented local execution and verification of TRAZEX and the expanded Water warehouse. |
+
+## Partial 1
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · TRAZEX](propio/README.md#partial-1) | Project idea, ER, EER, relational model, DDL and public introductory landing page. |
+| [Assigned project · Water consumption in Mexico City](principal/README.md#partial-1) | Original conference manuscript, archived repository revision, downloaded folder, reading summary and original SQL schema. |
+
+### Gallery · Partial 1
+
+| Original project | Assigned project |
+| --- | --- |
+| [![ER diagram](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>ER model, reconstructed | [![Original article](principal/docs/img/parcial-1/01-articulo-original.png)](principal/docs/img/parcial-1/01-articulo-original.png)<br>Title and authors; contact details omitted |
+| [![EER diagram](propio/docs/img/parcial-1/02-eer.png)](propio/docs/img/parcial-1/02-eer.png)<br>EER model, revised | [![Original repository](principal/docs/img/parcial-1/02-repositorio-revision.png)](principal/docs/img/parcial-1/02-repositorio-revision.png)<br>Archived revision c4de86d |
+| [![Relational model](propio/docs/img/parcial-1/03-relacional.png)](propio/docs/img/parcial-1/03-relacional.png)<br>Relational model | [![Downloaded folder](principal/docs/img/parcial-1/03-carpeta-descargada.png)](principal/docs/img/parcial-1/03-carpeta-descargada.png)<br>Original revision downloaded on @adamighti2’s computer |
+| [![Public landing page](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>[GitHub Pages](https://adamighti2.github.io/DB-Coursework-2027-1/proyectos/3CV4/TRAZEX/propio/landing/) | [![Original SQL schema](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)<br>Exported view of verified upstream DDL |
+
+## Contributions and credits
+
+Individual coursework. ChatGPT (OpenAI) was used during project development and documentation. See [contributions](https://github.com/adamighti2/TRAZEX-Proyecto-P2/blob/61bbc9dea95e2bf45112f5d4dfecbe4cbd3098c5/aportaciones.md). The models are revised reconstructions, and the original Water project is credited in its project sheet.

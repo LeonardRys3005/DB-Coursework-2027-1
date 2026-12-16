@@ -66,8 +66,8 @@ Web pages were captured in Zen with a clean profile.
 | [Registration flow](docs/img/parcial-2/02-app-registro.png) | Order sent from the public page: «Prueba desde explorador» `231-1-9`, one taco, pending at 1:47. [Confirmation step](docs/img/parcial-2/02a-app-confirmar.png) |
 | [Backend connection to the DBMS](docs/img/parcial-2/03-backend-sgbd.png) | Funnel pointing to port 9000, the running containers, PostgreSQL's session for `app_comandas` from the server, and the server log with `OP_CREAR_CUENTA` and `OP_CREAR_PEDIDO`. No passwords or connection strings are shown |
 | [SELECT for the same record](docs/img/parcial-2/04-select-registro.png) | `id_comanda = 37530` and account `(231, 9)` stored with the submitted values |
-
-Attached separately: the [architecture diagram](docs/img/parcial-2/arquitectura.png).
+| [Architecture diagram](docs/img/parcial-2/arquitectura.png) | The deployment from the browser to PostgreSQL, with where each component runs and its version |
+| [Database constraints](docs/img/parcial-2/05-restricciones.png) | Queried from `pg_constraint` on the demo database on 14 December 2026: every one of the 20 tables has its primary key, plus 27 foreign keys, 4 `UNIQUE`, 46 `CHECK` and 14 triggers. Below, the `CHECK` rules of `comanda` and `pago`, such as a cancelled order always naming the cashier who cancelled it, or a tip never exceeding the payment |
 
 ## Partial 3
 
@@ -81,12 +81,12 @@ Attached separately: the [architecture diagram](docs/img/parcial-2/arquitectura.
   - [Practices 6–8](https://github.com/Actronix09/BD-Sistema-de-Comandas/tree/92f4ca1/docs/practica6-8): normalization, relational algebra and container.
   - [Practices 9–12](https://github.com/Actronix09/BD-Sistema-de-Comandas/tree/92f4ca1/docs/practica9-12): relational calculus, views, queries, triggers, procedures, performance and the integration workflow.
 - **Final models.** The relational model changed through the migrations, and its [final diagram](https://github.com/Actronix09/BD-Sistema-de-Comandas/blob/92f4ca1/modelo/diagrama-relacional.svg) is regenerated from the database catalog. It shows the 20 tables of the [implemented schema](https://github.com/Actronix09/BD-Sistema-de-Comandas/tree/92f4ca1/sql/migraciones), including `estacion` (migration 004), `comanda_historica` (006) and `bitacora` (007). The full write-up is the [project report](https://github.com/Actronix09/BD-Sistema-de-Comandas/blob/92f4ca1/docs/LaTeX/Proyecto%20BD.pdf).
-- **Demo.** YouTube demo: *coming soon*.
+- **Demo.** [YouTube demo, from 17:30](https://youtu.be/esat5GoIlaw?t=1050): we show the application and its database live. The same video explains the diagrams from [4:30](https://youtu.be/esat5GoIlaw?t=270).
 - **Completed extras.** None beyond the practices.
 
 ### Evidence for Partial 3
 
-Five distinct screenshots of the final version, taken on 11 December 2026, the night of our final presentation.
+Six distinct screenshots of the final version. The first five were taken on 11 December 2026, the night of our final presentation, and the tables on 14 December 2026.
 
 | Screenshot | What it verifies |
 | --- | --- |
@@ -95,6 +95,7 @@ Five distinct screenshots of the final version, taken on 11 December 2026, the n
 | [Stored data](docs/img/parcial-3/03-consulta.png) | The event's orders queried in PostgreSQL, with account, product, state, waiter and price |
 | [Cashier](docs/img/parcial-3/04-caja.png) | Another function: open accounts with their balance, ready to be charged |
 | [Validation](docs/img/parcial-3/05-validacion.png) | The triggers that enforce the business rules and the payment and event-closing procedures, with who may run them |
+| [Tables of the system](docs/img/parcial-3/06-tablas.png) | The 20 tables of the demo database with their columns, rows counted with `count(*)` and size. The demo data is reset every night at 3:30, so the row counts change from day to day |
 
 ## Contributions and credits
 

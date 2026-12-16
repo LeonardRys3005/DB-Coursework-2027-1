@@ -1,0 +1,18 @@
+flowchart TB
+  FACT["<b>fact_impacto_sismos_imputed</b><br/>Tabla de Hechos · 3FN / FNBC<br/>4 llaves foraneas + medidas imputadas<br/>Grano atomico por sismo (196,576 filas)"]
+
+  DT["<b>dim_tiempo · 2FN</b><br/>319,592 filas<br/>id_tiempo => fecha => anio, mes, dia, trimestre<br/>Evita EXTRACT() y copo de nieve"]
+  DS["<b>dim_sismos · 2FN</b><br/>319,592 filas<br/>id_sismo => estado => nombre_estado<br/>Evita JOIN estatal al renderizar mapas"]
+  DZ["<b>dim_zonas · 2FN</b><br/>32 filas<br/>id_zonas => entidad => nom_ent; pobtot = pobfem + pobmas<br/>Acelera indicadores demograficos"]
+  DE["<b>dim_economia · 2FN</b><br/>32 filas<br/>id_economia => entidad => nombre_entidad + agregados<br/>Cruza produccion sin recalcular sumas"]
+
+  DT -->|"1 : N"| FACT
+  DS -->|"1 : N"| FACT
+  DZ -->|"1 : N"| FACT
+  DE -->|"1 : N"| FACT
+
+  style FACT fill:#6F1D46,stroke:#4A122E,color:#FFFFFF
+  style DT fill:#F4F8F8,stroke:#116466,color:#1A1A1A
+  style DS fill:#F4F8F8,stroke:#116466,color:#1A1A1A
+  style DZ fill:#F4F8F8,stroke:#116466,color:#1A1A1A
+  style DE fill:#F4F8F8,stroke:#116466,color:#1A1A1A

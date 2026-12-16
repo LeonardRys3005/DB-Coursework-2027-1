@@ -60,7 +60,7 @@ proposed improvements on that repository.
 | --- | --- |
 | ![Original article](docs/img/parcial-1/01-articulo-original.png) | Title, authors and DOI or source |
 | ![Original repository and revision](docs/img/parcial-1/02-repositorio-revision.png) | Repository and downloaded commit |
-| ![Downloaded folder](docs/img/parcial-1/03-carpeta-descargada.png) | Project files on our computer |
+| ![Downloaded folder](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge) | Project files on our computer |
 | ![Data and schema](docs/img/parcial-1/04-fuente-datos-esquema.png) | Repository SQL scripts loaded into PostgreSQL: `\dt`, `\d dim_sismos` and row counts (319,592 earthquakes, 196,576 facts) |
 | ![Published landing page](docs/img/parcial-1/landing-almacen-sismos.png) | Our GitHub Pages presentation of the warehouse |
 

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="720" viewBox="0 0 1460 720" font-family="Inter, Arial, sans-serif" role="img"><title>Semanal Autos · despliegue</title><desc>La solicitud HTTPS llega a Render, donde Flask escribe en Neon por TLS. GitHub Pages sirve el material estático.</desc><rect width="100%" height="100%" fill="#fff"/>
+<rect x="0" y="0" width="1460" height="8" rx="0" fill="#09685b" stroke="none"/>
+<text  x="50" y="54" text-anchor="start" font-size="17" font-weight="700" fill="#09685b">SEMANAL AUTOS     /     DESPLIEGUE WEB     /     3CV4</text>
+<text  x="48" y="112" text-anchor="start" font-size="43" font-weight="700" fill="#103043">Del formulario al registro en PostgreSQL</text>
+<text  x="50" y="155" text-anchor="start" font-size="23" font-weight="400" fill="#415e68">Una sola transacción guarda al cliente y su teléfono. El navegador recibe el código generado.</text>
+<rect x="453" y="200" width="568" height="330" rx="14" fill="#edf6f5" stroke="none"/>
+<text  x="474" y="239" text-anchor="start" font-size="24" font-weight="700" fill="#09685b">02   Render  ·  servicio Docker</text>
+<text font-family="DejaVu Sans Mono, monospace" x="474" y="276" text-anchor="start" font-size="20" font-weight="400" fill="#415e68">semanal-autos.onrender.com</text>
+<rect x="49" y="305" width="277" height="197" rx="9" fill="#f3f6f8" stroke="#cfdfdf"/>
+<text  x="66" y="346" text-anchor="start" font-size="23" font-weight="700" fill="#103043">01   Navegador</text>
+<text  x="66" y="391" text-anchor="start" font-size="19" font-weight="400" fill="#193e4b">HTML, CSS y JavaScript</text>
+<text  x="66" y="427" text-anchor="start" font-size="19" font-weight="400" fill="#193e4b">Captura datos de prueba</text>
+<text  x="66" y="463" text-anchor="start" font-size="19" font-weight="400" fill="#193e4b">Envía JSON con fetch</text>
+<rect x="470" y="305" width="235" height="197" rx="9" fill="#fff" stroke="#cfdfdf"/>
+<text  x="487" y="346" text-anchor="start" font-size="23" font-weight="700" fill="#103043">Gunicorn 23.0.0</text>
+<text  x="487" y="391" text-anchor="start" font-size="19" font-weight="400" fill="#193e4b">Python 3.12</text>
+<text  x="487" y="427" text-anchor="start" font-size="19" font-weight="400" fill="#193e4b">2 procesos</text>
+<text  x="487" y="463" text-anchor="start" font-size="19" font-weight="400" fill="#193e4b">Puerto 8081</text>
+<rect x="767" y="305" width="234" height="197" rx="9" fill="#fff" stroke="#cfdfdf"/>
+<text  x="784" y="346" text-anchor="start" font-size="23" font-weight="700" fill="#103043">Flask 3.1.1</text>
+<text  x="784" y="391" text-anchor="start" font-size="19" font-weight="400" fill="#193e4b">POST /api/clientes</text>
+<text  x="784" y="427" text-anchor="start" font-size="19" font-weight="400" fill="#193e4b">Valida el alta</text>
+<text  x="784" y="463" text-anchor="start" font-size="19" font-weight="400" fill="#193e4b">psycopg 3.2.9</text>
+<rect x="1141" y="305" width="269" height="197" rx="9" fill="#f3f6f8" stroke="#cfdfdf"/>
+<text  x="1158" y="346" text-anchor="start" font-size="23" font-weight="700" fill="#103043">03   Neon</text>
+<text  x="1158" y="391" text-anchor="start" font-size="19" font-weight="400" fill="#193e4b">PostgreSQL 16</text>
+<text  x="1158" y="427" text-anchor="start" font-size="19" font-weight="400" fill="#193e4b">Base practica45</text>
+<text  x="1158" y="463" text-anchor="start" font-size="19" font-weight="400" fill="#193e4b">cliente + teléfono</text>
+<path d="M333 396H459" fill="none" stroke="#09685b" stroke-width="3"/><path d="M449 388l15 8 -15 8z" fill="#09685b"/>
+<text  x="398.0" y="375" text-anchor="middle" font-size="18" font-weight="700" fill="#09685b">HTTPS</text>
+<path d="M712 396H756" fill="none" stroke="#09685b" stroke-width="3"/><path d="M746 388l15 8 -15 8z" fill="#09685b"/>
+<path d="M1008 396H1130" fill="none" stroke="#09685b" stroke-width="3"/><path d="M1120 388l15 8 -15 8z" fill="#09685b"/>
+<text  x="1071.0" y="375" text-anchor="middle" font-size="18" font-weight="700" fill="#09685b">TLS</text>
+<text  x="50" y="579" text-anchor="start" font-size="20" font-weight="700" fill="#09685b">Acceso público</text>
+<text  x="299" y="579" text-anchor="start" font-size="20" font-weight="400" fill="#193e4b">Render gestiona el dominio y la entrada HTTPS. El acceso de demostración requiere autenticación.</text>
+<text  x="50" y="624" text-anchor="start" font-size="20" font-weight="700" fill="#09685b">Sitio informativo</text>
+<text  x="299" y="624" text-anchor="start" font-size="20" font-weight="400" fill="#193e4b">GitHub Pages publica la descripción y los diagramas. El formulario operativo se abre en Render.</text>
+<text  x="50" y="671" text-anchor="start" font-size="20" font-weight="700" fill="#09685b">Comprobación</text>
+<text  x="299" y="671" text-anchor="start" font-size="20" font-weight="400" fill="#193e4b">GET /api/health consulta la base. Un SELECT por cod_cliente comprueba que el alta persiste.</text>
+</svg>

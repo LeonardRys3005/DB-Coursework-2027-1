@@ -1,0 +1,64 @@
+
+erDiagram
+    PASAJERO ||--o{ RESERVACION : realiza
+    VUELO ||--o{ RESERVACION : recibe
+    RESERVACION ||--o| PAGO : tiene
+    AEROLINEA ||--o{ VUELO : opera
+    AERONAVE ||--o{ VUELO : realiza
+    AEROPUERTO ||--o{ VUELO : origen
+    AEROPUERTO ||--o{ VUELO : destino
+
+    PASAJERO {
+        bigint id_pasajero PK
+        string nombre
+        string correo UK
+        string telefono
+    }
+
+    AEROPUERTO {
+        string codigo_iata PK
+        string nombre
+        string ciudad
+        string estado
+        string pais
+    }
+
+    AEROLINEA {
+        bigint id_aerolinea PK
+        string nombre
+        string pais_origen
+        string codigo_aerolinea UK
+    }
+
+    AERONAVE {
+        bigint id_aeronave PK
+        string matricula UK
+        string fabricante
+        string modelo
+        int anio_fabricacion
+    }
+
+    VUELO {
+        bigint id_vuelo PK
+        string numero_vuelo
+        date fecha_salida
+        time hora_salida
+        date fecha_llegada
+        time hora_llegada
+        int capacidad
+        string estado
+    }
+
+    RESERVACION {
+        bigint id_reservacion PK
+        timestamp fecha_reservacion
+        string estado
+    }
+
+    PAGO {
+        bigint id_pago PK
+        timestamp fecha_pago
+        decimal monto
+        string metodo_pago
+        string estado_pago
+    }

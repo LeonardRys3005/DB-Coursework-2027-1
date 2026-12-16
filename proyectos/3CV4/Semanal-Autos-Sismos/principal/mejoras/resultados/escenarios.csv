@@ -1,0 +1,5 @@
+﻿orden,nombre,pares,excluidos,coinciden,acuerdo_pct,jaccard
+1,Base,889,0,772,86.84,0.413
+2,Mismo año y celda,783,106,684,87.36,0.3884
+3,"Además, mismo tipo conocido",0,889,0,,
+4,Confirmados por revisión,0,889,0,,

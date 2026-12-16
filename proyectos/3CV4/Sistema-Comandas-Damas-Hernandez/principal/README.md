@@ -48,6 +48,8 @@ In Partial 1 we were assigned the earthquake warehouse: the *Seismic Data Visual
 
 | Screenshot | What it verifies |
 | --- | --- |
+| [EER model of the earthquake warehouse](docs/img/parcial-1/05-eer-sismos.png) | Our EER model in Chen notation ([`eer.png`](https://github.com/Samuel-Hdzx07/Proyecto-Asig-Sismos/blob/3618348/eer.png) in the fork): an earthquake (`SISMO`) is located in a state (`ENTIDAD_FEDERATIVA`), the `IMPACTA` relationship holds the affected population and risk, and both censuses are weak entities identified by state and year |
+| [From the EER model to the tables](docs/img/parcial-1/06-correspondencia-eer-tablas.png) | The warehouse has no separate relational diagram. This table, from the [correspondence with the published schema](https://github.com/Samuel-Hdzx07/Proyecto-Asig-Sismos/blob/3618348/correspondencia-con-el-esquema.pdf), shows which of the five star-schema tables holds each EER element and what is lost on the way, such as the census year or a shared state key |
 | [Original article](docs/img/parcial-1/01-articulo-original.png) | Title, authors, journal and DOI. The authors' e-mail addresses and ORCID iDs are blurred |
 | [Original repository and revision](docs/img/parcial-1/02-repositorio-revision.png) | The repository opened in Zen at commit `8569667`, the one we downloaded |
 | [Downloaded folder](docs/img/parcial-1/03-carpeta-descargada.png) | Samuel's clone started with `docker compose up -d` on 18 October: database and web page running |
@@ -92,13 +94,16 @@ In Partial 1 we were assigned the earthquake warehouse: the *Seismic Data Visual
 | [Repository cloned by Samuel-Hdzx07](docs/img/parcial-2/clon-Samuel-Hdzx07.png) | Hernandez Barrios Samuel Rodrigo's computer (Windows): the repository opened in VS Code at `55ba6ae` with the three warehouses |
 | Relational algebra queries and results: [I1](docs/img/parcial-2/consulta-01.png), [I2](docs/img/parcial-2/consulta-02.png) and [I3](docs/img/parcial-2/consulta-03.png) | Each expression run in RelaX on real sample rows, with its tree and result |
 | [Normalization analysis](docs/img/parcial-2/modelo-o-normalizacion.png) | The functional dependencies of each dimension of the earthquake warehouse |
+| [System diagram](docs/img/parcial-2/diagrama-sistema.png) | The four Mermaid diagrams already in the fuentes alternas READMEs, unchanged, drawn in the same style as our own architecture diagram ([sources](https://github.com/Actronix09/fuentes-alternas/blob/55ba6ae/README.md)). All three warehouses follow one pattern: the official source goes through a Python ETL into `staging`, then into a new fact joined to the article's original warehouse, read by the API dashboard and the original interface. Below it, the flow of earthquakes (SSN ↔ USGS ComCat), water (SACMEX reports) and public works (SHCP records) |
+| [Constraints of the earthquake warehouse](docs/img/parcial-2/restricciones-sismos.png) | Queried from `pg_constraint` on 14 December 2026 with the three warehouses started from a clean clone of `55ba6ae`. The original tables (`public`) and the cross-match tables (`dw`) with their primary keys, foreign keys, `UNIQUE` and `CHECK`. The original fact `fact_impacto_sismos_imputed` has its four foreign keys but no primary key; the new `fact_cruce_usgs` has one, references the article's `dim_sismos` and `dim_tiempo`, and its `CHECK` rules require a confirmed earthquake to carry its USGS event |
+| [Constraints of water and public works](docs/img/parcial-2/restricciones-agua-obras.png) | In water, the new reports fact never repeats a SACMEX folio (`UNIQUE (recurso, folio)`) and shares time and neighbourhood with the original warehouse. In public works, the origin `CHECK` rules require the folio and source URL for works imported from SHCP, and the administrative files reference `warehouse.fact_srft` |
 
 ## Partial 3
 
 - **Implementation.** The three improvements are on `main` of fuentes alternas. They run with `./iniciar.sh`, which executes each warehouse's ETL, and they are verified with `verificar.py`.
 - **Verification.** We compared each warehouse before and after with the same data and filters. Before-and-after screenshots were taken in Zen on 13 December 2026, with the stack started from a clean clone. The [42 checks of `verificar.py`](docs/img/parcial-3/verificacion.png) all pass ([output](https://github.com/Actronix09/BD-Sistema-de-Comandas/blob/92f4ca1/evidencias/entrega-final/asignado/parcial3/08-verificacion.txt)).
 - **Final models.** The original models were not changed. Each improvement adds a fact that references the original dimensions. The new tables are in [`sismos-usgs/db/01_esquema.sql`](https://github.com/Actronix09/fuentes-alternas/blob/55ba6ae/sismos-usgs/db/01_esquema.sql), [`agua-reportes-sacmex/app/sql/20_hechos.sql`](https://github.com/Actronix09/fuentes-alternas/blob/55ba6ae/agua-reportes-sacmex/app/sql/20_hechos.sql) and [`obra-publica-srft/db/04_srft.sql`](https://github.com/Actronix09/fuentes-alternas/blob/55ba6ae/obra-publica-srft/db/04_srft.sql).
-- **Demo.** [Submitted revision](https://github.com/Actronix09/fuentes-alternas/tree/55ba6ae). YouTube demo: *coming soon*. Samuel's analytical queries from Practices 9–12 are in [`sismos-usgs/practicas-9-12/`](https://github.com/Actronix09/fuentes-alternas/tree/55ba6ae/sismos-usgs/practicas-9-12).
+- **Demo.** [Submitted revision](https://github.com/Actronix09/fuentes-alternas/tree/55ba6ae). [YouTube demo, from 13:00 to 17:20](https://youtu.be/esat5GoIlaw?t=780): we start the three warehouses with `./iniciar.sh` and go through their dashboards. The same video introduces the repository at [1:30](https://youtu.be/esat5GoIlaw?t=90). Samuel's analytical queries from Practices 9–12 are in [`sismos-usgs/practicas-9-12/`](https://github.com/Actronix09/fuentes-alternas/tree/55ba6ae/sismos-usgs/practicas-9-12).
 - **Completed extras.** None.
 
 ### Evidence for Partial 3
@@ -110,6 +115,14 @@ In Partial 1 we were assigned the earthquake warehouse: the *Seismic Data Visual
 | Public works: SHCP records | [`69d898d`](https://github.com/Actronix09/fuentes-alternas/commit/69d898d) · `obra-publica-srft/app/etl.py`, `db/04_srft.sql`, `db/05_expedientes.sql` | [Before](docs/img/parcial-3/mejora-03-obras-antes.png) · [After](docs/img/parcial-3/mejora-03-obras-despues.png) · [Files](docs/img/parcial-3/mejora-03-obras-expedientes.png) | Before: sample data. After: 59 real works, MXN 58,834,555 approved and 58,803,711 paid, with their administrative files |
 
 [Automated checks](https://github.com/Actronix09/fuentes-alternas/blob/55ba6ae/verificar.py): 42 of 42 pass.
+
+**Tables of the system.** Each warehouse with its tables per schema, columns and rows counted with `count(*)`, taken on 14 December 2026 from a clean clone of `55ba6ae` after the full ETL:
+
+| Screenshot | What it verifies |
+| --- | --- |
+| [Earthquakes](docs/img/parcial-3/tablas-sismos.png) | 16 tables. `public` still holds the article's five tables with 319,592 earthquakes and 196,576 impact facts, next to the new `fact_cruce_usgs` (97,431 rows). `dw` holds the cross-match with the 340,547 earthquakes from both sources, and `staging` and `etl` hold the downloads and the log |
+| [Water](docs/img/parcial-3/tablas-agua.png) | 20 tables. The original 70,886 consumption records and 181 climate days, plus the 555,752 SACMEX reports in `dw` and in the original warehouse |
+| [Public works](docs/img/parcial-3/tablas-obras.png) | 39 tables (the yearly audit partitions are counted inside their table). The 59 SHCP works in the original tables and in `warehouse.fact_srft`; tables that only the municipality's own operation fills, such as reports or staff, stay empty |
 
 ## Contributions and credits
 

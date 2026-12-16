@@ -1,0 +1,13 @@
+OK  Estado inicial
+OK  Un par por estrato
+OK  Suma de registros
+OK  SSN sin tipo
+OK  Porcentaje sin denominador
+OK  Falta evidencia revierte el lote
+OK  Fecha imposible revierte el lote
+OK  Decisión fuera del dominio revierte el lote
+OK  Clave de par inexistente revierte el lote
+OK  Clave repetida revierte el lote
+OK  Solo se aplica la fila de ensayo completa
+OK  El caso indeterminado no se cuenta como confirmado
+Fin de las pruebas. La base en memoria se ha descartado.
