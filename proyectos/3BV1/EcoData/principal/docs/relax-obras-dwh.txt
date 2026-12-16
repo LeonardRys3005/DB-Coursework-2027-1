@@ -1,0 +1,1586 @@
+group: Obras publicas DWH
+
+dim_region = {
+region_key:number, region_id:string, comunidad:string, barrio:string
+1,'REG-001-1','Temascaltepec de González','La Loma'
+2,'REG-001-2','Temascaltepec de González','Centro'
+3,'REG-001-3','Temascaltepec de González','San Miguel'
+4,'REG-002-1','San Juan de las Huertas','La Cruz'
+5,'REG-002-2','San Juan de las Huertas','La Paz'
+6,'REG-002-3','San Juan de las Huertas','El Barrio'
+7,'REG-003-1','San José Ixtapan','La Loma'
+8,'REG-003-2','San José Ixtapan','El Triunfo'
+9,'REG-003-3','San José Ixtapan','La Paz'
+10,'REG-004-1','San Diego del Nichi','La Paz'
+11,'REG-004-2','San Diego del Nichi','El Progreso'
+12,'REG-004-3','San Diego del Nichi','Centro'
+13,'REG-005-1','San Francisco Oxtotilpan','Centro'
+14,'REG-005-2','San Francisco Oxtotilpan','La Loma'
+15,'REG-005-3','San Francisco Oxtotilpan','La Cruz'
+16,'REG-006-1','San Lucas','La Cruz'
+17,'REG-006-2','San Lucas','El Triunfo'
+18,'REG-006-3','San Lucas','Centro'
+19,'REG-007-1','San Pedro de los Baños','El Triunfo'
+20,'REG-007-2','San Pedro de los Baños','La Cruz'
+21,'REG-007-3','San Pedro de los Baños','El Progreso'
+22,'REG-008-1','Santa Ana Zicatecoyan','La Cruz'
+23,'REG-008-2','Santa Ana Zicatecoyan','La Unión'
+24,'REG-008-3','Santa Ana Zicatecoyan','San Miguel'
+25,'REG-009-1','Santa María Nativitas','Centro'
+26,'REG-009-2','Santa María Nativitas','El Barrio'
+27,'REG-009-3','Santa María Nativitas','El Progreso'
+28,'REG-010-1','Santiago Tlacotepec','La Esperanza'
+29,'REG-010-2','Santiago Tlacotepec','San Miguel'
+30,'REG-010-3','Santiago Tlacotepec','El Barrio'
+31,'REG-011-1','El Carmen','La Cruz'
+32,'REG-011-2','El Carmen','La Esperanza'
+33,'REG-011-3','El Carmen','La Loma'
+34,'REG-012-1','La Ciénega','La Loma'
+35,'REG-012-2','La Ciénega','El Progreso'
+36,'REG-012-3','La Ciénega','La Paz'
+37,'REG-013-1','El Rincón','La Esperanza'
+38,'REG-013-2','El Rincón','La Paz'
+39,'REG-013-3','El Rincón','San Miguel'
+40,'REG-014-1','La Cofradía','Centro'
+41,'REG-014-2','La Cofradía','La Unión'
+42,'REG-014-3','La Cofradía','La Loma'
+43,'REG-015-1','El Cerrito','El Progreso'
+44,'REG-015-2','El Cerrito','La Loma'
+45,'REG-015-3','El Cerrito','San Miguel'
+46,'REG-016-1','La Presa','La Paz'
+47,'REG-016-2','La Presa','La Esperanza'
+48,'REG-016-3','La Presa','La Cruz'
+49,'REG-017-1','El Aguacate','La Loma'
+50,'REG-017-2','El Aguacate','Centro'
+51,'REG-017-3','El Aguacate','La Cruz'
+52,'REG-018-1','La Estancia','San Miguel'
+53,'REG-018-2','La Estancia','La Loma'
+54,'REG-018-3','La Estancia','La Cruz'
+55,'REG-019-1','El Capulín','La Loma'
+56,'REG-019-2','El Capulín','El Progreso'
+57,'REG-019-3','El Capulín','San Miguel'
+58,'REG-020-1','La Laguna','La Unión'
+59,'REG-020-2','La Laguna','La Esperanza'
+60,'REG-020-3','La Laguna','El Barrio'
+61,'REG-021-1','El Ocote','La Esperanza'
+62,'REG-021-2','El Ocote','La Paz'
+63,'REG-021-3','El Ocote','La Cruz'
+64,'REG-022-1','La Palmilla','San Miguel'
+65,'REG-022-2','La Palmilla','La Loma'
+66,'REG-022-3','La Palmilla','El Barrio'
+67,'REG-023-1','El Potrero','El Triunfo'
+68,'REG-023-2','El Potrero','La Cruz'
+69,'REG-023-3','El Potrero','El Barrio'
+70,'REG-024-1','La Raya','La Unión'
+71,'REG-024-2','La Raya','El Progreso'
+72,'REG-024-3','La Raya','San Miguel'
+73,'REG-025-1','El Salto','El Triunfo'
+74,'REG-025-2','El Salto','La Cruz'
+75,'REG-025-3','El Salto','La Esperanza'
+76,'REG-026-1','La Soledad','Centro'
+77,'REG-026-2','La Soledad','La Cruz'
+78,'REG-026-3','La Soledad','La Paz'
+79,'REG-027-1','El Tule','La Esperanza'
+80,'REG-027-2','El Tule','El Progreso'
+81,'REG-027-3','El Tule','San Miguel'
+82,'REG-028-1','La Venta','La Loma'
+83,'REG-028-2','La Venta','La Cruz'
+84,'REG-028-3','La Venta','La Esperanza'
+85,'REG-029-1','El Zapote','La Cruz'
+86,'REG-029-2','El Zapote','La Unión'
+87,'REG-029-3','El Zapote','El Progreso'
+88,'REG-030-1','Los Alamos','La Unión'
+89,'REG-030-2','Los Alamos','El Barrio'
+90,'REG-030-3','Los Alamos','San Miguel'
+91,'REG-031-1','Los Arrayanes','El Barrio'
+92,'REG-031-2','Los Arrayanes','La Cruz'
+93,'REG-031-3','Los Arrayanes','San Miguel'
+94,'REG-032-1','Los Cedros','La Paz'
+95,'REG-032-2','Los Cedros','El Progreso'
+96,'REG-032-3','Los Cedros','El Triunfo'
+97,'REG-033-1','Los Pinos','La Esperanza'
+98,'REG-033-2','Los Pinos','La Cruz'
+99,'REG-033-3','Los Pinos','El Barrio'
+100,'REG-034-1','Rancho Viejo','El Triunfo'
+101,'REG-034-2','Rancho Viejo','La Unión'
+102,'REG-034-3','Rancho Viejo','La Loma'
+103,'REG-035-1','San Agustín','Centro'
+104,'REG-035-2','San Agustín','La Loma'
+105,'REG-035-3','San Agustín','El Barrio'
+106,'REG-036-1','San Antonio','El Barrio'
+107,'REG-036-2','San Antonio','El Progreso'
+108,'REG-036-3','San Antonio','La Loma'
+109,'REG-037-1','San Bartolo','El Progreso'
+110,'REG-037-2','San Bartolo','La Paz'
+111,'REG-037-3','San Bartolo','La Unión'
+112,'REG-038-1','San Cristóbal','El Triunfo'
+113,'REG-038-2','San Cristóbal','San Miguel'
+114,'REG-038-3','San Cristóbal','Centro'
+115,'REG-039-1','San Felipe','La Loma'
+116,'REG-039-2','San Felipe','El Triunfo'
+117,'REG-039-3','San Felipe','San Miguel'
+118,'REG-040-1','San Isidro','La Esperanza'
+119,'REG-040-2','San Isidro','La Loma'
+120,'REG-040-3','San Isidro','San Miguel'
+121,'REG-041-1','San José','El Progreso'
+122,'REG-041-2','San José','El Barrio'
+123,'REG-041-3','San José','La Unión'
+124,'REG-042-1','San Miguel','Centro'
+125,'REG-042-2','San Miguel','San Miguel'
+126,'REG-042-3','San Miguel','El Barrio'
+127,'REG-043-1','San Nicolás','El Triunfo'
+128,'REG-043-2','San Nicolás','La Loma'
+129,'REG-043-3','San Nicolás','San Miguel'
+130,'REG-044-1','San Pablo','El Triunfo'
+131,'REG-044-2','San Pablo','La Cruz'
+132,'REG-044-3','San Pablo','El Barrio'
+133,'REG-045-1','San Pedro','La Esperanza'
+134,'REG-045-2','San Pedro','El Barrio'
+135,'REG-045-3','San Pedro','Centro'
+136,'REG-046-1','San Rafael','La Paz'
+137,'REG-046-2','San Rafael','La Esperanza'
+138,'REG-046-3','San Rafael','La Unión'
+139,'REG-047-1','San Sebastián','Centro'
+140,'REG-047-2','San Sebastián','La Loma'
+141,'REG-047-3','San Sebastián','La Esperanza'
+142,'REG-048-1','Santa Cruz','San Miguel'
+143,'REG-048-2','Santa Cruz','La Cruz'
+144,'REG-048-3','Santa Cruz','Centro'
+145,'REG-049-1','Santa Elena','La Cruz'
+146,'REG-049-2','Santa Elena','La Loma'
+147,'REG-049-3','Santa Elena','El Triunfo'
+148,'REG-050-1','Santa Fe','La Unión'
+149,'REG-050-2','Santa Fe','La Loma'
+150,'REG-050-3','Santa Fe','El Barrio'
+151,'REG-051-1','Santa Lucía','El Barrio'
+152,'REG-051-2','Santa Lucía','La Unión'
+153,'REG-051-3','Santa Lucía','La Paz'
+154,'REG-052-1','Santa Rosa','San Miguel'
+155,'REG-052-2','Santa Rosa','El Triunfo'
+156,'REG-052-3','Santa Rosa','El Progreso'
+157,'REG-053-1','Santiago','La Cruz'
+158,'REG-053-2','Santiago','El Triunfo'
+159,'REG-053-3','Santiago','La Paz'
+160,'REG-054-1','Santo Domingo','San Miguel'
+161,'REG-054-2','Santo Domingo','El Progreso'
+162,'REG-054-3','Santo Domingo','La Esperanza'
+163,'REG-055-1','Valle de Bravo','La Unión'
+164,'REG-055-2','Valle de Bravo','El Triunfo'
+165,'REG-055-3','Valle de Bravo','La Paz'
+166,'REG-001-1','Temascaltepec de González','La Loma'
+167,'REG-001-2','Temascaltepec de González','Centro'
+168,'REG-001-3','Temascaltepec de González','San Miguel'
+169,'REG-002-1','San Juan de las Huertas','La Cruz'
+170,'REG-002-2','San Juan de las Huertas','La Paz'
+171,'REG-002-3','San Juan de las Huertas','El Barrio'
+172,'REG-003-1','San José Ixtapan','La Loma'
+173,'REG-003-2','San José Ixtapan','El Triunfo'
+174,'REG-003-3','San José Ixtapan','La Paz'
+175,'REG-004-1','San Diego del Nichi','La Paz'
+176,'REG-004-2','San Diego del Nichi','El Progreso'
+177,'REG-004-3','San Diego del Nichi','Centro'
+178,'REG-005-1','San Francisco Oxtotilpan','Centro'
+179,'REG-005-2','San Francisco Oxtotilpan','La Loma'
+180,'REG-005-3','San Francisco Oxtotilpan','La Cruz'
+181,'REG-006-1','San Lucas','La Cruz'
+182,'REG-006-2','San Lucas','El Triunfo'
+183,'REG-006-3','San Lucas','Centro'
+184,'REG-007-1','San Pedro de los Baños','El Triunfo'
+185,'REG-007-2','San Pedro de los Baños','La Cruz'
+186,'REG-007-3','San Pedro de los Baños','El Progreso'
+187,'REG-008-1','Santa Ana Zicatecoyan','La Cruz'
+188,'REG-008-2','Santa Ana Zicatecoyan','La Unión'
+189,'REG-008-3','Santa Ana Zicatecoyan','San Miguel'
+190,'REG-009-1','Santa María Nativitas','Centro'
+191,'REG-009-2','Santa María Nativitas','El Barrio'
+192,'REG-009-3','Santa María Nativitas','El Progreso'
+193,'REG-010-1','Santiago Tlacotepec','La Esperanza'
+194,'REG-010-2','Santiago Tlacotepec','San Miguel'
+195,'REG-010-3','Santiago Tlacotepec','El Barrio'
+196,'REG-011-1','El Carmen','La Cruz'
+197,'REG-011-2','El Carmen','La Esperanza'
+198,'REG-011-3','El Carmen','La Loma'
+199,'REG-012-1','La Ciénega','La Loma'
+200,'REG-012-2','La Ciénega','El Progreso'
+201,'REG-012-3','La Ciénega','La Paz'
+202,'REG-013-1','El Rincón','La Esperanza'
+203,'REG-013-2','El Rincón','La Paz'
+204,'REG-013-3','El Rincón','San Miguel'
+205,'REG-014-1','La Cofradía','Centro'
+206,'REG-014-2','La Cofradía','La Unión'
+207,'REG-014-3','La Cofradía','La Loma'
+208,'REG-015-1','El Cerrito','El Progreso'
+209,'REG-015-2','El Cerrito','La Loma'
+210,'REG-015-3','El Cerrito','San Miguel'
+211,'REG-016-1','La Presa','La Paz'
+212,'REG-016-2','La Presa','La Esperanza'
+213,'REG-016-3','La Presa','La Cruz'
+214,'REG-017-1','El Aguacate','La Loma'
+215,'REG-017-2','El Aguacate','Centro'
+216,'REG-017-3','El Aguacate','La Cruz'
+217,'REG-018-1','La Estancia','San Miguel'
+218,'REG-018-2','La Estancia','La Loma'
+219,'REG-018-3','La Estancia','La Cruz'
+220,'REG-019-1','El Capulín','La Loma'
+221,'REG-019-2','El Capulín','El Progreso'
+222,'REG-019-3','El Capulín','San Miguel'
+223,'REG-020-1','La Laguna','La Unión'
+224,'REG-020-2','La Laguna','La Esperanza'
+225,'REG-020-3','La Laguna','El Barrio'
+226,'REG-021-1','El Ocote','La Esperanza'
+227,'REG-021-2','El Ocote','La Paz'
+228,'REG-021-3','El Ocote','La Cruz'
+229,'REG-022-1','La Palmilla','San Miguel'
+230,'REG-022-2','La Palmilla','La Loma'
+231,'REG-022-3','La Palmilla','El Barrio'
+232,'REG-023-1','El Potrero','El Triunfo'
+233,'REG-023-2','El Potrero','La Cruz'
+234,'REG-023-3','El Potrero','El Barrio'
+235,'REG-024-1','La Raya','La Unión'
+236,'REG-024-2','La Raya','El Progreso'
+237,'REG-024-3','La Raya','San Miguel'
+238,'REG-025-1','El Salto','El Triunfo'
+239,'REG-025-2','El Salto','La Cruz'
+240,'REG-025-3','El Salto','La Esperanza'
+241,'REG-026-1','La Soledad','Centro'
+242,'REG-026-2','La Soledad','La Cruz'
+243,'REG-026-3','La Soledad','La Paz'
+244,'REG-027-1','El Tule','La Esperanza'
+245,'REG-027-2','El Tule','El Progreso'
+246,'REG-027-3','El Tule','San Miguel'
+247,'REG-028-1','La Venta','La Loma'
+248,'REG-028-2','La Venta','La Cruz'
+249,'REG-028-3','La Venta','La Esperanza'
+250,'REG-029-1','El Zapote','La Cruz'
+251,'REG-029-2','El Zapote','La Unión'
+252,'REG-029-3','El Zapote','El Progreso'
+253,'REG-030-1','Los Alamos','La Unión'
+254,'REG-030-2','Los Alamos','El Barrio'
+255,'REG-030-3','Los Alamos','San Miguel'
+256,'REG-031-1','Los Arrayanes','El Barrio'
+257,'REG-031-2','Los Arrayanes','La Cruz'
+258,'REG-031-3','Los Arrayanes','San Miguel'
+259,'REG-032-1','Los Cedros','La Paz'
+260,'REG-032-2','Los Cedros','El Progreso'
+261,'REG-032-3','Los Cedros','El Triunfo'
+262,'REG-033-1','Los Pinos','La Esperanza'
+263,'REG-033-2','Los Pinos','La Cruz'
+264,'REG-033-3','Los Pinos','El Barrio'
+265,'REG-034-1','Rancho Viejo','El Triunfo'
+266,'REG-034-2','Rancho Viejo','La Unión'
+267,'REG-034-3','Rancho Viejo','La Loma'
+268,'REG-035-1','San Agustín','Centro'
+269,'REG-035-2','San Agustín','La Loma'
+270,'REG-035-3','San Agustín','El Barrio'
+271,'REG-036-1','San Antonio','El Barrio'
+272,'REG-036-2','San Antonio','El Progreso'
+273,'REG-036-3','San Antonio','La Loma'
+274,'REG-037-1','San Bartolo','El Progreso'
+275,'REG-037-2','San Bartolo','La Paz'
+276,'REG-037-3','San Bartolo','La Unión'
+277,'REG-038-1','San Cristóbal','El Triunfo'
+278,'REG-038-2','San Cristóbal','San Miguel'
+279,'REG-038-3','San Cristóbal','Centro'
+280,'REG-039-1','San Felipe','La Loma'
+281,'REG-039-2','San Felipe','El Triunfo'
+282,'REG-039-3','San Felipe','San Miguel'
+283,'REG-040-1','San Isidro','La Esperanza'
+284,'REG-040-2','San Isidro','La Loma'
+285,'REG-040-3','San Isidro','San Miguel'
+286,'REG-041-1','San José','El Progreso'
+287,'REG-041-2','San José','El Barrio'
+288,'REG-041-3','San José','La Unión'
+289,'REG-042-1','San Miguel','Centro'
+290,'REG-042-2','San Miguel','San Miguel'
+291,'REG-042-3','San Miguel','El Barrio'
+292,'REG-043-1','San Nicolás','El Triunfo'
+293,'REG-043-2','San Nicolás','La Loma'
+294,'REG-043-3','San Nicolás','San Miguel'
+295,'REG-044-1','San Pablo','El Triunfo'
+296,'REG-044-2','San Pablo','La Cruz'
+297,'REG-044-3','San Pablo','El Barrio'
+298,'REG-045-1','San Pedro','La Esperanza'
+299,'REG-045-2','San Pedro','El Barrio'
+300,'REG-045-3','San Pedro','Centro'
+301,'REG-046-1','San Rafael','La Paz'
+302,'REG-046-2','San Rafael','La Esperanza'
+303,'REG-046-3','San Rafael','La Unión'
+304,'REG-047-1','San Sebastián','Centro'
+305,'REG-047-2','San Sebastián','La Loma'
+306,'REG-047-3','San Sebastián','La Esperanza'
+307,'REG-048-1','Santa Cruz','San Miguel'
+308,'REG-048-2','Santa Cruz','La Cruz'
+309,'REG-048-3','Santa Cruz','Centro'
+310,'REG-049-1','Santa Elena','La Cruz'
+311,'REG-049-2','Santa Elena','La Loma'
+312,'REG-049-3','Santa Elena','El Triunfo'
+313,'REG-050-1','Santa Fe','La Unión'
+314,'REG-050-2','Santa Fe','La Loma'
+315,'REG-050-3','Santa Fe','El Barrio'
+316,'REG-051-1','Santa Lucía','El Barrio'
+317,'REG-051-2','Santa Lucía','La Unión'
+318,'REG-051-3','Santa Lucía','La Paz'
+319,'REG-052-1','Santa Rosa','San Miguel'
+320,'REG-052-2','Santa Rosa','El Triunfo'
+321,'REG-052-3','Santa Rosa','El Progreso'
+322,'REG-053-1','Santiago','La Cruz'
+323,'REG-053-2','Santiago','El Triunfo'
+324,'REG-053-3','Santiago','La Paz'
+325,'REG-054-1','Santo Domingo','San Miguel'
+326,'REG-054-2','Santo Domingo','El Progreso'
+327,'REG-054-3','Santo Domingo','La Esperanza'
+328,'REG-055-1','Valle de Bravo','La Unión'
+329,'REG-055-2','Valle de Bravo','El Triunfo'
+330,'REG-055-3','Valle de Bravo','La Paz'
+}
+
+dim_obra = {
+obra_key:number, obra_id:string, nombre_obra:string, etapa_nombre:string, estado_nombre:string, region_key:number
+1,'OBRA-0001','Construcción de puente peatonal #1','Supervisión','Activa',109
+2,'OBRA-0002','Pavimentación de calle #2','Licitación','Inactiva',103
+3,'OBRA-0003','Mejoramiento de vivienda #3','Planeación','Activa',105
+4,'OBRA-0004','Construcción de módulo de salud #4','Cierre','Activa',35
+5,'OBRA-0005','Rehabilitación de edificio municipal #5','Ejecución','Activa',7
+6,'OBRA-0006','Mejoramiento de camino vecinal #6','Cierre','Activa',151
+7,'OBRA-0007','Construcción de escuela primaria #7','Cierre','Inactiva',55
+8,'OBRA-0008','Mejoramiento de camino vecinal #8','Planeación','Activa',21
+9,'OBRA-0009','Construcción de cancha deportiva #9','Cierre','Activa',163
+10,'OBRA-0010','Rehabilitación de camino rural #10','Licitación','Activa',42
+11,'OBRA-0011','Instalación de alumbrado público #11','Ejecución','Activa',107
+12,'OBRA-0012','Construcción de puente peatonal #12','Licitación','Activa',154
+13,'OBRA-0013','Rehabilitación de edificio municipal #13','Cierre','Activa',100
+14,'OBRA-0014','Construcción de cancha deportiva #14','Licitación','Activa',50
+15,'OBRA-0015','Remodelación de plaza principal #15','Licitación','Activa',54
+16,'OBRA-0016','Pavimentación de calle #16','Ejecución','Inactiva',28
+17,'OBRA-0017','Mejoramiento de camino vecinal #17','Ejecución','Activa',158
+18,'OBRA-0018','Construcción de drenaje pluvial #18','Planeación','Activa',33
+19,'OBRA-0019','Remodelación de parque #19','Ejecución','Activa',146
+20,'OBRA-0020','Pavimentación de calle #20','Licitación','Activa',36
+21,'OBRA-0021','Construcción de puente peatonal #21','Cierre','Activa',64
+22,'OBRA-0022','Construcción de cancha deportiva #22','Ejecución','Activa',73
+23,'OBRA-0023','Mejoramiento de vivienda #23','Planeación','Activa',28
+24,'OBRA-0024','Rehabilitación de camino rural #24','Planeación','Activa',85
+25,'OBRA-0025','Construcción de drenaje pluvial #25','Cierre','Inactiva',163
+26,'OBRA-0026','Mejoramiento de camino vecinal #26','Cierre','Activa',55
+27,'OBRA-0027','Construcción de mercado municipal #27','Ejecución','Inactiva',81
+28,'OBRA-0028','Construcción de biblioteca pública #28','Licitación','Activa',144
+29,'OBRA-0029','Rehabilitación de camino rural #29','Planeación','Activa',159
+30,'OBRA-0030','Construcción de muro de contención #30','Ejecución','Activa',77
+31,'OBRA-0031','Ampliación de red de agua potable #31','Cierre','Activa',22
+32,'OBRA-0032','Construcción de escuela primaria #32','Cierre','Inactiva',92
+33,'OBRA-0033','Construcción de puente peatonal #33','Licitación','Activa',33
+34,'OBRA-0034','Remodelación de plaza principal #34','Ejecución','Activa',24
+35,'OBRA-0035','Mejoramiento de vivienda #35','Cierre','Activa',29
+36,'OBRA-0036','Mejoramiento de vivienda #36','Licitación','Activa',12
+37,'OBRA-0037','Remodelación de parque #37','Supervisión','Activa',99
+38,'OBRA-0038','Construcción de escuela primaria #38','Cierre','Activa',118
+39,'OBRA-0039','Construcción de sistema de alcantarillado #39','Licitación','Activa',12
+40,'OBRA-0040','Mejoramiento de camino vecinal #40','Licitación','Activa',129
+41,'OBRA-0041','Construcción de escuela primaria #41','Supervisión','Activa',162
+42,'OBRA-0042','Pavimentación de avenida principal #42','Supervisión','Activa',113
+43,'OBRA-0043','Construcción de escuela primaria #43','Cierre','Activa',68
+44,'OBRA-0044','Rehabilitación de edificio municipal #44','Licitación','Inactiva',103
+45,'OBRA-0045','Construcción de escuela primaria #45','Cierre','Activa',93
+46,'OBRA-0046','Construcción de mercado municipal #46','Supervisión','Activa',107
+47,'OBRA-0047','Mejoramiento de camino vecinal #47','Cierre','Inactiva',131
+48,'OBRA-0048','Construcción de cancha deportiva #48','Cierre','Activa',3
+49,'OBRA-0049','Pavimentación de calle #49','Licitación','Activa',45
+50,'OBRA-0050','Mejoramiento de camino vecinal #50','Ejecución','Activa',125
+51,'OBRA-0051','Construcción de mercado municipal #51','Cierre','Activa',122
+52,'OBRA-0052','Rehabilitación de edificio municipal #52','Licitación','Activa',118
+53,'OBRA-0053','Remodelación de plaza principal #53','Supervisión','Activa',150
+54,'OBRA-0054','Ampliación de red de agua potable #54','Cierre','Activa',135
+55,'OBRA-0055','Construcción de muro de contención #55','Supervisión','Activa',150
+56,'OBRA-0056','Construcción de sistema de alcantarillado #56','Planeación','Activa',147
+57,'OBRA-0057','Construcción de escuela primaria #57','Planeación','Activa',81
+58,'OBRA-0058','Rehabilitación de edificio municipal #58','Licitación','Activa',47
+59,'OBRA-0059','Construcción de centro de salud #59','Licitación','Activa',130
+60,'OBRA-0060','Remodelación de parque #60','Cierre','Inactiva',10
+61,'OBRA-0061','Pavimentación de avenida principal #61','Cierre','Activa',9
+62,'OBRA-0062','Construcción de sistema de alcantarillado #62','Ejecución','Inactiva',118
+63,'OBRA-0063','Mejoramiento de vivienda #63','Ejecución','Inactiva',39
+64,'OBRA-0064','Remodelación de plaza principal #64','Ejecución','Activa',91
+65,'OBRA-0065','Remodelación de plaza principal #65','Licitación','Activa',18
+66,'OBRA-0066','Rehabilitación de camino rural #66','Supervisión','Activa',22
+67,'OBRA-0067','Construcción de sistema de alcantarillado #67','Cierre','Activa',131
+68,'OBRA-0068','Remodelación de parque #68','Supervisión','Activa',70
+69,'OBRA-0069','Pavimentación de calle #69','Licitación','Activa',2
+70,'OBRA-0070','Construcción de centro de salud #70','Supervisión','Activa',23
+71,'OBRA-0071','Construcción de puente peatonal #71','Supervisión','Activa',128
+72,'OBRA-0072','Mejoramiento de vivienda #72','Cierre','Activa',101
+73,'OBRA-0073','Pavimentación de calle #73','Supervisión','Activa',109
+74,'OBRA-0074','Construcción de biblioteca pública #74','Planeación','Activa',31
+75,'OBRA-0075','Pavimentación de avenida principal #75','Ejecución','Activa',122
+76,'OBRA-0076','Construcción de mercado municipal #76','Ejecución','Activa',102
+77,'OBRA-0077','Construcción de puente peatonal #77','Cierre','Activa',41
+78,'OBRA-0078','Construcción de escuela primaria #78','Ejecución','Activa',128
+79,'OBRA-0079','Construcción de escuela primaria #79','Licitación','Activa',137
+80,'OBRA-0080','Construcción de puente peatonal #80','Cierre','Activa',47
+81,'OBRA-0081','Construcción de centro de salud #81','Ejecución','Activa',108
+82,'OBRA-0082','Rehabilitación de camino rural #82','Cierre','Inactiva',104
+83,'OBRA-0083','Rehabilitación de camino rural #83','Supervisión','Activa',146
+84,'OBRA-0084','Remodelación de parque #84','Planeación','Inactiva',2
+85,'OBRA-0085','Ampliación de red de agua potable #85','Cierre','Activa',69
+86,'OBRA-0086','Construcción de biblioteca pública #86','Planeación','Activa',47
+87,'OBRA-0087','Remodelación de parque #87','Licitación','Activa',109
+88,'OBRA-0088','Pavimentación de calle #88','Ejecución','Activa',116
+89,'OBRA-0089','Rehabilitación de edificio municipal #89','Licitación','Activa',29
+90,'OBRA-0090','Construcción de centro de salud #90','Cierre','Activa',146
+91,'OBRA-0091','Rehabilitación de camino rural #91','Licitación','Activa',152
+92,'OBRA-0092','Pavimentación de calle #92','Planeación','Activa',96
+93,'OBRA-0093','Pavimentación de calle #93','Planeación','Activa',112
+94,'OBRA-0094','Pavimentación de avenida principal #94','Planeación','Activa',29
+95,'OBRA-0095','Construcción de escuela primaria #95','Ejecución','Activa',63
+96,'OBRA-0096','Remodelación de plaza principal #96','Planeación','Activa',78
+97,'OBRA-0097','Construcción de muro de contención #97','Cierre','Activa',82
+98,'OBRA-0098','Construcción de drenaje pluvial #98','Supervisión','Activa',142
+99,'OBRA-0099','Construcción de muro de contención #99','Supervisión','Activa',26
+100,'OBRA-0100','Rehabilitación de camino rural #100','Cierre','Activa',31
+101,'OBRA-0101','Construcción de drenaje pluvial #101','Supervisión','Activa',13
+102,'OBRA-0102','Rehabilitación de edificio municipal #102','Licitación','Activa',84
+103,'OBRA-0103','Remodelación de plaza principal #103','Licitación','Activa',75
+104,'OBRA-0104','Remodelación de parque #104','Supervisión','Activa',113
+105,'OBRA-0105','Rehabilitación de edificio municipal #105','Licitación','Activa',22
+106,'OBRA-0106','Remodelación de plaza principal #106','Supervisión','Activa',149
+107,'OBRA-0107','Construcción de drenaje pluvial #107','Planeación','Inactiva',92
+108,'OBRA-0108','Remodelación de plaza principal #108','Planeación','Activa',86
+109,'OBRA-0109','Construcción de centro de salud #109','Planeación','Inactiva',87
+110,'OBRA-0110','Construcción de biblioteca pública #110','Supervisión','Activa',151
+111,'OBRA-0111','Construcción de cancha deportiva #111','Licitación','Activa',52
+112,'OBRA-0112','Remodelación de parque #112','Licitación','Activa',121
+113,'OBRA-0113','Construcción de puente peatonal #113','Supervisión','Activa',54
+114,'OBRA-0114','Rehabilitación de edificio municipal #114','Ejecución','Activa',143
+115,'OBRA-0115','Construcción de puente peatonal #115','Supervisión','Activa',147
+116,'OBRA-0116','Construcción de biblioteca pública #116','Ejecución','Activa',65
+117,'OBRA-0117','Construcción de módulo de salud #117','Cierre','Inactiva',4
+118,'OBRA-0118','Pavimentación de calle #118','Ejecución','Activa',120
+119,'OBRA-0119','Construcción de muro de contención #119','Ejecución','Activa',23
+120,'OBRA-0120','Construcción de cancha deportiva #120','Cierre','Activa',40
+121,'OBRA-0121','Mejoramiento de camino vecinal #121','Cierre','Activa',131
+122,'OBRA-0122','Construcción de puente peatonal #122','Supervisión','Activa',117
+123,'OBRA-0123','Remodelación de parque #123','Ejecución','Activa',3
+124,'OBRA-0124','Construcción de muro de contención #124','Supervisión','Activa',130
+125,'OBRA-0125','Construcción de cancha deportiva #125','Licitación','Inactiva',79
+126,'OBRA-0126','Rehabilitación de edificio municipal #126','Planeación','Activa',67
+127,'OBRA-0127','Rehabilitación de edificio municipal #127','Cierre','Activa',104
+128,'OBRA-0128','Construcción de mercado municipal #128','Cierre','Inactiva',52
+129,'OBRA-0129','Construcción de puente peatonal #129','Planeación','Activa',15
+130,'OBRA-0130','Pavimentación de avenida principal #130','Licitación','Activa',80
+131,'OBRA-0131','Construcción de módulo de salud #131','Ejecución','Inactiva',157
+132,'OBRA-0132','Remodelación de plaza principal #132','Cierre','Activa',103
+133,'OBRA-0133','Pavimentación de calle #133','Cierre','Activa',23
+134,'OBRA-0134','Remodelación de plaza principal #134','Cierre','Activa',5
+135,'OBRA-0135','Pavimentación de calle #135','Supervisión','Activa',96
+136,'OBRA-0136','Construcción de escuela primaria #136','Cierre','Activa',12
+137,'OBRA-0137','Rehabilitación de edificio municipal #137','Licitación','Inactiva',17
+138,'OBRA-0138','Rehabilitación de edificio municipal #138','Cierre','Activa',78
+139,'OBRA-0139','Rehabilitación de edificio municipal #139','Cierre','Activa',49
+140,'OBRA-0140','Construcción de cancha deportiva #140','Ejecución','Activa',106
+141,'OBRA-0141','Construcción de cancha deportiva #141','Cierre','Activa',75
+142,'OBRA-0142','Construcción de escuela primaria #142','Licitación','Activa',47
+143,'OBRA-0143','Remodelación de plaza principal #143','Licitación','Activa',151
+144,'OBRA-0144','Construcción de centro de salud #144','Planeación','Activa',69
+145,'OBRA-0145','Rehabilitación de edificio municipal #145','Supervisión','Inactiva',116
+146,'OBRA-0146','Construcción de mercado municipal #146','Licitación','Activa',91
+147,'OBRA-0147','Construcción de centro de salud #147','Supervisión','Activa',30
+148,'OBRA-0148','Construcción de drenaje pluvial #148','Supervisión','Activa',126
+149,'OBRA-0149','Remodelación de parque #149','Planeación','Activa',39
+150,'OBRA-0150','Construcción de mercado municipal #150','Cierre','Activa',73
+151,'OBRA-0151','Construcción de escuela primaria #151','Cierre','Inactiva',1
+152,'OBRA-0152','Mejoramiento de camino vecinal #152','Licitación','Activa',129
+153,'OBRA-0153','Rehabilitación de camino rural #153','Supervisión','Activa',104
+154,'OBRA-0154','Construcción de biblioteca pública #154','Planeación','Activa',125
+155,'OBRA-0155','Construcción de muro de contención #155','Ejecución','Activa',148
+156,'OBRA-0156','Pavimentación de calle #156','Ejecución','Inactiva',91
+157,'OBRA-0157','Construcción de sistema de alcantarillado #157','Licitación','Activa',68
+158,'OBRA-0158','Construcción de módulo de salud #158','Licitación','Activa',153
+159,'OBRA-0159','Construcción de escuela primaria #159','Planeación','Activa',75
+160,'OBRA-0160','Construcción de muro de contención #160','Supervisión','Activa',146
+161,'OBRA-0161','Mejoramiento de camino vecinal #161','Planeación','Inactiva',1
+162,'OBRA-0162','Construcción de biblioteca pública #162','Ejecución','Activa',141
+163,'OBRA-0163','Remodelación de plaza principal #163','Planeación','Inactiva',45
+164,'OBRA-0164','Mejoramiento de vivienda #164','Cierre','Activa',67
+165,'OBRA-0165','Construcción de sistema de alcantarillado #165','Cierre','Activa',100
+166,'OBRA-0166','Construcción de drenaje pluvial #166','Licitación','Activa',47
+167,'OBRA-0167','Pavimentación de calle #167','Licitación','Activa',35
+168,'OBRA-0168','Instalación de alumbrado público #168','Supervisión','Activa',15
+169,'OBRA-0169','Construcción de sistema de alcantarillado #169','Licitación','Activa',110
+170,'OBRA-0170','Mejoramiento de camino vecinal #170','Ejecución','Activa',107
+171,'OBRA-0171','Ampliación de red de agua potable #171','Planeación','Activa',156
+172,'OBRA-0172','Construcción de módulo de salud #172','Licitación','Activa',162
+173,'OBRA-0173','Construcción de centro de salud #173','Supervisión','Activa',111
+174,'OBRA-0174','Construcción de puente peatonal #174','Licitación','Activa',95
+175,'OBRA-0175','Remodelación de plaza principal #175','Supervisión','Activa',159
+176,'OBRA-0176','Ampliación de red de agua potable #176','Planeación','Activa',60
+177,'OBRA-0177','Rehabilitación de camino rural #177','Supervisión','Activa',102
+178,'OBRA-0178','Remodelación de plaza principal #178','Ejecución','Activa',61
+179,'OBRA-0179','Mejoramiento de vivienda #179','Planeación','Activa',99
+180,'OBRA-0180','Mejoramiento de vivienda #180','Ejecución','Activa',37
+181,'OBRA-0181','Construcción de muro de contención #181','Planeación','Activa',55
+182,'OBRA-0182','Rehabilitación de edificio municipal #182','Cierre','Activa',151
+183,'OBRA-0183','Pavimentación de avenida principal #183','Licitación','Inactiva',50
+184,'OBRA-0184','Construcción de centro de salud #184','Cierre','Activa',36
+185,'OBRA-0185','Construcción de sistema de alcantarillado #185','Planeación','Activa',81
+186,'OBRA-0186','Construcción de puente peatonal #186','Cierre','Inactiva',43
+187,'OBRA-0187','Construcción de biblioteca pública #187','Supervisión','Activa',153
+188,'OBRA-0188','Rehabilitación de edificio municipal #188','Ejecución','Activa',56
+189,'OBRA-0189','Construcción de escuela primaria #189','Planeación','Activa',85
+190,'OBRA-0190','Pavimentación de avenida principal #190','Ejecución','Activa',142
+191,'OBRA-0191','Construcción de muro de contención #191','Licitación','Activa',161
+192,'OBRA-0192','Pavimentación de avenida principal #192','Ejecución','Activa',64
+193,'OBRA-0193','Construcción de mercado municipal #193','Ejecución','Activa',5
+194,'OBRA-0194','Construcción de muro de contención #194','Cierre','Activa',122
+195,'OBRA-0195','Construcción de mercado municipal #195','Cierre','Activa',31
+196,'OBRA-0196','Construcción de escuela primaria #196','Licitación','Activa',20
+197,'OBRA-0197','Pavimentación de calle #197','Planeación','Inactiva',59
+198,'OBRA-0198','Pavimentación de avenida principal #198','Cierre','Activa',93
+199,'OBRA-0199','Rehabilitación de edificio municipal #199','Licitación','Activa',4
+200,'OBRA-0200','Mejoramiento de vivienda #200','Cierre','Activa',20
+201,'OBRA-0201','Rehabilitación de camino rural #201','Cierre','Activa',74
+202,'OBRA-0202','Construcción de sistema de alcantarillado #202','Planeación','Activa',132
+203,'OBRA-0203','Construcción de biblioteca pública #203','Supervisión','Activa',129
+204,'OBRA-0204','Construcción de escuela primaria #204','Cierre','Activa',134
+205,'OBRA-0205','Mejoramiento de camino vecinal #205','Ejecución','Activa',14
+206,'OBRA-0206','Remodelación de parque #206','Ejecución','Activa',144
+207,'OBRA-0207','Construcción de módulo de salud #207','Cierre','Activa',25
+208,'OBRA-0208','Construcción de escuela primaria #208','Planeación','Activa',75
+209,'OBRA-0209','Construcción de mercado municipal #209','Licitación','Activa',108
+210,'OBRA-0210','Construcción de drenaje pluvial #210','Licitación','Activa',155
+211,'OBRA-0211','Rehabilitación de edificio municipal #211','Ejecución','Inactiva',7
+212,'OBRA-0212','Remodelación de parque #212','Planeación','Inactiva',162
+213,'OBRA-0213','Instalación de alumbrado público #213','Ejecución','Activa',135
+214,'OBRA-0214','Remodelación de plaza principal #214','Ejecución','Activa',161
+215,'OBRA-0215','Pavimentación de calle #215','Planeación','Activa',15
+216,'OBRA-0216','Construcción de muro de contención #216','Cierre','Inactiva',112
+217,'OBRA-0217','Rehabilitación de camino rural #217','Licitación','Activa',95
+218,'OBRA-0218','Construcción de cancha deportiva #218','Planeación','Activa',54
+219,'OBRA-0219','Mejoramiento de vivienda #219','Supervisión','Activa',133
+220,'OBRA-0220','Remodelación de plaza principal #220','Supervisión','Activa',56
+221,'OBRA-0221','Pavimentación de avenida principal #221','Ejecución','Inactiva',37
+222,'OBRA-0222','Construcción de sistema de alcantarillado #222','Planeación','Activa',137
+223,'OBRA-0223','Remodelación de parque #223','Supervisión','Activa',36
+224,'OBRA-0224','Construcción de sistema de alcantarillado #224','Cierre','Activa',6
+225,'OBRA-0225','Construcción de puente peatonal #225','Ejecución','Inactiva',149
+226,'OBRA-0226','Remodelación de plaza principal #226','Supervisión','Activa',85
+227,'OBRA-0227','Construcción de muro de contención #227','Planeación','Activa',123
+228,'OBRA-0228','Construcción de cancha deportiva #228','Cierre','Activa',9
+229,'OBRA-0229','Construcción de muro de contención #229','Planeación','Activa',70
+230,'OBRA-0230','Construcción de muro de contención #230','Licitación','Activa',77
+231,'OBRA-0231','Pavimentación de calle #231','Planeación','Activa',69
+232,'OBRA-0232','Construcción de drenaje pluvial #232','Cierre','Activa',33
+233,'OBRA-0233','Construcción de drenaje pluvial #233','Cierre','Activa',110
+234,'OBRA-0234','Rehabilitación de camino rural #234','Ejecución','Inactiva',87
+235,'OBRA-0235','Construcción de centro de salud #235','Planeación','Inactiva',28
+236,'OBRA-0236','Pavimentación de calle #236','Planeación','Activa',146
+237,'OBRA-0237','Ampliación de red de agua potable #237','Ejecución','Activa',123
+238,'OBRA-0238','Construcción de escuela primaria #238','Supervisión','Activa',157
+239,'OBRA-0239','Remodelación de plaza principal #239','Cierre','Activa',21
+240,'OBRA-0240','Remodelación de plaza principal #240','Planeación','Activa',78
+241,'OBRA-0241','Construcción de muro de contención #241','Ejecución','Activa',129
+242,'OBRA-0242','Construcción de muro de contención #242','Licitación','Activa',84
+243,'OBRA-0243','Pavimentación de avenida principal #243','Cierre','Activa',2
+244,'OBRA-0244','Construcción de centro de salud #244','Licitación','Activa',28
+245,'OBRA-0245','Construcción de muro de contención #245','Licitación','Activa',68
+246,'OBRA-0246','Remodelación de plaza principal #246','Ejecución','Activa',7
+247,'OBRA-0247','Ampliación de red de agua potable #247','Supervisión','Activa',11
+248,'OBRA-0248','Construcción de escuela primaria #248','Cierre','Activa',46
+249,'OBRA-0249','Construcción de sistema de alcantarillado #249','Ejecución','Inactiva',127
+250,'OBRA-0250','Mejoramiento de camino vecinal #250','Cierre','Activa',23
+251,'OBRA-0251','Remodelación de parque #251','Supervisión','Activa',67
+252,'OBRA-0252','Pavimentación de calle #252','Supervisión','Activa',19
+253,'OBRA-0253','Construcción de sistema de alcantarillado #253','Ejecución','Activa',128
+254,'OBRA-0254','Rehabilitación de edificio municipal #254','Ejecución','Activa',157
+255,'OBRA-0255','Construcción de cancha deportiva #255','Ejecución','Activa',113
+256,'OBRA-0256','Construcción de módulo de salud #256','Planeación','Activa',27
+257,'OBRA-0257','Construcción de puente peatonal #257','Licitación','Activa',123
+258,'OBRA-0258','Construcción de sistema de alcantarillado #258','Cierre','Activa',116
+259,'OBRA-0259','Mejoramiento de vivienda #259','Planeación','Activa',84
+260,'OBRA-0260','Construcción de biblioteca pública #260','Cierre','Activa',153
+261,'OBRA-0261','Pavimentación de avenida principal #261','Planeación','Activa',148
+262,'OBRA-0262','Construcción de drenaje pluvial #262','Licitación','Activa',102
+263,'OBRA-0263','Construcción de sistema de alcantarillado #263','Supervisión','Activa',150
+264,'OBRA-0264','Remodelación de parque #264','Ejecución','Activa',3
+265,'OBRA-0265','Mejoramiento de camino vecinal #265','Ejecución','Activa',117
+266,'OBRA-0266','Construcción de puente peatonal #266','Supervisión','Activa',83
+267,'OBRA-0267','Ampliación de red de agua potable #267','Licitación','Inactiva',130
+268,'OBRA-0268','Remodelación de plaza principal #268','Planeación','Activa',76
+269,'OBRA-0269','Construcción de cancha deportiva #269','Planeación','Activa',75
+270,'OBRA-0270','Construcción de biblioteca pública #270','Ejecución','Activa',78
+271,'OBRA-0271','Pavimentación de avenida principal #271','Planeación','Activa',72
+272,'OBRA-0272','Construcción de módulo de salud #272','Supervisión','Activa',29
+273,'OBRA-0273','Remodelación de parque #273','Ejecución','Activa',111
+274,'OBRA-0274','Rehabilitación de edificio municipal #274','Supervisión','Activa',97
+275,'OBRA-0275','Construcción de mercado municipal #275','Supervisión','Activa',12
+276,'OBRA-0276','Remodelación de plaza principal #276','Supervisión','Activa',62
+277,'OBRA-0277','Mejoramiento de camino vecinal #277','Planeación','Inactiva',79
+278,'OBRA-0278','Rehabilitación de edificio municipal #278','Planeación','Activa',48
+279,'OBRA-0279','Remodelación de plaza principal #279','Supervisión','Activa',22
+280,'OBRA-0280','Construcción de centro de salud #280','Planeación','Activa',163
+281,'OBRA-0281','Construcción de sistema de alcantarillado #281','Licitación','Inactiva',88
+282,'OBRA-0282','Mejoramiento de camino vecinal #282','Ejecución','Activa',62
+283,'OBRA-0283','Construcción de escuela primaria #283','Planeación','Inactiva',70
+284,'OBRA-0284','Construcción de puente peatonal #284','Ejecución','Inactiva',107
+285,'OBRA-0285','Construcción de drenaje pluvial #285','Licitación','Activa',155
+286,'OBRA-0286','Ampliación de red de agua potable #286','Licitación','Activa',84
+287,'OBRA-0287','Remodelación de plaza principal #287','Cierre','Activa',122
+288,'OBRA-0288','Pavimentación de avenida principal #288','Planeación','Activa',81
+289,'OBRA-0289','Construcción de módulo de salud #289','Ejecución','Activa',15
+290,'OBRA-0290','Construcción de centro de salud #290','Licitación','Activa',53
+291,'OBRA-0291','Construcción de mercado municipal #291','Licitación','Inactiva',139
+292,'OBRA-0292','Construcción de muro de contención #292','Ejecución','Activa',64
+293,'OBRA-0293','Construcción de puente peatonal #293','Planeación','Inactiva',132
+294,'OBRA-0294','Construcción de módulo de salud #294','Cierre','Activa',132
+295,'OBRA-0295','Construcción de cancha deportiva #295','Cierre','Inactiva',110
+296,'OBRA-0296','Pavimentación de avenida principal #296','Planeación','Activa',30
+297,'OBRA-0297','Construcción de drenaje pluvial #297','Ejecución','Inactiva',102
+298,'OBRA-0298','Rehabilitación de camino rural #298','Supervisión','Inactiva',69
+299,'OBRA-0299','Construcción de biblioteca pública #299','Ejecución','Activa',97
+300,'OBRA-0300','Pavimentación de calle #300','Supervisión','Activa',60
+301,'OBRA-0301','Ampliación de red de agua potable #301','Supervisión','Activa',87
+302,'OBRA-0302','Remodelación de plaza principal #302','Supervisión','Inactiva',91
+303,'OBRA-0303','Construcción de sistema de alcantarillado #303','Cierre','Activa',97
+304,'OBRA-0304','Mejoramiento de vivienda #304','Supervisión','Activa',16
+305,'OBRA-0305','Construcción de sistema de alcantarillado #305','Planeación','Activa',145
+306,'OBRA-0306','Rehabilitación de camino rural #306','Cierre','Activa',104
+307,'OBRA-0307','Construcción de biblioteca pública #307','Cierre','Activa',56
+308,'OBRA-0308','Pavimentación de avenida principal #308','Planeación','Inactiva',156
+309,'OBRA-0309','Rehabilitación de edificio municipal #309','Planeación','Activa',119
+310,'OBRA-0310','Remodelación de parque #310','Supervisión','Activa',29
+311,'OBRA-0311','Construcción de muro de contención #311','Cierre','Inactiva',14
+312,'OBRA-0312','Construcción de mercado municipal #312','Ejecución','Activa',126
+313,'OBRA-0313','Rehabilitación de camino rural #313','Planeación','Activa',111
+314,'OBRA-0314','Mejoramiento de vivienda #314','Supervisión','Activa',29
+315,'OBRA-0315','Construcción de sistema de alcantarillado #315','Licitación','Activa',9
+316,'OBRA-0316','Remodelación de plaza principal #316','Planeación','Activa',110
+317,'OBRA-0317','Mejoramiento de camino vecinal #317','Licitación','Activa',132
+318,'OBRA-0318','Mejoramiento de camino vecinal #318','Supervisión','Activa',40
+319,'OBRA-0319','Remodelación de plaza principal #319','Supervisión','Activa',68
+320,'OBRA-0320','Construcción de escuela primaria #320','Supervisión','Activa',138
+321,'OBRA-0321','Remodelación de parque #321','Ejecución','Activa',78
+322,'OBRA-0322','Rehabilitación de camino rural #322','Licitación','Activa',147
+323,'OBRA-0323','Construcción de centro de salud #323','Licitación','Activa',159
+324,'OBRA-0324','Remodelación de plaza principal #324','Ejecución','Inactiva',143
+325,'OBRA-0325','Pavimentación de calle #325','Planeación','Activa',33
+326,'OBRA-0326','Ampliación de red de agua potable #326','Planeación','Activa',62
+327,'OBRA-0327','Construcción de centro de salud #327','Planeación','Activa',4
+328,'OBRA-0328','Remodelación de plaza principal #328','Planeación','Activa',61
+329,'OBRA-0329','Construcción de biblioteca pública #329','Planeación','Activa',79
+330,'OBRA-0330','Construcción de sistema de alcantarillado #330','Ejecución','Activa',146
+331,'OBRA-0331','Mejoramiento de vivienda #331','Supervisión','Activa',63
+332,'OBRA-0332','Rehabilitación de edificio municipal #332','Supervisión','Activa',155
+333,'OBRA-0333','Remodelación de plaza principal #333','Supervisión','Activa',18
+334,'OBRA-0334','Construcción de sistema de alcantarillado #334','Supervisión','Activa',52
+335,'OBRA-0335','Remodelación de parque #335','Ejecución','Activa',3
+336,'OBRA-0336','Construcción de escuela primaria #336','Supervisión','Activa',2
+337,'OBRA-0337','Construcción de drenaje pluvial #337','Licitación','Activa',140
+338,'OBRA-0338','Ampliación de red de agua potable #338','Licitación','Activa',145
+339,'OBRA-0339','Rehabilitación de edificio municipal #339','Cierre','Activa',121
+340,'OBRA-0340','Pavimentación de avenida principal #340','Ejecución','Activa',26
+341,'OBRA-0341','Ampliación de red de agua potable #341','Ejecución','Activa',61
+342,'OBRA-0342','Construcción de drenaje pluvial #342','Licitación','Activa',148
+343,'OBRA-0343','Remodelación de plaza principal #343','Licitación','Activa',97
+344,'OBRA-0344','Construcción de cancha deportiva #344','Licitación','Activa',25
+345,'OBRA-0345','Construcción de sistema de alcantarillado #345','Ejecución','Activa',109
+346,'OBRA-0346','Rehabilitación de camino rural #346','Cierre','Inactiva',121
+347,'OBRA-0347','Mejoramiento de vivienda #347','Cierre','Activa',25
+348,'OBRA-0348','Construcción de escuela primaria #348','Licitación','Activa',75
+349,'OBRA-0349','Ampliación de red de agua potable #349','Planeación','Activa',91
+350,'OBRA-0350','Mejoramiento de vivienda #350','Ejecución','Activa',85
+351,'OBRA-0351','Construcción de muro de contención #351','Licitación','Inactiva',19
+352,'OBRA-0352','Construcción de mercado municipal #352','Supervisión','Inactiva',123
+353,'OBRA-0353','Construcción de drenaje pluvial #353','Planeación','Activa',93
+354,'OBRA-0354','Mejoramiento de camino vecinal #354','Cierre','Activa',49
+355,'OBRA-0355','Pavimentación de calle #355','Planeación','Activa',55
+356,'OBRA-0356','Pavimentación de avenida principal #356','Supervisión','Activa',140
+357,'OBRA-0357','Pavimentación de avenida principal #357','Cierre','Inactiva',165
+358,'OBRA-0358','Construcción de biblioteca pública #358','Supervisión','Inactiva',92
+359,'OBRA-0359','Remodelación de plaza principal #359','Supervisión','Activa',79
+360,'OBRA-0360','Construcción de módulo de salud #360','Ejecución','Activa',98
+361,'OBRA-0361','Mejoramiento de vivienda #361','Cierre','Activa',24
+362,'OBRA-0362','Construcción de muro de contención #362','Ejecución','Activa',80
+363,'OBRA-0363','Pavimentación de avenida principal #363','Planeación','Activa',154
+364,'OBRA-0364','Construcción de cancha deportiva #364','Planeación','Activa',98
+365,'OBRA-0365','Pavimentación de avenida principal #365','Cierre','Activa',131
+366,'OBRA-0366','Pavimentación de avenida principal #366','Licitación','Activa',43
+367,'OBRA-0367','Pavimentación de avenida principal #367','Ejecución','Activa',109
+368,'OBRA-0368','Construcción de biblioteca pública #368','Planeación','Activa',88
+369,'OBRA-0369','Construcción de cancha deportiva #369','Cierre','Activa',155
+370,'OBRA-0370','Remodelación de plaza principal #370','Planeación','Activa',14
+371,'OBRA-0371','Construcción de mercado municipal #371','Cierre','Activa',73
+372,'OBRA-0372','Construcción de escuela primaria #372','Supervisión','Activa',11
+373,'OBRA-0373','Construcción de cancha deportiva #373','Supervisión','Inactiva',53
+374,'OBRA-0374','Construcción de muro de contención #374','Supervisión','Activa',149
+375,'OBRA-0375','Pavimentación de calle #375','Cierre','Activa',138
+376,'OBRA-0376','Construcción de módulo de salud #376','Ejecución','Activa',11
+377,'OBRA-0377','Construcción de puente peatonal #377','Licitación','Activa',9
+378,'OBRA-0378','Rehabilitación de edificio municipal #378','Ejecución','Activa',154
+379,'OBRA-0379','Ampliación de red de agua potable #379','Licitación','Activa',52
+380,'OBRA-0380','Construcción de biblioteca pública #380','Planeación','Activa',18
+381,'OBRA-0381','Instalación de alumbrado público #381','Planeación','Activa',123
+382,'OBRA-0382','Construcción de muro de contención #382','Ejecución','Activa',145
+383,'OBRA-0383','Pavimentación de avenida principal #383','Planeación','Activa',148
+384,'OBRA-0384','Construcción de drenaje pluvial #384','Planeación','Activa',81
+385,'OBRA-0385','Construcción de drenaje pluvial #385','Ejecución','Activa',63
+386,'OBRA-0386','Construcción de sistema de alcantarillado #386','Ejecución','Activa',137
+387,'OBRA-0387','Ampliación de red de agua potable #387','Cierre','Activa',71
+388,'OBRA-0388','Pavimentación de calle #388','Licitación','Activa',36
+389,'OBRA-0389','Construcción de mercado municipal #389','Supervisión','Activa',130
+390,'OBRA-0390','Construcción de biblioteca pública #390','Ejecución','Activa',144
+391,'OBRA-0391','Pavimentación de avenida principal #391','Licitación','Activa',152
+392,'OBRA-0392','Construcción de cancha deportiva #392','Planeación','Activa',65
+393,'OBRA-0393','Remodelación de parque #393','Ejecución','Activa',12
+394,'OBRA-0394','Construcción de mercado municipal #394','Planeación','Activa',133
+395,'OBRA-0395','Construcción de drenaje pluvial #395','Ejecución','Activa',68
+396,'OBRA-0396','Construcción de cancha deportiva #396','Cierre','Activa',102
+397,'OBRA-0397','Construcción de puente peatonal #397','Planeación','Inactiva',46
+398,'OBRA-0398','Ampliación de red de agua potable #398','Licitación','Activa',105
+399,'OBRA-0399','Construcción de mercado municipal #399','Supervisión','Activa',84
+400,'OBRA-0400','Pavimentación de avenida principal #400','Cierre','Activa',109
+401,'OBRA-0401','Construcción de biblioteca pública #401','Planeación','Activa',57
+402,'OBRA-0402','Construcción de drenaje pluvial #402','Ejecución','Activa',151
+403,'OBRA-0403','Mejoramiento de camino vecinal #403','Planeación','Activa',146
+404,'OBRA-0404','Construcción de biblioteca pública #404','Planeación','Activa',82
+405,'OBRA-0405','Construcción de sistema de alcantarillado #405','Cierre','Inactiva',94
+406,'OBRA-0406','Instalación de alumbrado público #406','Cierre','Activa',34
+407,'OBRA-0407','Pavimentación de avenida principal #407','Ejecución','Activa',13
+408,'OBRA-0408','Construcción de biblioteca pública #408','Licitación','Activa',131
+409,'OBRA-0409','Remodelación de parque #409','Planeación','Activa',93
+410,'OBRA-0410','Mejoramiento de camino vecinal #410','Planeación','Activa',165
+411,'OBRA-0411','Pavimentación de calle #411','Supervisión','Activa',106
+412,'OBRA-0412','Construcción de drenaje pluvial #412','Licitación','Activa',131
+413,'OBRA-0413','Construcción de muro de contención #413','Ejecución','Activa',153
+414,'OBRA-0414','Instalación de alumbrado público #414','Supervisión','Activa',27
+415,'OBRA-0415','Remodelación de parque #415','Cierre','Activa',138
+416,'OBRA-0416','Rehabilitación de camino rural #416','Planeación','Activa',10
+417,'OBRA-0417','Construcción de biblioteca pública #417','Licitación','Activa',64
+418,'OBRA-0418','Construcción de puente peatonal #418','Licitación','Activa',52
+419,'OBRA-0419','Pavimentación de avenida principal #419','Ejecución','Activa',1
+420,'OBRA-0420','Rehabilitación de edificio municipal #420','Licitación','Activa',145
+421,'OBRA-0421','Rehabilitación de camino rural #421','Planeación','Activa',144
+422,'OBRA-0422','Pavimentación de avenida principal #422','Licitación','Activa',10
+423,'OBRA-0423','Pavimentación de calle #423','Supervisión','Inactiva',89
+424,'OBRA-0424','Rehabilitación de camino rural #424','Planeación','Activa',64
+425,'OBRA-0425','Rehabilitación de edificio municipal #425','Planeación','Inactiva',99
+426,'OBRA-0426','Mejoramiento de vivienda #426','Ejecución','Activa',156
+427,'OBRA-0427','Construcción de sistema de alcantarillado #427','Planeación','Activa',108
+428,'OBRA-0428','Mejoramiento de camino vecinal #428','Supervisión','Activa',125
+429,'OBRA-0429','Mejoramiento de camino vecinal #429','Planeación','Inactiva',117
+430,'OBRA-0430','Construcción de biblioteca pública #430','Ejecución','Activa',2
+431,'OBRA-0431','Construcción de mercado municipal #431','Ejecución','Inactiva',74
+432,'OBRA-0432','Construcción de muro de contención #432','Supervisión','Activa',3
+433,'OBRA-0433','Construcción de centro de salud #433','Supervisión','Activa',101
+434,'OBRA-0434','Pavimentación de calle #434','Supervisión','Activa',156
+435,'OBRA-0435','Construcción de sistema de alcantarillado #435','Ejecución','Activa',102
+436,'OBRA-0436','Mejoramiento de camino vecinal #436','Planeación','Activa',29
+437,'OBRA-0437','Construcción de muro de contención #437','Planeación','Activa',34
+438,'OBRA-0438','Construcción de muro de contención #438','Supervisión','Activa',46
+439,'OBRA-0439','Rehabilitación de edificio municipal #439','Supervisión','Activa',52
+440,'OBRA-0440','Remodelación de parque #440','Cierre','Activa',7
+441,'OBRA-0441','Remodelación de plaza principal #441','Licitación','Activa',17
+442,'OBRA-0442','Ampliación de red de agua potable #442','Planeación','Inactiva',59
+443,'OBRA-0443','Ampliación de red de agua potable #443','Ejecución','Activa',24
+444,'OBRA-0444','Construcción de centro de salud #444','Cierre','Activa',12
+445,'OBRA-0445','Instalación de alumbrado público #445','Supervisión','Activa',143
+446,'OBRA-0446','Construcción de mercado municipal #446','Licitación','Inactiva',89
+447,'OBRA-0447','Pavimentación de avenida principal #447','Licitación','Activa',28
+448,'OBRA-0448','Construcción de puente peatonal #448','Planeación','Activa',59
+449,'OBRA-0449','Construcción de muro de contención #449','Licitación','Activa',113
+450,'OBRA-0450','Construcción de biblioteca pública #450','Licitación','Activa',135
+451,'OBRA-0451','Construcción de drenaje pluvial #451','Licitación','Activa',25
+452,'OBRA-0452','Construcción de módulo de salud #452','Planeación','Inactiva',98
+453,'OBRA-0453','Construcción de módulo de salud #453','Licitación','Activa',136
+454,'OBRA-0454','Construcción de centro de salud #454','Ejecución','Activa',135
+455,'OBRA-0455','Construcción de módulo de salud #455','Licitación','Activa',27
+456,'OBRA-0456','Construcción de puente peatonal #456','Supervisión','Activa',78
+457,'OBRA-0457','Remodelación de plaza principal #457','Licitación','Activa',38
+458,'OBRA-0458','Construcción de puente peatonal #458','Cierre','Inactiva',152
+459,'OBRA-0459','Pavimentación de avenida principal #459','Cierre','Activa',75
+460,'OBRA-0460','Mejoramiento de vivienda #460','Planeación','Activa',136
+461,'OBRA-0461','Remodelación de parque #461','Cierre','Activa',117
+462,'OBRA-0462','Construcción de muro de contención #462','Licitación','Activa',129
+463,'OBRA-0463','Construcción de biblioteca pública #463','Planeación','Activa',13
+464,'OBRA-0464','Remodelación de parque #464','Licitación','Activa',117
+465,'OBRA-0465','Mejoramiento de camino vecinal #465','Supervisión','Activa',10
+466,'OBRA-0466','Construcción de mercado municipal #466','Supervisión','Activa',16
+467,'OBRA-0467','Pavimentación de calle #467','Ejecución','Activa',53
+468,'OBRA-0468','Mejoramiento de camino vecinal #468','Licitación','Activa',126
+469,'OBRA-0469','Rehabilitación de edificio municipal #469','Cierre','Activa',56
+470,'OBRA-0470','Construcción de escuela primaria #470','Cierre','Activa',86
+471,'OBRA-0471','Rehabilitación de edificio municipal #471','Licitación','Activa',36
+472,'OBRA-0472','Construcción de escuela primaria #472','Supervisión','Activa',67
+473,'OBRA-0473','Remodelación de plaza principal #473','Licitación','Activa',82
+474,'OBRA-0474','Remodelación de parque #474','Supervisión','Activa',74
+475,'OBRA-0475','Remodelación de parque #475','Cierre','Activa',72
+476,'OBRA-0476','Pavimentación de avenida principal #476','Ejecución','Activa',48
+477,'OBRA-0477','Construcción de escuela primaria #477','Cierre','Inactiva',123
+478,'OBRA-0478','Construcción de sistema de alcantarillado #478','Cierre','Inactiva',40
+479,'OBRA-0479','Construcción de escuela primaria #479','Licitación','Activa',14
+480,'OBRA-0480','Rehabilitación de edificio municipal #480','Supervisión','Inactiva',59
+481,'OBRA-0481','Rehabilitación de camino rural #481','Cierre','Activa',72
+482,'OBRA-0482','Pavimentación de calle #482','Planeación','Activa',109
+483,'OBRA-0483','Mejoramiento de vivienda #483','Supervisión','Activa',18
+484,'OBRA-0484','Rehabilitación de edificio municipal #484','Ejecución','Activa',3
+485,'OBRA-0485','Construcción de puente peatonal #485','Licitación','Inactiva',15
+486,'OBRA-0486','Construcción de centro de salud #486','Licitación','Activa',48
+487,'OBRA-0487','Construcción de módulo de salud #487','Cierre','Activa',62
+488,'OBRA-0488','Instalación de alumbrado público #488','Planeación','Activa',7
+489,'OBRA-0489','Mejoramiento de vivienda #489','Cierre','Activa',112
+490,'OBRA-0490','Mejoramiento de vivienda #490','Cierre','Activa',69
+491,'OBRA-0491','Instalación de alumbrado público #491','Cierre','Activa',31
+492,'OBRA-0492','Mejoramiento de camino vecinal #492','Planeación','Activa',64
+493,'OBRA-0493','Construcción de muro de contención #493','Ejecución','Activa',78
+494,'OBRA-0494','Construcción de módulo de salud #494','Ejecución','Inactiva',165
+495,'OBRA-0495','Construcción de centro de salud #495','Ejecución','Activa',112
+496,'OBRA-0496','Construcción de módulo de salud #496','Cierre','Activa',158
+497,'OBRA-0497','Construcción de muro de contención #497','Licitación','Activa',47
+498,'OBRA-0498','Remodelación de parque #498','Supervisión','Activa',85
+499,'OBRA-0499','Construcción de cancha deportiva #499','Cierre','Activa',140
+500,'OBRA-0500','Construcción de escuela primaria #500','Supervisión','Activa',57
+501,'OBRA-0501','Construcción de mercado municipal #501','Ejecución','Activa',119
+502,'OBRA-0502','Pavimentación de avenida principal #502','Supervisión','Activa',37
+503,'OBRA-0503','Remodelación de plaza principal #503','Planeación','Activa',87
+504,'OBRA-0504','Construcción de sistema de alcantarillado #504','Cierre','Inactiva',64
+505,'OBRA-0505','Construcción de mercado municipal #505','Ejecución','Activa',161
+506,'OBRA-0506','Construcción de mercado municipal #506','Licitación','Activa',21
+507,'OBRA-0507','Construcción de módulo de salud #507','Licitación','Activa',132
+508,'OBRA-0508','Rehabilitación de edificio municipal #508','Cierre','Activa',101
+509,'OBRA-0509','Mejoramiento de vivienda #509','Ejecución','Activa',31
+510,'OBRA-0510','Mejoramiento de camino vecinal #510','Licitación','Activa',39
+511,'OBRA-0511','Pavimentación de calle #511','Planeación','Activa',104
+512,'OBRA-0512','Construcción de escuela primaria #512','Licitación','Activa',85
+513,'OBRA-0513','Mejoramiento de camino vecinal #513','Licitación','Activa',99
+514,'OBRA-0514','Construcción de escuela primaria #514','Ejecución','Inactiva',142
+515,'OBRA-0515','Construcción de centro de salud #515','Supervisión','Activa',5
+516,'OBRA-0516','Construcción de muro de contención #516','Licitación','Activa',28
+517,'OBRA-0517','Instalación de alumbrado público #517','Supervisión','Activa',162
+518,'OBRA-0518','Construcción de puente peatonal #518','Planeación','Inactiva',72
+519,'OBRA-0519','Mejoramiento de vivienda #519','Licitación','Activa',79
+520,'OBRA-0520','Instalación de alumbrado público #520','Ejecución','Activa',63
+521,'OBRA-0521','Construcción de puente peatonal #521','Supervisión','Activa',33
+522,'OBRA-0522','Remodelación de parque #522','Cierre','Inactiva',45
+523,'OBRA-0523','Construcción de drenaje pluvial #523','Cierre','Activa',88
+524,'OBRA-0524','Instalación de alumbrado público #524','Ejecución','Activa',79
+525,'OBRA-0525','Construcción de sistema de alcantarillado #525','Ejecución','Activa',143
+526,'OBRA-0526','Construcción de biblioteca pública #526','Licitación','Activa',149
+527,'OBRA-0527','Mejoramiento de camino vecinal #527','Planeación','Activa',161
+528,'OBRA-0528','Construcción de muro de contención #528','Cierre','Activa',52
+529,'OBRA-0529','Construcción de drenaje pluvial #529','Planeación','Activa',162
+530,'OBRA-0530','Pavimentación de avenida principal #530','Cierre','Activa',142
+531,'OBRA-0531','Mejoramiento de camino vecinal #531','Licitación','Activa',31
+532,'OBRA-0532','Construcción de muro de contención #532','Supervisión','Activa',82
+533,'OBRA-0533','Construcción de sistema de alcantarillado #533','Supervisión','Activa',145
+534,'OBRA-0534','Rehabilitación de edificio municipal #534','Licitación','Activa',28
+535,'OBRA-0535','Ampliación de red de agua potable #535','Supervisión','Activa',108
+536,'OBRA-0536','Construcción de puente peatonal #536','Cierre','Inactiva',28
+537,'OBRA-0537','Construcción de drenaje pluvial #537','Supervisión','Activa',61
+538,'OBRA-0538','Ampliación de red de agua potable #538','Supervisión','Activa',124
+539,'OBRA-0539','Rehabilitación de edificio municipal #539','Planeación','Activa',141
+540,'OBRA-0540','Construcción de drenaje pluvial #540','Planeación','Activa',116
+541,'OBRA-0541','Mejoramiento de camino vecinal #541','Supervisión','Activa',153
+542,'OBRA-0542','Rehabilitación de camino rural #542','Cierre','Activa',37
+543,'OBRA-0543','Remodelación de plaza principal #543','Planeación','Activa',93
+544,'OBRA-0544','Construcción de muro de contención #544','Cierre','Activa',45
+545,'OBRA-0545','Construcción de drenaje pluvial #545','Ejecución','Activa',88
+546,'OBRA-0546','Construcción de cancha deportiva #546','Cierre','Activa',109
+547,'OBRA-0547','Construcción de módulo de salud #547','Cierre','Activa',23
+548,'OBRA-0548','Construcción de cancha deportiva #548','Licitación','Activa',138
+549,'OBRA-0549','Construcción de mercado municipal #549','Cierre','Activa',84
+550,'OBRA-0550','Construcción de mercado municipal #550','Licitación','Activa',158
+551,'OBRA-0551','Mejoramiento de camino vecinal #551','Cierre','Activa',79
+552,'OBRA-0552','Construcción de módulo de salud #552','Planeación','Activa',57
+553,'OBRA-0553','Rehabilitación de camino rural #553','Ejecución','Activa',116
+554,'OBRA-0554','Construcción de centro de salud #554','Planeación','Activa',90
+555,'OBRA-0555','Construcción de drenaje pluvial #555','Ejecución','Activa',118
+556,'OBRA-0556','Construcción de escuela primaria #556','Supervisión','Activa',118
+557,'OBRA-0557','Mejoramiento de vivienda #557','Cierre','Activa',74
+558,'OBRA-0558','Construcción de centro de salud #558','Cierre','Activa',94
+559,'OBRA-0559','Mejoramiento de vivienda #559','Cierre','Activa',157
+560,'OBRA-0560','Rehabilitación de camino rural #560','Licitación','Activa',130
+561,'OBRA-0561','Pavimentación de calle #561','Cierre','Activa',81
+562,'OBRA-0562','Pavimentación de calle #562','Licitación','Activa',53
+563,'OBRA-0563','Construcción de módulo de salud #563','Licitación','Activa',116
+564,'OBRA-0564','Construcción de muro de contención #564','Supervisión','Activa',58
+565,'OBRA-0565','Construcción de drenaje pluvial #565','Ejecución','Activa',110
+566,'OBRA-0566','Remodelación de parque #566','Supervisión','Activa',30
+567,'OBRA-0567','Construcción de puente peatonal #567','Planeación','Activa',41
+568,'OBRA-0568','Construcción de sistema de alcantarillado #568','Planeación','Activa',46
+569,'OBRA-0569','Mejoramiento de vivienda #569','Supervisión','Activa',22
+570,'OBRA-0570','Pavimentación de avenida principal #570','Licitación','Activa',3
+571,'OBRA-0571','Remodelación de plaza principal #571','Planeación','Inactiva',5
+572,'OBRA-0572','Mejoramiento de vivienda #572','Supervisión','Activa',66
+573,'OBRA-0573','Ampliación de red de agua potable #573','Planeación','Activa',80
+574,'OBRA-0574','Construcción de muro de contención #574','Ejecución','Activa',5
+575,'OBRA-0575','Rehabilitación de camino rural #575','Supervisión','Activa',97
+576,'OBRA-0576','Construcción de centro de salud #576','Supervisión','Activa',93
+577,'OBRA-0577','Ampliación de red de agua potable #577','Planeación','Inactiva',141
+578,'OBRA-0578','Rehabilitación de camino rural #578','Supervisión','Activa',160
+579,'OBRA-0579','Construcción de muro de contención #579','Supervisión','Activa',57
+580,'OBRA-0580','Construcción de centro de salud #580','Planeación','Activa',27
+581,'OBRA-0581','Construcción de módulo de salud #581','Supervisión','Activa',22
+582,'OBRA-0582','Pavimentación de calle #582','Cierre','Activa',5
+583,'OBRA-0583','Construcción de centro de salud #583','Ejecución','Activa',45
+584,'OBRA-0584','Mejoramiento de camino vecinal #584','Licitación','Activa',51
+585,'OBRA-0585','Remodelación de plaza principal #585','Licitación','Inactiva',50
+586,'OBRA-0586','Construcción de puente peatonal #586','Planeación','Activa',83
+587,'OBRA-0587','Construcción de módulo de salud #587','Licitación','Activa',32
+588,'OBRA-0588','Construcción de escuela primaria #588','Cierre','Activa',41
+589,'OBRA-0589','Pavimentación de calle #589','Cierre','Activa',98
+590,'OBRA-0590','Construcción de cancha deportiva #590','Ejecución','Activa',115
+591,'OBRA-0591','Construcción de muro de contención #591','Licitación','Activa',69
+592,'OBRA-0592','Remodelación de plaza principal #592','Planeación','Inactiva',159
+593,'OBRA-0593','Ampliación de red de agua potable #593','Cierre','Activa',156
+594,'OBRA-0594','Construcción de escuela primaria #594','Planeación','Activa',55
+595,'OBRA-0595','Pavimentación de avenida principal #595','Ejecución','Activa',158
+596,'OBRA-0596','Construcción de puente peatonal #596','Supervisión','Inactiva',71
+597,'OBRA-0597','Mejoramiento de camino vecinal #597','Licitación','Activa',159
+598,'OBRA-0598','Rehabilitación de camino rural #598','Planeación','Activa',42
+599,'OBRA-0599','Construcción de módulo de salud #599','Supervisión','Activa',7
+600,'OBRA-0600','Mejoramiento de vivienda #600','Cierre','Inactiva',55
+601,'OBRA-0601','Ampliación de red de agua potable #601','Cierre','Activa',158
+602,'OBRA-0602','Construcción de muro de contención #602','Ejecución','Activa',11
+603,'OBRA-0603','Ampliación de red de agua potable #603','Licitación','Inactiva',33
+604,'OBRA-0604','Construcción de drenaje pluvial #604','Licitación','Activa',53
+605,'OBRA-0605','Instalación de alumbrado público #605','Ejecución','Activa',23
+606,'OBRA-0606','Remodelación de parque #606','Cierre','Activa',77
+607,'OBRA-0607','Mejoramiento de vivienda #607','Ejecución','Activa',2
+608,'OBRA-0608','Ampliación de red de agua potable #608','Supervisión','Activa',35
+609,'OBRA-0609','Rehabilitación de camino rural #609','Licitación','Activa',16
+610,'OBRA-0610','Construcción de módulo de salud #610','Ejecución','Inactiva',32
+611,'OBRA-0611','Construcción de biblioteca pública #611','Licitación','Activa',51
+612,'OBRA-0612','Construcción de centro de salud #612','Planeación','Activa',21
+613,'OBRA-0613','Construcción de muro de contención #613','Ejecución','Activa',151
+614,'OBRA-0614','Construcción de centro de salud #614','Licitación','Inactiva',29
+615,'OBRA-0615','Construcción de drenaje pluvial #615','Cierre','Inactiva',81
+616,'OBRA-0616','Construcción de centro de salud #616','Planeación','Activa',77
+617,'OBRA-0617','Construcción de cancha deportiva #617','Supervisión','Activa',7
+618,'OBRA-0618','Construcción de muro de contención #618','Licitación','Activa',38
+619,'OBRA-0619','Mejoramiento de camino vecinal #619','Ejecución','Activa',81
+620,'OBRA-0620','Rehabilitación de edificio municipal #620','Planeación','Activa',122
+621,'OBRA-0621','Construcción de sistema de alcantarillado #621','Supervisión','Activa',28
+622,'OBRA-0622','Construcción de drenaje pluvial #622','Planeación','Activa',15
+623,'OBRA-0623','Construcción de drenaje pluvial #623','Licitación','Activa',97
+624,'OBRA-0624','Mejoramiento de vivienda #624','Cierre','Activa',83
+625,'OBRA-0625','Pavimentación de calle #625','Ejecución','Activa',100
+626,'OBRA-0626','Construcción de drenaje pluvial #626','Supervisión','Activa',52
+627,'OBRA-0627','Mejoramiento de camino vecinal #627','Supervisión','Activa',149
+628,'OBRA-0628','Construcción de centro de salud #628','Licitación','Activa',92
+629,'OBRA-0629','Instalación de alumbrado público #629','Ejecución','Activa',21
+630,'OBRA-0630','Construcción de módulo de salud #630','Licitación','Activa',50
+631,'OBRA-0631','Construcción de sistema de alcantarillado #631','Supervisión','Activa',83
+632,'OBRA-0632','Rehabilitación de camino rural #632','Supervisión','Activa',132
+633,'OBRA-0633','Mejoramiento de camino vecinal #633','Planeación','Activa',41
+634,'OBRA-0634','Construcción de puente peatonal #634','Cierre','Activa',43
+635,'OBRA-0635','Construcción de módulo de salud #635','Planeación','Activa',123
+636,'OBRA-0636','Rehabilitación de edificio municipal #636','Cierre','Activa',115
+637,'OBRA-0637','Pavimentación de avenida principal #637','Cierre','Activa',56
+638,'OBRA-0638','Construcción de mercado municipal #638','Supervisión','Activa',11
+639,'OBRA-0639','Construcción de drenaje pluvial #639','Supervisión','Inactiva',76
+640,'OBRA-0640','Mejoramiento de camino vecinal #640','Cierre','Activa',21
+641,'OBRA-0641','Remodelación de plaza principal #641','Supervisión','Activa',43
+642,'OBRA-0642','Construcción de cancha deportiva #642','Supervisión','Activa',110
+643,'OBRA-0643','Construcción de mercado municipal #643','Ejecución','Activa',50
+644,'OBRA-0644','Construcción de puente peatonal #644','Cierre','Activa',123
+645,'OBRA-0645','Construcción de módulo de salud #645','Ejecución','Activa',8
+646,'OBRA-0646','Instalación de alumbrado público #646','Supervisión','Activa',66
+647,'OBRA-0647','Construcción de muro de contención #647','Licitación','Activa',86
+648,'OBRA-0648','Remodelación de plaza principal #648','Cierre','Activa',22
+649,'OBRA-0649','Construcción de sistema de alcantarillado #649','Supervisión','Activa',16
+650,'OBRA-0650','Pavimentación de avenida principal #650','Ejecución','Activa',84
+651,'OBRA-0651','Construcción de cancha deportiva #651','Cierre','Activa',45
+652,'OBRA-0652','Construcción de mercado municipal #652','Supervisión','Activa',114
+653,'OBRA-0653','Construcción de cancha deportiva #653','Licitación','Activa',118
+654,'OBRA-0654','Construcción de drenaje pluvial #654','Supervisión','Activa',4
+655,'OBRA-0655','Construcción de cancha deportiva #655','Ejecución','Activa',124
+656,'OBRA-0656','Pavimentación de calle #656','Ejecución','Activa',143
+657,'OBRA-0657','Construcción de mercado municipal #657','Cierre','Activa',151
+658,'OBRA-0658','Construcción de mercado municipal #658','Supervisión','Activa',42
+659,'OBRA-0659','Construcción de centro de salud #659','Licitación','Activa',36
+660,'OBRA-0660','Remodelación de plaza principal #660','Planeación','Inactiva',157
+661,'OBRA-0661','Construcción de biblioteca pública #661','Cierre','Activa',68
+662,'OBRA-0662','Construcción de cancha deportiva #662','Cierre','Activa',134
+663,'OBRA-0663','Pavimentación de calle #663','Cierre','Activa',71
+664,'OBRA-0664','Construcción de cancha deportiva #664','Licitación','Inactiva',21
+665,'OBRA-0665','Pavimentación de calle #665','Planeación','Activa',40
+666,'OBRA-0666','Pavimentación de avenida principal #666','Licitación','Activa',126
+667,'OBRA-0667','Instalación de alumbrado público #667','Supervisión','Activa',115
+668,'OBRA-0668','Construcción de módulo de salud #668','Cierre','Inactiva',79
+669,'OBRA-0669','Pavimentación de calle #669','Licitación','Activa',138
+670,'OBRA-0670','Construcción de puente peatonal #670','Cierre','Activa',89
+671,'OBRA-0671','Construcción de escuela primaria #671','Ejecución','Activa',134
+672,'OBRA-0672','Construcción de sistema de alcantarillado #672','Supervisión','Activa',164
+673,'OBRA-0673','Mejoramiento de camino vecinal #673','Ejecución','Activa',66
+674,'OBRA-0674','Construcción de cancha deportiva #674','Cierre','Activa',59
+675,'OBRA-0675','Construcción de puente peatonal #675','Planeación','Activa',26
+676,'OBRA-0676','Instalación de alumbrado público #676','Planeación','Activa',74
+677,'OBRA-0677','Rehabilitación de edificio municipal #677','Cierre','Activa',53
+678,'OBRA-0678','Construcción de mercado municipal #678','Supervisión','Activa',102
+679,'OBRA-0679','Mejoramiento de vivienda #679','Planeación','Inactiva',143
+680,'OBRA-0680','Construcción de cancha deportiva #680','Cierre','Activa',146
+681,'OBRA-0681','Instalación de alumbrado público #681','Planeación','Inactiva',48
+682,'OBRA-0682','Rehabilitación de camino rural #682','Ejecución','Activa',37
+683,'OBRA-0683','Construcción de puente peatonal #683','Planeación','Inactiva',6
+684,'OBRA-0684','Construcción de escuela primaria #684','Licitación','Activa',111
+685,'OBRA-0685','Construcción de muro de contención #685','Planeación','Activa',136
+686,'OBRA-0686','Ampliación de red de agua potable #686','Supervisión','Inactiva',76
+687,'OBRA-0687','Remodelación de parque #687','Licitación','Activa',144
+688,'OBRA-0688','Mejoramiento de vivienda #688','Planeación','Activa',106
+689,'OBRA-0689','Pavimentación de calle #689','Licitación','Activa',97
+690,'OBRA-0690','Construcción de cancha deportiva #690','Supervisión','Activa',55
+691,'OBRA-0691','Construcción de módulo de salud #691','Licitación','Activa',36
+692,'OBRA-0692','Mejoramiento de camino vecinal #692','Planeación','Inactiva',57
+693,'OBRA-0693','Pavimentación de calle #693','Cierre','Activa',61
+694,'OBRA-0694','Ampliación de red de agua potable #694','Cierre','Activa',28
+695,'OBRA-0695','Rehabilitación de edificio municipal #695','Supervisión','Activa',42
+696,'OBRA-0696','Remodelación de parque #696','Planeación','Activa',57
+697,'OBRA-0697','Mejoramiento de camino vecinal #697','Licitación','Inactiva',142
+698,'OBRA-0698','Construcción de drenaje pluvial #698','Ejecución','Activa',105
+699,'OBRA-0699','Pavimentación de calle #699','Licitación','Activa',80
+700,'OBRA-0700','Instalación de alumbrado público #700','Planeación','Activa',69
+701,'OBRA-0701','Pavimentación de calle #701','Ejecución','Activa',5
+702,'OBRA-0702','Construcción de sistema de alcantarillado #702','Supervisión','Inactiva',126
+703,'OBRA-0703','Remodelación de parque #703','Licitación','Activa',156
+704,'OBRA-0704','Construcción de sistema de alcantarillado #704','Ejecución','Activa',155
+705,'OBRA-0705','Remodelación de parque #705','Planeación','Inactiva',113
+706,'OBRA-0706','Mejoramiento de camino vecinal #706','Supervisión','Activa',100
+707,'OBRA-0707','Construcción de biblioteca pública #707','Cierre','Activa',5
+708,'OBRA-0708','Remodelación de plaza principal #708','Cierre','Activa',149
+709,'OBRA-0709','Construcción de cancha deportiva #709','Planeación','Activa',74
+710,'OBRA-0710','Construcción de cancha deportiva #710','Ejecución','Inactiva',8
+711,'OBRA-0711','Mejoramiento de camino vecinal #711','Planeación','Activa',56
+712,'OBRA-0712','Mejoramiento de vivienda #712','Ejecución','Activa',123
+713,'OBRA-0713','Construcción de mercado municipal #713','Planeación','Activa',78
+714,'OBRA-0714','Construcción de drenaje pluvial #714','Ejecución','Activa',124
+715,'OBRA-0715','Remodelación de plaza principal #715','Licitación','Activa',155
+716,'OBRA-0716','Construcción de biblioteca pública #716','Supervisión','Activa',50
+717,'OBRA-0717','Pavimentación de avenida principal #717','Supervisión','Activa',72
+718,'OBRA-0718','Rehabilitación de camino rural #718','Licitación','Activa',125
+719,'OBRA-0719','Construcción de muro de contención #719','Supervisión','Inactiva',72
+720,'OBRA-0720','Construcción de muro de contención #720','Planeación','Activa',149
+721,'OBRA-0721','Mejoramiento de camino vecinal #721','Cierre','Activa',105
+722,'OBRA-0722','Ampliación de red de agua potable #722','Ejecución','Activa',84
+723,'OBRA-0723','Rehabilitación de camino rural #723','Licitación','Activa',102
+724,'OBRA-0724','Construcción de sistema de alcantarillado #724','Cierre','Activa',63
+725,'OBRA-0725','Construcción de biblioteca pública #725','Cierre','Activa',64
+726,'OBRA-0726','Ampliación de red de agua potable #726','Licitación','Activa',103
+727,'OBRA-0727','Mejoramiento de camino vecinal #727','Ejecución','Activa',33
+728,'OBRA-0728','Pavimentación de calle #728','Supervisión','Inactiva',6
+729,'OBRA-0729','Pavimentación de avenida principal #729','Ejecución','Activa',70
+730,'OBRA-0730','Remodelación de parque #730','Licitación','Activa',35
+731,'OBRA-0731','Construcción de puente peatonal #731','Cierre','Activa',143
+732,'OBRA-0732','Rehabilitación de edificio municipal #732','Cierre','Activa',95
+733,'OBRA-0733','Mejoramiento de camino vecinal #733','Ejecución','Activa',35
+734,'OBRA-0734','Construcción de drenaje pluvial #734','Planeación','Activa',1
+735,'OBRA-0735','Construcción de escuela primaria #735','Supervisión','Activa',33
+736,'OBRA-0736','Rehabilitación de camino rural #736','Ejecución','Activa',90
+737,'OBRA-0737','Mejoramiento de camino vecinal #737','Licitación','Activa',60
+738,'OBRA-0738','Construcción de mercado municipal #738','Licitación','Inactiva',158
+739,'OBRA-0739','Pavimentación de calle #739','Supervisión','Activa',10
+740,'OBRA-0740','Mejoramiento de camino vecinal #740','Cierre','Activa',122
+741,'OBRA-0741','Construcción de mercado municipal #741','Supervisión','Activa',41
+742,'OBRA-0742','Construcción de sistema de alcantarillado #742','Planeación','Activa',12
+743,'OBRA-0743','Construcción de puente peatonal #743','Licitación','Activa',109
+744,'OBRA-0744','Construcción de biblioteca pública #744','Planeación','Activa',16
+745,'OBRA-0745','Instalación de alumbrado público #745','Licitación','Activa',32
+746,'OBRA-0746','Construcción de módulo de salud #746','Planeación','Activa',49
+747,'OBRA-0747','Construcción de sistema de alcantarillado #747','Ejecución','Activa',19
+748,'OBRA-0748','Construcción de mercado municipal #748','Ejecución','Activa',11
+749,'OBRA-0749','Construcción de módulo de salud #749','Planeación','Activa',34
+750,'OBRA-0750','Construcción de mercado municipal #750','Licitación','Inactiva',151
+751,'OBRA-0751','Construcción de mercado municipal #751','Licitación','Activa',6
+752,'OBRA-0752','Construcción de centro de salud #752','Planeación','Inactiva',93
+753,'OBRA-0753','Construcción de cancha deportiva #753','Cierre','Activa',40
+754,'OBRA-0754','Construcción de puente peatonal #754','Supervisión','Activa',118
+755,'OBRA-0755','Mejoramiento de vivienda #755','Cierre','Activa',13
+756,'OBRA-0756','Remodelación de plaza principal #756','Cierre','Activa',108
+757,'OBRA-0757','Construcción de centro de salud #757','Supervisión','Activa',59
+758,'OBRA-0758','Mejoramiento de vivienda #758','Supervisión','Activa',31
+759,'OBRA-0759','Rehabilitación de edificio municipal #759','Supervisión','Inactiva',30
+760,'OBRA-0760','Construcción de cancha deportiva #760','Cierre','Activa',147
+761,'OBRA-0761','Pavimentación de calle #761','Cierre','Activa',30
+762,'OBRA-0762','Construcción de mercado municipal #762','Cierre','Activa',84
+763,'OBRA-0763','Pavimentación de calle #763','Ejecución','Inactiva',113
+764,'OBRA-0764','Construcción de puente peatonal #764','Ejecución','Activa',7
+765,'OBRA-0765','Pavimentación de avenida principal #765','Planeación','Activa',19
+766,'OBRA-0766','Construcción de muro de contención #766','Planeación','Activa',118
+767,'OBRA-0767','Mejoramiento de vivienda #767','Supervisión','Inactiva',76
+768,'OBRA-0768','Construcción de drenaje pluvial #768','Planeación','Activa',61
+769,'OBRA-0769','Construcción de centro de salud #769','Ejecución','Activa',16
+770,'OBRA-0770','Construcción de centro de salud #770','Planeación','Inactiva',58
+771,'OBRA-0771','Instalación de alumbrado público #771','Ejecución','Activa',37
+772,'OBRA-0772','Instalación de alumbrado público #772','Ejecución','Activa',27
+773,'OBRA-0773','Construcción de puente peatonal #773','Ejecución','Activa',14
+774,'OBRA-0774','Remodelación de parque #774','Cierre','Activa',111
+775,'OBRA-0775','Rehabilitación de edificio municipal #775','Planeación','Activa',125
+776,'OBRA-0776','Remodelación de parque #776','Cierre','Activa',102
+777,'OBRA-0777','Construcción de centro de salud #777','Licitación','Activa',119
+778,'OBRA-0778','Pavimentación de avenida principal #778','Supervisión','Activa',122
+779,'OBRA-0779','Pavimentación de avenida principal #779','Licitación','Activa',111
+780,'OBRA-0780','Construcción de módulo de salud #780','Ejecución','Activa',42
+781,'OBRA-0781','Construcción de sistema de alcantarillado #781','Licitación','Activa',8
+782,'OBRA-0782','Construcción de drenaje pluvial #782','Planeación','Activa',86
+783,'OBRA-0783','Ampliación de red de agua potable #783','Cierre','Activa',61
+784,'OBRA-0784','Construcción de muro de contención #784','Ejecución','Activa',158
+785,'OBRA-0785','Ampliación de red de agua potable #785','Licitación','Activa',96
+786,'OBRA-0786','Mejoramiento de camino vecinal #786','Supervisión','Activa',91
+787,'OBRA-0787','Construcción de cancha deportiva #787','Ejecución','Inactiva',104
+788,'OBRA-0788','Rehabilitación de edificio municipal #788','Licitación','Activa',108
+789,'OBRA-0789','Construcción de drenaje pluvial #789','Ejecución','Activa',141
+790,'OBRA-0790','Construcción de cancha deportiva #790','Cierre','Activa',143
+791,'OBRA-0791','Remodelación de parque #791','Licitación','Inactiva',112
+792,'OBRA-0792','Construcción de sistema de alcantarillado #792','Ejecución','Activa',54
+793,'OBRA-0793','Construcción de cancha deportiva #793','Planeación','Activa',88
+794,'OBRA-0794','Construcción de drenaje pluvial #794','Planeación','Activa',39
+795,'OBRA-0795','Remodelación de parque #795','Planeación','Activa',20
+796,'OBRA-0796','Pavimentación de calle #796','Licitación','Activa',101
+797,'OBRA-0797','Construcción de escuela primaria #797','Supervisión','Activa',161
+798,'OBRA-0798','Construcción de mercado municipal #798','Supervisión','Activa',92
+799,'OBRA-0799','Mejoramiento de camino vecinal #799','Ejecución','Activa',154
+800,'OBRA-0800','Construcción de módulo de salud #800','Cierre','Activa',113
+801,'OBRA-0801','Instalación de alumbrado público #801','Supervisión','Inactiva',164
+802,'OBRA-0802','Construcción de sistema de alcantarillado #802','Supervisión','Activa',149
+803,'OBRA-0803','Construcción de muro de contención #803','Ejecución','Activa',46
+804,'OBRA-0804','Mejoramiento de vivienda #804','Ejecución','Activa',9
+805,'OBRA-0805','Mejoramiento de camino vecinal #805','Cierre','Activa',57
+806,'OBRA-0806','Pavimentación de calle #806','Planeación','Activa',16
+807,'OBRA-0807','Remodelación de plaza principal #807','Cierre','Activa',110
+808,'OBRA-0808','Construcción de escuela primaria #808','Ejecución','Activa',128
+809,'OBRA-0809','Construcción de drenaje pluvial #809','Supervisión','Activa',81
+810,'OBRA-0810','Construcción de centro de salud #810','Ejecución','Activa',41
+811,'OBRA-0811','Rehabilitación de camino rural #811','Supervisión','Inactiva',145
+812,'OBRA-0812','Instalación de alumbrado público #812','Cierre','Activa',141
+813,'OBRA-0813','Mejoramiento de camino vecinal #813','Supervisión','Activa',114
+814,'OBRA-0814','Construcción de biblioteca pública #814','Licitación','Activa',37
+815,'OBRA-0815','Construcción de centro de salud #815','Planeación','Activa',64
+816,'OBRA-0816','Instalación de alumbrado público #816','Planeación','Inactiva',107
+817,'OBRA-0817','Ampliación de red de agua potable #817','Cierre','Activa',126
+818,'OBRA-0818','Construcción de cancha deportiva #818','Ejecución','Activa',165
+819,'OBRA-0819','Remodelación de plaza principal #819','Cierre','Activa',91
+820,'OBRA-0820','Pavimentación de avenida principal #820','Supervisión','Activa',54
+821,'OBRA-0821','Ampliación de red de agua potable #821','Planeación','Activa',86
+822,'OBRA-0822','Construcción de mercado municipal #822','Licitación','Activa',85
+823,'OBRA-0823','Construcción de cancha deportiva #823','Supervisión','Activa',103
+824,'OBRA-0824','Ampliación de red de agua potable #824','Cierre','Activa',26
+825,'OBRA-0825','Remodelación de plaza principal #825','Licitación','Activa',6
+826,'OBRA-0826','Construcción de sistema de alcantarillado #826','Planeación','Activa',103
+827,'OBRA-0827','Construcción de muro de contención #827','Supervisión','Activa',15
+828,'OBRA-0828','Mejoramiento de vivienda #828','Supervisión','Activa',24
+829,'OBRA-0829','Rehabilitación de camino rural #829','Licitación','Inactiva',144
+830,'OBRA-0830','Remodelación de parque #830','Supervisión','Activa',145
+831,'OBRA-0831','Pavimentación de calle #831','Licitación','Inactiva',76
+832,'OBRA-0832','Rehabilitación de camino rural #832','Licitación','Activa',53
+833,'OBRA-0833','Construcción de centro de salud #833','Supervisión','Activa',78
+834,'OBRA-0834','Construcción de módulo de salud #834','Licitación','Activa',74
+835,'OBRA-0835','Construcción de drenaje pluvial #835','Supervisión','Activa',13
+836,'OBRA-0836','Remodelación de plaza principal #836','Cierre','Activa',31
+837,'OBRA-0837','Pavimentación de avenida principal #837','Cierre','Activa',159
+838,'OBRA-0838','Construcción de módulo de salud #838','Planeación','Activa',39
+839,'OBRA-0839','Mejoramiento de camino vecinal #839','Supervisión','Activa',87
+840,'OBRA-0840','Construcción de puente peatonal #840','Cierre','Activa',91
+841,'OBRA-0841','Pavimentación de avenida principal #841','Planeación','Activa',143
+842,'OBRA-0842','Instalación de alumbrado público #842','Licitación','Activa',23
+843,'OBRA-0843','Rehabilitación de camino rural #843','Cierre','Inactiva',43
+844,'OBRA-0844','Construcción de módulo de salud #844','Cierre','Activa',160
+845,'OBRA-0845','Pavimentación de avenida principal #845','Planeación','Activa',46
+846,'OBRA-0846','Construcción de escuela primaria #846','Cierre','Activa',87
+847,'OBRA-0847','Construcción de centro de salud #847','Licitación','Activa',159
+848,'OBRA-0848','Ampliación de red de agua potable #848','Ejecución','Activa',140
+849,'OBRA-0849','Mejoramiento de vivienda #849','Supervisión','Activa',14
+850,'OBRA-0850','Mejoramiento de camino vecinal #850','Licitación','Activa',58
+851,'OBRA-0851','Remodelación de parque #851','Ejecución','Inactiva',133
+852,'OBRA-0852','Remodelación de parque #852','Licitación','Activa',136
+853,'OBRA-0853','Instalación de alumbrado público #853','Planeación','Activa',82
+854,'OBRA-0854','Construcción de escuela primaria #854','Ejecución','Activa',96
+855,'OBRA-0855','Rehabilitación de edificio municipal #855','Licitación','Activa',143
+856,'OBRA-0856','Construcción de centro de salud #856','Planeación','Activa',131
+857,'OBRA-0857','Remodelación de parque #857','Ejecución','Activa',102
+858,'OBRA-0858','Instalación de alumbrado público #858','Planeación','Activa',13
+859,'OBRA-0859','Pavimentación de calle #859','Licitación','Activa',155
+860,'OBRA-0860','Remodelación de plaza principal #860','Planeación','Activa',120
+861,'OBRA-0861','Construcción de drenaje pluvial #861','Cierre','Activa',77
+862,'OBRA-0862','Rehabilitación de edificio municipal #862','Ejecución','Activa',40
+863,'OBRA-0863','Construcción de biblioteca pública #863','Ejecución','Activa',14
+864,'OBRA-0864','Construcción de puente peatonal #864','Ejecución','Activa',148
+865,'OBRA-0865','Ampliación de red de agua potable #865','Licitación','Inactiva',58
+866,'OBRA-0866','Ampliación de red de agua potable #866','Ejecución','Activa',18
+867,'OBRA-0867','Rehabilitación de edificio municipal #867','Cierre','Activa',43
+868,'OBRA-0868','Pavimentación de calle #868','Ejecución','Inactiva',32
+869,'OBRA-0869','Construcción de muro de contención #869','Supervisión','Activa',145
+870,'OBRA-0870','Construcción de biblioteca pública #870','Planeación','Activa',108
+871,'OBRA-0871','Pavimentación de calle #871','Cierre','Activa',150
+872,'OBRA-0872','Construcción de cancha deportiva #872','Planeación','Activa',23
+873,'OBRA-0873','Instalación de alumbrado público #873','Ejecución','Activa',113
+874,'OBRA-0874','Pavimentación de calle #874','Ejecución','Activa',141
+875,'OBRA-0875','Rehabilitación de edificio municipal #875','Licitación','Inactiva',65
+876,'OBRA-0876','Construcción de puente peatonal #876','Cierre','Activa',127
+877,'OBRA-0877','Construcción de puente peatonal #877','Licitación','Activa',31
+878,'OBRA-0878','Construcción de cancha deportiva #878','Supervisión','Inactiva',41
+879,'OBRA-0879','Mejoramiento de vivienda #879','Cierre','Activa',26
+880,'OBRA-0880','Mejoramiento de vivienda #880','Licitación','Activa',145
+881,'OBRA-0881','Construcción de mercado municipal #881','Planeación','Activa',141
+882,'OBRA-0882','Construcción de centro de salud #882','Ejecución','Activa',148
+883,'OBRA-0883','Construcción de módulo de salud #883','Cierre','Activa',7
+884,'OBRA-0884','Ampliación de red de agua potable #884','Supervisión','Activa',35
+885,'OBRA-0885','Rehabilitación de camino rural #885','Supervisión','Activa',43
+886,'OBRA-0886','Instalación de alumbrado público #886','Supervisión','Inactiva',135
+887,'OBRA-0887','Construcción de mercado municipal #887','Ejecución','Activa',121
+888,'OBRA-0888','Construcción de módulo de salud #888','Planeación','Activa',57
+889,'OBRA-0889','Rehabilitación de edificio municipal #889','Supervisión','Activa',50
+890,'OBRA-0890','Instalación de alumbrado público #890','Cierre','Activa',42
+891,'OBRA-0891','Construcción de escuela primaria #891','Supervisión','Activa',7
+892,'OBRA-0892','Rehabilitación de edificio municipal #892','Supervisión','Activa',97
+893,'OBRA-0893','Construcción de módulo de salud #893','Cierre','Activa',128
+894,'OBRA-0894','Construcción de escuela primaria #894','Supervisión','Activa',12
+895,'OBRA-0895','Construcción de escuela primaria #895','Ejecución','Activa',90
+896,'OBRA-0896','Ampliación de red de agua potable #896','Planeación','Activa',131
+897,'OBRA-0897','Pavimentación de avenida principal #897','Licitación','Activa',164
+898,'OBRA-0898','Pavimentación de avenida principal #898','Planeación','Inactiva',44
+899,'OBRA-0899','Mejoramiento de vivienda #899','Cierre','Inactiva',109
+900,'OBRA-0900','Rehabilitación de edificio municipal #900','Planeación','Activa',158
+901,'OBRA-0901','Ampliación de red de agua potable #901','Cierre','Activa',87
+902,'OBRA-0902','Construcción de sistema de alcantarillado #902','Ejecución','Inactiva',70
+903,'OBRA-0903','Instalación de alumbrado público #903','Supervisión','Activa',133
+904,'OBRA-0904','Ampliación de red de agua potable #904','Ejecución','Inactiva',124
+905,'OBRA-0905','Mejoramiento de camino vecinal #905','Ejecución','Activa',151
+906,'OBRA-0906','Construcción de módulo de salud #906','Supervisión','Activa',15
+907,'OBRA-0907','Mejoramiento de vivienda #907','Cierre','Activa',43
+908,'OBRA-0908','Ampliación de red de agua potable #908','Cierre','Activa',29
+909,'OBRA-0909','Construcción de sistema de alcantarillado #909','Supervisión','Activa',34
+910,'OBRA-0910','Ampliación de red de agua potable #910','Cierre','Activa',101
+911,'OBRA-0911','Remodelación de parque #911','Licitación','Activa',40
+912,'OBRA-0912','Construcción de biblioteca pública #912','Cierre','Activa',64
+913,'OBRA-0913','Mejoramiento de vivienda #913','Licitación','Activa',117
+914,'OBRA-0914','Mejoramiento de vivienda #914','Ejecución','Inactiva',33
+915,'OBRA-0915','Construcción de centro de salud #915','Cierre','Activa',73
+916,'OBRA-0916','Rehabilitación de camino rural #916','Supervisión','Inactiva',79
+917,'OBRA-0917','Construcción de sistema de alcantarillado #917','Cierre','Inactiva',58
+918,'OBRA-0918','Construcción de módulo de salud #918','Supervisión','Activa',44
+919,'OBRA-0919','Remodelación de parque #919','Cierre','Activa',136
+920,'OBRA-0920','Pavimentación de avenida principal #920','Licitación','Activa',96
+921,'OBRA-0921','Rehabilitación de camino rural #921','Supervisión','Activa',62
+922,'OBRA-0922','Construcción de drenaje pluvial #922','Licitación','Activa',164
+923,'OBRA-0923','Construcción de módulo de salud #923','Cierre','Activa',81
+924,'OBRA-0924','Construcción de módulo de salud #924','Licitación','Activa',78
+925,'OBRA-0925','Mejoramiento de vivienda #925','Ejecución','Activa',6
+926,'OBRA-0926','Construcción de mercado municipal #926','Supervisión','Activa',42
+927,'OBRA-0927','Mejoramiento de vivienda #927','Licitación','Activa',151
+928,'OBRA-0928','Instalación de alumbrado público #928','Cierre','Activa',152
+929,'OBRA-0929','Construcción de centro de salud #929','Ejecución','Activa',76
+930,'OBRA-0930','Mejoramiento de vivienda #930','Cierre','Activa',29
+931,'OBRA-0931','Construcción de drenaje pluvial #931','Licitación','Activa',2
+932,'OBRA-0932','Mejoramiento de camino vecinal #932','Cierre','Activa',60
+933,'OBRA-0933','Pavimentación de calle #933','Planeación','Activa',20
+934,'OBRA-0934','Instalación de alumbrado público #934','Licitación','Activa',102
+935,'OBRA-0935','Construcción de drenaje pluvial #935','Supervisión','Activa',25
+936,'OBRA-0936','Construcción de muro de contención #936','Ejecución','Activa',145
+937,'OBRA-0937','Mejoramiento de camino vecinal #937','Cierre','Activa',82
+938,'OBRA-0938','Pavimentación de avenida principal #938','Licitación','Activa',142
+939,'OBRA-0939','Rehabilitación de camino rural #939','Cierre','Activa',57
+940,'OBRA-0940','Pavimentación de calle #940','Licitación','Activa',133
+941,'OBRA-0941','Remodelación de plaza principal #941','Ejecución','Activa',79
+942,'OBRA-0942','Construcción de cancha deportiva #942','Planeación','Inactiva',21
+943,'OBRA-0943','Instalación de alumbrado público #943','Licitación','Activa',53
+944,'OBRA-0944','Pavimentación de calle #944','Supervisión','Inactiva',14
+945,'OBRA-0945','Construcción de muro de contención #945','Supervisión','Activa',30
+946,'OBRA-0946','Construcción de escuela primaria #946','Cierre','Activa',84
+947,'OBRA-0947','Instalación de alumbrado público #947','Licitación','Activa',95
+948,'OBRA-0948','Pavimentación de avenida principal #948','Planeación','Activa',40
+949,'OBRA-0949','Construcción de mercado municipal #949','Ejecución','Activa',165
+950,'OBRA-0950','Instalación de alumbrado público #950','Licitación','Activa',125
+951,'OBRA-0951','Construcción de sistema de alcantarillado #951','Planeación','Activa',151
+952,'OBRA-0952','Construcción de escuela primaria #952','Cierre','Activa',22
+953,'OBRA-0953','Construcción de sistema de alcantarillado #953','Ejecución','Activa',136
+954,'OBRA-0954','Instalación de alumbrado público #954','Supervisión','Inactiva',44
+955,'OBRA-0955','Construcción de escuela primaria #955','Planeación','Activa',48
+956,'OBRA-0956','Pavimentación de avenida principal #956','Cierre','Activa',162
+957,'OBRA-0957','Ampliación de red de agua potable #957','Cierre','Activa',50
+958,'OBRA-0958','Construcción de centro de salud #958','Licitación','Activa',116
+959,'OBRA-0959','Construcción de cancha deportiva #959','Planeación','Activa',95
+960,'OBRA-0960','Ampliación de red de agua potable #960','Supervisión','Activa',132
+961,'OBRA-0961','Construcción de escuela primaria #961','Licitación','Activa',83
+962,'OBRA-0962','Construcción de sistema de alcantarillado #962','Ejecución','Activa',43
+963,'OBRA-0963','Construcción de biblioteca pública #963','Planeación','Activa',8
+964,'OBRA-0964','Construcción de biblioteca pública #964','Planeación','Activa',101
+965,'OBRA-0965','Construcción de biblioteca pública #965','Planeación','Activa',57
+966,'OBRA-0966','Construcción de cancha deportiva #966','Supervisión','Activa',94
+967,'OBRA-0967','Construcción de centro de salud #967','Licitación','Activa',105
+968,'OBRA-0968','Remodelación de parque #968','Planeación','Activa',112
+969,'OBRA-0969','Construcción de escuela primaria #969','Licitación','Activa',116
+970,'OBRA-0970','Construcción de muro de contención #970','Ejecución','Activa',51
+971,'OBRA-0971','Pavimentación de calle #971','Ejecución','Activa',107
+972,'OBRA-0972','Construcción de mercado municipal #972','Licitación','Activa',125
+973,'OBRA-0973','Rehabilitación de edificio municipal #973','Licitación','Activa',37
+974,'OBRA-0974','Construcción de drenaje pluvial #974','Cierre','Activa',106
+975,'OBRA-0975','Construcción de drenaje pluvial #975','Ejecución','Activa',77
+976,'OBRA-0976','Construcción de biblioteca pública #976','Cierre','Activa',10
+977,'OBRA-0977','Pavimentación de avenida principal #977','Cierre','Activa',150
+978,'OBRA-0978','Construcción de módulo de salud #978','Ejecución','Activa',57
+979,'OBRA-0979','Mejoramiento de vivienda #979','Cierre','Activa',18
+980,'OBRA-0980','Construcción de centro de salud #980','Supervisión','Activa',137
+981,'OBRA-0981','Construcción de módulo de salud #981','Supervisión','Inactiva',138
+982,'OBRA-0982','Construcción de centro de salud #982','Cierre','Activa',51
+983,'OBRA-0983','Pavimentación de avenida principal #983','Cierre','Activa',40
+984,'OBRA-0984','Mejoramiento de camino vecinal #984','Planeación','Activa',51
+985,'OBRA-0985','Mejoramiento de vivienda #985','Ejecución','Activa',142
+986,'OBRA-0986','Pavimentación de avenida principal #986','Ejecución','Activa',108
+987,'OBRA-0987','Construcción de escuela primaria #987','Planeación','Activa',111
+988,'OBRA-0988','Rehabilitación de edificio municipal #988','Cierre','Activa',31
+989,'OBRA-0989','Pavimentación de avenida principal #989','Licitación','Activa',9
+990,'OBRA-0990','Construcción de biblioteca pública #990','Licitación','Activa',102
+991,'OBRA-0991','Instalación de alumbrado público #991','Ejecución','Activa',54
+992,'OBRA-0992','Construcción de centro de salud #992','Planeación','Activa',141
+993,'OBRA-0993','Construcción de centro de salud #993','Supervisión','Activa',75
+994,'OBRA-0994','Construcción de módulo de salud #994','Supervisión','Activa',126
+995,'OBRA-0995','Mejoramiento de camino vecinal #995','Cierre','Activa',134
+996,'OBRA-0996','Construcción de puente peatonal #996','Ejecución','Activa',69
+997,'OBRA-0997','Mejoramiento de camino vecinal #997','Planeación','Activa',79
+998,'OBRA-0998','Construcción de centro de salud #998','Ejecución','Activa',115
+999,'OBRA-0999','Construcción de módulo de salud #999','Supervisión','Activa',88
+1000,'OBRA-1000','Construcción de puente peatonal #1000','Licitación','Inactiva',34
+1001,'OBRA-1001','Construcción de mercado municipal #1001','Licitación','Activa',67
+1002,'OBRA-1002','Mejoramiento de camino vecinal #1002','Supervisión','Inactiva',136
+1003,'OBRA-1003','Construcción de muro de contención #1003','Ejecución','Activa',150
+1004,'OBRA-1004','Construcción de centro de salud #1004','Licitación','Activa',89
+1005,'OBRA-1005','Rehabilitación de edificio municipal #1005','Supervisión','Activa',78
+1006,'OBRA-1006','Construcción de cancha deportiva #1006','Licitación','Activa',91
+1007,'OBRA-1007','Construcción de centro de salud #1007','Planeación','Activa',104
+1008,'OBRA-1008','Construcción de muro de contención #1008','Ejecución','Inactiva',106
+1009,'OBRA-1009','Pavimentación de calle #1009','Cierre','Activa',89
+1010,'OBRA-1010','Construcción de puente peatonal #1010','Licitación','Activa',91
+1011,'OBRA-1011','Ampliación de red de agua potable #1011','Planeación','Activa',62
+1012,'OBRA-1012','Construcción de escuela primaria #1012','Cierre','Activa',90
+1013,'OBRA-1013','Instalación de alumbrado público #1013','Cierre','Activa',60
+1014,'OBRA-1014','Ampliación de red de agua potable #1014','Supervisión','Activa',22
+1015,'OBRA-1015','Remodelación de parque #1015','Ejecución','Activa',130
+1016,'OBRA-1016','Construcción de cancha deportiva #1016','Licitación','Activa',150
+1017,'OBRA-1017','Construcción de sistema de alcantarillado #1017','Supervisión','Inactiva',83
+1018,'OBRA-1018','Construcción de muro de contención #1018','Planeación','Activa',158
+1019,'OBRA-1019','Construcción de muro de contención #1019','Planeación','Inactiva',33
+1020,'OBRA-1020','Remodelación de parque #1020','Licitación','Activa',110
+1021,'OBRA-1021','Instalación de alumbrado público #1021','Licitación','Activa',163
+1022,'OBRA-1022','Remodelación de plaza principal #1022','Planeación','Activa',124
+1023,'OBRA-1023','Rehabilitación de edificio municipal #1023','Licitación','Inactiva',154
+1024,'OBRA-1024','Construcción de mercado municipal #1024','Planeación','Activa',29
+1025,'OBRA-1025','Mejoramiento de vivienda #1025','Planeación','Activa',22
+1026,'OBRA-1026','Construcción de drenaje pluvial #1026','Licitación','Activa',35
+1027,'OBRA-1027','Rehabilitación de edificio municipal #1027','Cierre','Activa',134
+1028,'OBRA-1028','Remodelación de plaza principal #1028','Cierre','Activa',66
+1029,'OBRA-1029','Construcción de drenaje pluvial #1029','Planeación','Activa',43
+1030,'OBRA-1030','Pavimentación de avenida principal #1030','Licitación','Activa',93
+1031,'OBRA-1031','Construcción de muro de contención #1031','Planeación','Activa',129
+1032,'OBRA-1032','Rehabilitación de edificio municipal #1032','Licitación','Activa',33
+1033,'OBRA-1033','Pavimentación de avenida principal #1033','Supervisión','Inactiva',144
+1034,'OBRA-1034','Construcción de biblioteca pública #1034','Planeación','Inactiva',45
+1035,'OBRA-1035','Construcción de escuela primaria #1035','Ejecución','Activa',54
+1036,'OBRA-1036','Rehabilitación de edificio municipal #1036','Planeación','Activa',124
+1037,'OBRA-1037','Mejoramiento de camino vecinal #1037','Supervisión','Activa',34
+1038,'OBRA-1038','Construcción de módulo de salud #1038','Ejecución','Activa',81
+1039,'OBRA-1039','Construcción de cancha deportiva #1039','Licitación','Activa',132
+1040,'OBRA-1040','Construcción de cancha deportiva #1040','Planeación','Activa',117
+1041,'OBRA-1041','Construcción de mercado municipal #1041','Supervisión','Activa',34
+1042,'OBRA-1042','Ampliación de red de agua potable #1042','Cierre','Activa',98
+1043,'OBRA-1043','Construcción de puente peatonal #1043','Ejecución','Activa',76
+1044,'OBRA-1044','Construcción de muro de contención #1044','Licitación','Activa',32
+1045,'OBRA-1045','Pavimentación de calle #1045','Licitación','Activa',140
+1046,'OBRA-1046','Mejoramiento de camino vecinal #1046','Licitación','Activa',126
+1047,'OBRA-1047','Construcción de drenaje pluvial #1047','Planeación','Inactiva',5
+1048,'OBRA-1048','Remodelación de plaza principal #1048','Planeación','Activa',134
+1049,'OBRA-1049','Construcción de cancha deportiva #1049','Cierre','Activa',84
+1050,'OBRA-1050','Mejoramiento de vivienda #1050','Licitación','Activa',63
+1051,'OBRA-1051','Rehabilitación de edificio municipal #1051','Supervisión','Activa',136
+1052,'OBRA-1052','Pavimentación de calle #1052','Cierre','Activa',44
+1053,'OBRA-1053','Construcción de módulo de salud #1053','Supervisión','Activa',101
+1054,'OBRA-1054','Construcción de módulo de salud #1054','Planeación','Activa',49
+1055,'OBRA-1055','Remodelación de parque #1055','Supervisión','Activa',27
+1056,'OBRA-1056','Construcción de mercado municipal #1056','Planeación','Activa',42
+1057,'OBRA-1057','Construcción de módulo de salud #1057','Cierre','Inactiva',103
+1058,'OBRA-1058','Rehabilitación de edificio municipal #1058','Ejecución','Activa',44
+1059,'OBRA-1059','Construcción de sistema de alcantarillado #1059','Ejecución','Inactiva',44
+1060,'OBRA-1060','Ampliación de red de agua potable #1060','Licitación','Inactiva',34
+1061,'OBRA-1061','Rehabilitación de camino rural #1061','Planeación','Activa',152
+1062,'OBRA-1062','Construcción de módulo de salud #1062','Planeación','Activa',42
+1063,'OBRA-1063','Construcción de mercado municipal #1063','Licitación','Activa',34
+1064,'OBRA-1064','Remodelación de plaza principal #1064','Supervisión','Activa',76
+1065,'OBRA-1065','Construcción de escuela primaria #1065','Planeación','Inactiva',135
+1066,'OBRA-1066','Rehabilitación de camino rural #1066','Licitación','Activa',84
+1067,'OBRA-1067','Remodelación de parque #1067','Ejecución','Activa',12
+1068,'OBRA-1068','Construcción de cancha deportiva #1068','Licitación','Inactiva',88
+1069,'OBRA-1069','Construcción de mercado municipal #1069','Supervisión','Inactiva',164
+1070,'OBRA-1070','Mejoramiento de camino vecinal #1070','Ejecución','Activa',25
+1071,'OBRA-1071','Construcción de centro de salud #1071','Licitación','Inactiva',45
+1072,'OBRA-1072','Pavimentación de avenida principal #1072','Licitación','Inactiva',50
+1073,'OBRA-1073','Rehabilitación de edificio municipal #1073','Licitación','Activa',58
+1074,'OBRA-1074','Construcción de drenaje pluvial #1074','Supervisión','Activa',8
+1075,'OBRA-1075','Construcción de cancha deportiva #1075','Ejecución','Activa',146
+1076,'OBRA-1076','Construcción de muro de contención #1076','Planeación','Inactiva',80
+1077,'OBRA-1077','Remodelación de parque #1077','Licitación','Activa',158
+1078,'OBRA-1078','Construcción de módulo de salud #1078','Cierre','Inactiva',10
+1079,'OBRA-1079','Mejoramiento de camino vecinal #1079','Planeación','Inactiva',49
+1080,'OBRA-1080','Construcción de sistema de alcantarillado #1080','Cierre','Activa',100
+1081,'OBRA-1081','Construcción de módulo de salud #1081','Licitación','Activa',10
+1082,'OBRA-1082','Ampliación de red de agua potable #1082','Ejecución','Inactiva',72
+1083,'OBRA-1083','Rehabilitación de edificio municipal #1083','Ejecución','Activa',31
+1084,'OBRA-1084','Instalación de alumbrado público #1084','Cierre','Activa',140
+1085,'OBRA-1085','Remodelación de plaza principal #1085','Cierre','Inactiva',100
+1086,'OBRA-1086','Construcción de mercado municipal #1086','Planeación','Activa',74
+1087,'OBRA-1087','Rehabilitación de camino rural #1087','Supervisión','Activa',64
+1088,'OBRA-1088','Pavimentación de avenida principal #1088','Ejecución','Inactiva',69
+1089,'OBRA-1089','Mejoramiento de camino vecinal #1089','Ejecución','Activa',27
+1090,'OBRA-1090','Instalación de alumbrado público #1090','Supervisión','Activa',1
+1091,'OBRA-1091','Construcción de cancha deportiva #1091','Cierre','Activa',97
+1092,'OBRA-1092','Rehabilitación de camino rural #1092','Licitación','Activa',84
+1093,'OBRA-1093','Rehabilitación de camino rural #1093','Ejecución','Activa',41
+1094,'OBRA-1094','Construcción de biblioteca pública #1094','Licitación','Activa',134
+1095,'OBRA-1095','Pavimentación de calle #1095','Licitación','Activa',113
+1096,'OBRA-1096','Instalación de alumbrado público #1096','Supervisión','Activa',10
+1097,'OBRA-1097','Construcción de mercado municipal #1097','Planeación','Inactiva',19
+1098,'OBRA-1098','Rehabilitación de camino rural #1098','Ejecución','Activa',39
+1099,'OBRA-1099','Construcción de cancha deportiva #1099','Cierre','Activa',82
+1100,'OBRA-1100','Instalación de alumbrado público #1100','Supervisión','Inactiva',67
+1101,'OBRA-1101','Construcción de drenaje pluvial #1101','Supervisión','Activa',103
+1102,'OBRA-1102','Construcción de puente peatonal #1102','Planeación','Activa',126
+1103,'OBRA-1103','Pavimentación de calle #1103','Licitación','Activa',91
+1104,'OBRA-1104','Construcción de módulo de salud #1104','Licitación','Activa',123
+1105,'OBRA-1105','Construcción de módulo de salud #1105','Planeación','Activa',26
+1106,'OBRA-1106','Pavimentación de avenida principal #1106','Cierre','Activa',28
+1107,'OBRA-1107','Construcción de puente peatonal #1107','Ejecución','Activa',153
+1108,'OBRA-1108','Pavimentación de avenida principal #1108','Planeación','Activa',79
+1109,'OBRA-1109','Construcción de centro de salud #1109','Cierre','Activa',139
+1110,'OBRA-1110','Remodelación de plaza principal #1110','Supervisión','Activa',20
+1111,'OBRA-1111','Pavimentación de calle #1111','Planeación','Activa',145
+1112,'OBRA-1112','Remodelación de plaza principal #1112','Supervisión','Activa',124
+1113,'OBRA-1113','Construcción de cancha deportiva #1113','Planeación','Activa',77
+1114,'OBRA-1114','Instalación de alumbrado público #1114','Ejecución','Activa',41
+1115,'OBRA-1115','Construcción de sistema de alcantarillado #1115','Cierre','Activa',45
+1116,'OBRA-1116','Construcción de puente peatonal #1116','Supervisión','Activa',85
+1117,'OBRA-1117','Instalación de alumbrado público #1117','Licitación','Activa',72
+1118,'OBRA-1118','Construcción de drenaje pluvial #1118','Cierre','Inactiva',130
+1119,'OBRA-1119','Instalación de alumbrado público #1119','Planeación','Activa',116
+1120,'OBRA-1120','Construcción de mercado municipal #1120','Planeación','Activa',80
+1121,'OBRA-1121','Construcción de drenaje pluvial #1121','Licitación','Activa',124
+1122,'OBRA-1122','Construcción de drenaje pluvial #1122','Planeación','Inactiva',62
+1123,'OBRA-1123','Mejoramiento de vivienda #1123','Planeación','Activa',42
+1124,'OBRA-1124','Construcción de puente peatonal #1124','Ejecución','Activa',80
+1125,'OBRA-1125','Construcción de muro de contención #1125','Ejecución','Activa',78
+1126,'OBRA-1126','Mejoramiento de camino vecinal #1126','Ejecución','Activa',14
+1127,'OBRA-1127','Mejoramiento de vivienda #1127','Planeación','Inactiva',68
+1128,'OBRA-1128','Construcción de muro de contención #1128','Ejecución','Activa',111
+1129,'OBRA-1129','Ampliación de red de agua potable #1129','Planeación','Activa',36
+1130,'OBRA-1130','Construcción de biblioteca pública #1130','Planeación','Activa',100
+1131,'OBRA-1131','Construcción de muro de contención #1131','Cierre','Activa',80
+1132,'OBRA-1132','Pavimentación de calle #1132','Licitación','Activa',155
+1133,'OBRA-1133','Construcción de centro de salud #1133','Supervisión','Activa',52
+1134,'OBRA-1134','Mejoramiento de camino vecinal #1134','Supervisión','Activa',11
+1135,'OBRA-1135','Construcción de mercado municipal #1135','Planeación','Activa',52
+1136,'OBRA-1136','Construcción de puente peatonal #1136','Supervisión','Activa',71
+1137,'OBRA-1137','Mejoramiento de camino vecinal #1137','Licitación','Activa',27
+1138,'OBRA-1138','Mejoramiento de camino vecinal #1138','Planeación','Activa',104
+1139,'OBRA-1139','Pavimentación de calle #1139','Planeación','Activa',58
+1140,'OBRA-1140','Construcción de cancha deportiva #1140','Ejecución','Activa',110
+1141,'OBRA-1141','Remodelación de plaza principal #1141','Licitación','Activa',37
+1142,'OBRA-1142','Ampliación de red de agua potable #1142','Planeación','Activa',125
+1143,'OBRA-1143','Mejoramiento de vivienda #1143','Planeación','Activa',165
+1144,'OBRA-1144','Rehabilitación de edificio municipal #1144','Cierre','Activa',66
+1145,'OBRA-1145','Construcción de módulo de salud #1145','Ejecución','Activa',57
+1146,'OBRA-1146','Ampliación de red de agua potable #1146','Planeación','Activa',144
+1147,'OBRA-1147','Construcción de cancha deportiva #1147','Cierre','Activa',122
+1148,'OBRA-1148','Instalación de alumbrado público #1148','Supervisión','Activa',100
+1149,'OBRA-1149','Mejoramiento de vivienda #1149','Ejecución','Activa',161
+1150,'OBRA-1150','Construcción de cancha deportiva #1150','Ejecución','Activa',143
+1151,'OBRA-1151','Construcción de cancha deportiva #1151','Ejecución','Activa',165
+1152,'OBRA-1152','Construcción de drenaje pluvial #1152','Ejecución','Activa',142
+1153,'OBRA-1153','Rehabilitación de edificio municipal #1153','Ejecución','Activa',111
+1154,'OBRA-1154','Mejoramiento de vivienda #1154','Supervisión','Activa',2
+1155,'OBRA-1155','Construcción de biblioteca pública #1155','Ejecución','Activa',102
+1156,'OBRA-1156','Construcción de sistema de alcantarillado #1156','Supervisión','Activa',93
+1157,'OBRA-1157','Rehabilitación de camino rural #1157','Planeación','Activa',66
+1158,'OBRA-1158','Mejoramiento de camino vecinal #1158','Planeación','Inactiva',142
+1159,'OBRA-1159','Construcción de centro de salud #1159','Cierre','Activa',118
+1160,'OBRA-1160','Pavimentación de calle #1160','Cierre','Activa',88
+1161,'OBRA-1161','Rehabilitación de camino rural #1161','Cierre','Activa',84
+1162,'OBRA-1162','Construcción de centro de salud #1162','Supervisión','Activa',113
+1163,'OBRA-1163','Construcción de cancha deportiva #1163','Cierre','Activa',64
+1164,'OBRA-1164','Construcción de mercado municipal #1164','Supervisión','Activa',150
+1165,'OBRA-1165','Construcción de mercado municipal #1165','Ejecución','Activa',95
+1166,'OBRA-1166','Construcción de puente peatonal #1166','Planeación','Activa',87
+1167,'OBRA-1167','Construcción de puente peatonal #1167','Ejecución','Activa',119
+1168,'OBRA-1168','Rehabilitación de camino rural #1168','Planeación','Activa',20
+1169,'OBRA-1169','Construcción de mercado municipal #1169','Supervisión','Activa',138
+1170,'OBRA-1170','Construcción de centro de salud #1170','Cierre','Activa',19
+1171,'OBRA-1171','Rehabilitación de camino rural #1171','Licitación','Inactiva',26
+1172,'OBRA-1172','Construcción de cancha deportiva #1172','Supervisión','Activa',118
+1173,'OBRA-1173','Rehabilitación de camino rural #1173','Planeación','Activa',91
+1174,'OBRA-1174','Construcción de centro de salud #1174','Licitación','Activa',35
+1175,'OBRA-1175','Construcción de drenaje pluvial #1175','Cierre','Activa',79
+1176,'OBRA-1176','Instalación de alumbrado público #1176','Ejecución','Activa',92
+1177,'OBRA-1177','Construcción de muro de contención #1177','Licitación','Activa',147
+1178,'OBRA-1178','Pavimentación de avenida principal #1178','Planeación','Activa',163
+1179,'OBRA-1179','Rehabilitación de edificio municipal #1179','Planeación','Activa',86
+1180,'OBRA-1180','Remodelación de parque #1180','Cierre','Activa',129
+1181,'OBRA-1181','Construcción de sistema de alcantarillado #1181','Planeación','Activa',24
+1182,'OBRA-1182','Construcción de cancha deportiva #1182','Planeación','Activa',9
+1183,'OBRA-1183','Mejoramiento de camino vecinal #1183','Licitación','Activa',38
+1184,'OBRA-1184','Pavimentación de avenida principal #1184','Supervisión','Activa',26
+1185,'OBRA-1185','Construcción de muro de contención #1185','Licitación','Activa',152
+1186,'OBRA-1186','Construcción de mercado municipal #1186','Cierre','Activa',118
+1187,'OBRA-1187','Instalación de alumbrado público #1187','Ejecución','Activa',6
+1188,'OBRA-1188','Remodelación de parque #1188','Cierre','Activa',42
+1189,'OBRA-1189','Construcción de cancha deportiva #1189','Planeación','Activa',64
+1190,'OBRA-1190','Construcción de biblioteca pública #1190','Cierre','Activa',29
+1191,'OBRA-1191','Ampliación de red de agua potable #1191','Planeación','Activa',37
+1192,'OBRA-1192','Pavimentación de calle #1192','Licitación','Activa',49
+1193,'OBRA-1193','Rehabilitación de camino rural #1193','Planeación','Activa',34
+1194,'OBRA-1194','Construcción de drenaje pluvial #1194','Supervisión','Activa',151
+1195,'OBRA-1195','Instalación de alumbrado público #1195','Licitación','Activa',102
+1196,'OBRA-1196','Pavimentación de calle #1196','Supervisión','Activa',154
+1197,'OBRA-1197','Mejoramiento de vivienda #1197','Licitación','Activa',128
+1198,'OBRA-1198','Remodelación de parque #1198','Supervisión','Activa',126
+1199,'OBRA-1199','Construcción de escuela primaria #1199','Supervisión','Activa',161
+1200,'OBRA-1200','Construcción de mercado municipal #1200','Planeación','Activa',61
+1201,'OBRA-1201','Mejoramiento de camino vecinal #1201','Supervisión','Activa',147
+1202,'OBRA-1202','Construcción de escuela primaria #1202','Ejecución','Activa',52
+1203,'OBRA-1203','Construcción de biblioteca pública #1203','Supervisión','Activa',27
+1204,'OBRA-1204','Ampliación de red de agua potable #1204','Ejecución','Activa',128
+1205,'OBRA-1205','Instalación de alumbrado público #1205','Planeación','Activa',21
+1206,'OBRA-1206','Rehabilitación de edificio municipal #1206','Planeación','Activa',151
+1207,'OBRA-1207','Pavimentación de avenida principal #1207','Ejecución','Activa',50
+1208,'OBRA-1208','Construcción de muro de contención #1208','Ejecución','Activa',67
+1209,'OBRA-1209','Construcción de mercado municipal #1209','Ejecución','Activa',124
+1210,'OBRA-1210','Rehabilitación de camino rural #1210','Cierre','Activa',56
+1211,'OBRA-1211','Construcción de cancha deportiva #1211','Ejecución','Activa',58
+1212,'OBRA-1212','Construcción de muro de contención #1212','Licitación','Activa',34
+1213,'OBRA-1213','Construcción de sistema de alcantarillado #1213','Supervisión','Activa',66
+1214,'OBRA-1214','Mejoramiento de camino vecinal #1214','Licitación','Inactiva',129
+1215,'OBRA-1215','Construcción de muro de contención #1215','Licitación','Activa',143
+1216,'OBRA-1216','Construcción de muro de contención #1216','Ejecución','Activa',26
+1217,'OBRA-1217','Remodelación de parque #1217','Licitación','Inactiva',141
+1218,'OBRA-1218','Construcción de muro de contención #1218','Cierre','Activa',69
+1219,'OBRA-1219','Mejoramiento de camino vecinal #1219','Planeación','Activa',73
+1220,'OBRA-1220','Mejoramiento de camino vecinal #1220','Supervisión','Activa',118
+1221,'OBRA-1221','Remodelación de parque #1221','Planeación','Activa',123
+1222,'OBRA-1222','Mejoramiento de vivienda #1222','Cierre','Activa',92
+1223,'OBRA-1223','Mejoramiento de camino vecinal #1223','Cierre','Activa',60
+1224,'OBRA-1224','Pavimentación de calle #1224','Supervisión','Inactiva',81
+1225,'OBRA-1225','Construcción de escuela primaria #1225','Ejecución','Activa',83
+1226,'OBRA-1226','Construcción de drenaje pluvial #1226','Ejecución','Activa',163
+1227,'OBRA-1227','Pavimentación de calle #1227','Planeación','Activa',92
+1228,'OBRA-1228','Remodelación de parque #1228','Supervisión','Activa',150
+1229,'OBRA-1229','Rehabilitación de camino rural #1229','Licitación','Activa',115
+1230,'OBRA-1230','Rehabilitación de camino rural #1230','Licitación','Inactiva',103
+1231,'OBRA-1231','Instalación de alumbrado público #1231','Supervisión','Inactiva',42
+1232,'OBRA-1232','Construcción de sistema de alcantarillado #1232','Planeación','Activa',89
+1233,'OBRA-1233','Construcción de puente peatonal #1233','Planeación','Inactiva',2
+1234,'OBRA-1234','Instalación de alumbrado público #1234','Planeación','Activa',44
+1235,'OBRA-1235','Remodelación de parque #1235','Planeación','Activa',89
+1236,'OBRA-1236','Instalación de alumbrado público #1236','Ejecución','Activa',151
+1237,'OBRA-1237','Construcción de cancha deportiva #1237','Licitación','Activa',79
+1238,'OBRA-1238','Rehabilitación de camino rural #1238','Ejecución','Activa',12
+1239,'OBRA-1239','Ampliación de red de agua potable #1239','Cierre','Activa',21
+1240,'OBRA-1240','Construcción de drenaje pluvial #1240','Cierre','Activa',119
+1241,'OBRA-1241','Construcción de biblioteca pública #1241','Cierre','Activa',153
+1242,'OBRA-1242','Construcción de mercado municipal #1242','Ejecución','Activa',71
+1243,'OBRA-1243','Construcción de sistema de alcantarillado #1243','Supervisión','Activa',113
+1244,'OBRA-1244','Construcción de biblioteca pública #1244','Planeación','Activa',127
+1245,'OBRA-1245','Remodelación de plaza principal #1245','Licitación','Activa',123
+1246,'OBRA-1246','Construcción de sistema de alcantarillado #1246','Licitación','Inactiva',149
+1247,'OBRA-1247','Rehabilitación de edificio municipal #1247','Supervisión','Activa',138
+}

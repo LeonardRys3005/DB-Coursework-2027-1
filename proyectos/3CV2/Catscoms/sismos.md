@@ -3,8 +3,6 @@
 **Repositorio del equipo (`Catscoms`):** <https://github.com/pablo140706/Catscoms>  
 **Fork / Demo publicado del equipo:** <https://ayddoous10.github.io/Seismic_Data_Geosciences/> (mejoras de Parcial 3 en <https://github.com/pablo140706/Seismic_Data_Geosciences>)
 
-> **Nota para completar antes del PR:** Los archivos del proyecto asignado Sismos viven en el repositorio del equipo [`pablo140706/Catscoms`](https://github.com/pablo140706/Catscoms) y [`Ayddoous10/Seismic_Data_Geosciences`](https://github.com/Ayddoous10/Seismic_Data_Geosciences). Reemplaza los marcadores `<...>` con los enlaces exactos a los commits, PDFs/manuscritos y capturas que ya generaron Emiliano, David y tú.
-
 ---
 
 ## Primer parcial · Repositorio y lectura de partida
@@ -14,11 +12,11 @@
    - **Artículo original:** Villa Vargas, J. M., Hurtado Avilés, G., & Climent Hernández, J. A. (2026). *Cuando México tiembla: la historia contada por los datos*. Revista *Azcatl* (Universidad Autónoma Metropolitana, Azcapotzalco). <https://azcatl.azc.uam.mx/index.php/azcatl/article/view/75> · DOI: <https://doi.org/10.24275/AZC2026E1004>
    - **Resumen (problema y datos):** El almacén original implementa en **PHP + JavaScript + Docker + PostgreSQL** una plataforma interactiva de visualización e historia sísmica de México (consultando registros sísmicos almacenados en esquemas SQL). En su evolución posterior al manuscrito R3 (`Seismic_Data_Geosciences`, DOI <https://doi.org/10.5281/zenodo.24361244>), el sistema resuelve la unificación entre agencias que reportan el «mismo» sismo y acelera la búsqueda de vecinos sobre **287,936 registros ($M \ge 3.5$)** de **4 catálogos** (`USGS NA`, `USGS MX`, `NRCan` y `SSN/UNAM`) cargados en memoria con **`sql.js`** (`records`, `catalogs`, `exact_membership`).
 2. **Capturas del primer parcial:**
-   - [01-articulo-original.jpg](./capturas/sismos/parcial-1/01-articulo-original.jpg) *(artículo original: título, autores y ORCID)*
-   - [02-repositorio-original.png](./capturas/sismos/parcial-1/02-repositorio-original.png) *(repositorio `gabrielhuav/Seismic-Data-Visualization-System`, revisión `8569667`)*
-   - [03-proyecto-descargado.png](./capturas/sismos/parcial-1/03-proyecto-descargado.png) *(carpeta local descargada `Seismic-Data-Visualization-System`)*
-   - [04-docker-corriendo.png](./capturas/sismos/parcial-1/04-docker-corriendo.png) *(contenedor Docker `seismic-data-visualization-system` corriendo)*
-   - [05-vista-datos-esquema.jpg](./capturas/sismos/parcial-1/05-vista-datos-esquema.jpg) *(vista de datos en `localhost/vista.html` mostrando mapa y métricas sísmicas de México desde PostgreSQL)*
+   - *Artículo original (título, autores y ORCID):*<br>[![01-articulo-original.jpg](./capturas/sismos/parcial-1/01-articulo-original.jpg)](./capturas/sismos/parcial-1/01-articulo-original.jpg)
+   - *Repositorio `gabrielhuav/Seismic-Data-Visualization-System`, revisión `8569667`:*<br>[![02-repositorio-original.png](./capturas/sismos/parcial-1/02-repositorio-original.png)](./capturas/sismos/parcial-1/02-repositorio-original.png)
+   - *Carpeta local descargada `Seismic-Data-Visualization-System`:*<br>[![03-proyecto-descargado.png](./capturas/sismos/parcial-1/03-proyecto-descargado.png)](./capturas/sismos/parcial-1/03-proyecto-descargado.png)
+   - *Contenedor Docker `seismic-data-visualization-system` corriendo:*<br>[![04-docker-corriendo.png](./capturas/sismos/parcial-1/04-docker-corriendo.png)](./capturas/sismos/parcial-1/04-docker-corriendo.png)
+   - *Vista de datos en `localhost/vista.html` mostrando mapa y métricas sísmicas de México desde PostgreSQL:*<br>[![05-vista-datos-esquema.jpg](./capturas/sismos/parcial-1/05-vista-datos-esquema.jpg)](./capturas/sismos/parcial-1/05-vista-datos-esquema.jpg)
 
 ---
 
@@ -49,14 +47,14 @@
    - **Propuesta 1 — Paginación y memoria en el SQL explorer:** *Limitación:* el explorador corta los resultados en `5,000` filas y no reporta el pico de memoria del Worker. *Cambio planteado:* paginar con `LIMIT/OFFSET` y mostrar tiempo y memoria estimada. *Prueba de verificación:* en una consulta de más de `5,000` filas, el total paginado debe coincidir con `SELECT COUNT(*)` sin congelar la pestaña.
    - **Propuesta 2 — Alerta de discrepancia de magnitud:** *Limitación:* SSN no reporta el tipo de magnitud (`mag_type`) y `1,112` de `2,989` pares difieren en $|\Delta M| \ge 0.3$ sin aviso visual. *Cambio planteado:* marcar `mag_type` nulo y $|\Delta M| \ge 0.3$ en *Compare* y *SQL explorer* mediante un filtro rápido. *Prueba de verificación:* en México ($M \ge 3.5$), los pares marcados deben coincidir exactamente con los `1,112` del manuscrito.
 4. **Capturas del segundo parcial:**
-   - [01-manuscrito-r3.jpg](./capturas/sismos/parcial-2/01-manuscrito-r3.jpg) *(portada y resumen del manuscrito actualizado `R3/R4`)* · [01b-zenodo-r3.jpg](./capturas/sismos/parcial-2/01b-zenodo-r3.jpg) *(registro Zenodo `2026.11.19-r3`, DOI `10.5281/zenodo.24361244`)*
-   - [02-clon-pablo.png](./capturas/sismos/parcial-2/02-clon-pablo.png) *(clon local de `Seismic_Data_Geosciences` — Mora Acosta Pablo)*
-   - [03-fork-emiliano.jpg](./capturas/sismos/parcial-2/03-fork-emiliano.jpg) *(fork `Ayddoous10/Seismic_Data_Geosciences`, commit `61bdf73` — Estrada Sánchez Emiliano)*
-   - [04-fork-david.jpg](./capturas/sismos/parcial-2/04-fork-david.jpg) *(fork `daenesgo/Seismic_Data_Geosciences`, commit `61bdf73` — Espinosa Gómez David Enrique)*
-   - [05-consulta-1-algebra.jpg](./capturas/sismos/parcial-2/05-consulta-1-algebra.jpg) *(árbol RelaX de Consulta 1 — 8 filas)*
-   - [06-consulta-2-algebra.jpg](./capturas/sismos/parcial-2/06-consulta-2-algebra.jpg) *(árbol RelaX de Consulta 2 — 4 catálogos)*
-   - [07-consulta-3-algebra.jpg](./capturas/sismos/parcial-2/07-consulta-3-algebra.jpg) *(árbol RelaX de Consulta 3 — 8 filas en reunión)*
-   - [08-modelo-normalizacion.png](./capturas/sismos/parcial-2/08-modelo-normalizacion.png) *(esquema real de `catalogs`, `records`, `exact_membership` y análisis de normalización/desnormalización)*
+   - *Portada y resumen del manuscrito actualizado `R3/R4` + Registro Zenodo `2026.11.19-r3` (DOI `10.5281/zenodo.24361244`):*<br>[![01-manuscrito-r3.jpg](./capturas/sismos/parcial-2/01-manuscrito-r3.jpg)](./capturas/sismos/parcial-2/01-manuscrito-r3.jpg)<br>[![01b-zenodo-r3.jpg](./capturas/sismos/parcial-2/01b-zenodo-r3.jpg)](./capturas/sismos/parcial-2/01b-zenodo-r3.jpg)
+   - *Clon local de `Seismic_Data_Geosciences` — Mora Acosta Pablo:*<br>[![02-clon-pablo.png](./capturas/sismos/parcial-2/02-clon-pablo.png)](./capturas/sismos/parcial-2/02-clon-pablo.png)
+   - *Fork `Ayddoous10/Seismic_Data_Geosciences`, commit `61bdf73` — Estrada Sánchez Emiliano:*<br>[![03-fork-emiliano.jpg](./capturas/sismos/parcial-2/03-fork-emiliano.jpg)](./capturas/sismos/parcial-2/03-fork-emiliano.jpg)
+   - *Fork `daenesgo/Seismic_Data_Geosciences`, commit `61bdf73` — Espinosa Gómez David Enrique:*<br>[![04-fork-david.jpg](./capturas/sismos/parcial-2/04-fork-david.jpg)](./capturas/sismos/parcial-2/04-fork-david.jpg)
+   - *Árbol RelaX de Consulta 1 — 8 filas:*<br>[![05-consulta-1-algebra.jpg](./capturas/sismos/parcial-2/05-consulta-1-algebra.jpg)](./capturas/sismos/parcial-2/05-consulta-1-algebra.jpg)
+   - *Árbol RelaX de Consulta 2 — 4 catálogos:*<br>[![06-consulta-2-algebra.jpg](./capturas/sismos/parcial-2/06-consulta-2-algebra.jpg)](./capturas/sismos/parcial-2/06-consulta-2-algebra.jpg)
+   - *Árbol RelaX de Consulta 3 — 8 filas en reunión:*<br>[![07-consulta-3-algebra.jpg](./capturas/sismos/parcial-2/07-consulta-3-algebra.jpg)](./capturas/sismos/parcial-2/07-consulta-3-algebra.jpg)
+   - *Esquema real de `catalogs`, `records`, `exact_membership` y análisis de normalización/desnormalización:*<br>[![08-modelo-normalizacion.png](./capturas/sismos/parcial-2/08-modelo-normalizacion.png)](./capturas/sismos/parcial-2/08-modelo-normalizacion.png)
 
 ---
 
@@ -68,9 +66,9 @@ Para cada mejora propuesta en el 2.º parcial e implementada sobre el almacén a
    - **Dónde está el cambio y cómo se ejecuta:** Implementado en `system/dist/sql-explorer.js` (`execute` con `LIMIT`/`OFFSET`, `SELECT COUNT(*)` y `PRAGMA page_count`/`page_size`), `system/dist/sql-worker.js`, `system/dist/sql-panel.js` (`WORKER_PAGE_SIZE = 500`, recarga automática por bloques de 500 filas en páginas de 50 y telemetría de memoria del Worker) y `system/dist/sql-panel.css`; pruebas en `tests/test_sql_explorer.cjs` y `tests/test_sql_panel.cjs` (`node tests/test_sql_explorer.cjs && node tests/test_sql_panel.cjs`; para probar en navegador, servir `system/dist` por HTTP y ejecutar `SELECT row_no, catalogue_id, mag, mag_type, place FROM records ORDER BY row_no;` en el **Editor SQL avanzado**).
    - **Commit o etiqueta:** [`91429f2`](https://github.com/pablo140706/Seismic_Data_Geosciences/commit/91429f2) (`Add SQL explorer LIMIT/OFFSET pagination and magnitude discrepancy alerts`)
    - **Evidencia antes vs. después:** **Antes:** cualquier consulta mayor a `5,000` filas se truncaba de forma fija en `5,000` filas sin conocer el total ni el consumo de memoria de SQLite en el Worker. **Después:** sobre los `287,936` registros cargados, el explorador calcula `totalRows = 287,936` con `COUNT(*)`, pagina por bloques desde SQLite (`Paginado desde SQLite (LIMIT 500 / OFFSET 0): 287,936 filas totales disponibles sin cortar en 5,000`), permite navegar todas las páginas (`Página 2 de 5759 · Filas 51–100 de 287,936` en `129 ms`) y reporta la memoria del Worker (`128.7 MB SQLite · 35.8 KB` del bloque).
-   - **Captura:** [01-mejora-1.png](./capturas/sismos/parcial-3/01-mejora-1.png)
+   - **Captura:**<br>[![01-mejora-1.png](./capturas/sismos/parcial-3/01-mejora-1.png)](./capturas/sismos/parcial-3/01-mejora-1.png)
 2. **Mejora 2 — Alerta de discrepancia de magnitud (`mag_type` / $|\Delta M| \ge 0.3$):**
    - **Dónde está el cambio y cómo se ejecuta:** Implementado en `system/dist/sequences/diagnostics-math.js` (`magnitudeDiscrepancies`), `system/dist/sequences/native-diagnostics.js` (líneas de referencia `±0.3`, barra `.nd-alert-bar` con filtro rápido `Filtrar |ΔM| ≥ 0.3` y columnas `SSN tipo` / `ComCat tipo` / `ΔM` en el inspector), `system/dist/sequences/native-diagnostics.css` y `system/dist/sql-panel.js` (ejemplo SQL `Alertar mag_type nulo (SSN)` y etiqueta `NULL · tipo no suministrado (SSN)` en celdas `mag_type`); prueba en `tests/test_sequence_diagnostics.cjs` (`node tests/test_sequence_diagnostics.cjs` + vista **`Secuencias entre catálogos` → `Magnitudes y T–R · Figura 3`** / *Diagnósticos del catálogo*).
    - **Commit o etiqueta:** [`91429f2`](https://github.com/pablo140706/Seismic_Data_Geosciences/commit/91429f2) (`Add SQL explorer LIMIT/OFFSET pagination and magnitude discrepancy alerts`)
    - **Evidencia antes vs. después:** **Antes:** las cajas de diferencias por tipo no distinguían cuántas parejas superaban $|\Delta M| \ge 0.3$ ni señalaban en tabla la ausencia de `mag_type` del SSN. **Después:** la vista calcula y alerta **`1,112` de `2,989` parejas con $|\Delta M| \ge 0.3$** y **`2,989` registros SSN sin `mag_type` (`NULL`)**, ofrece el botón **`Filtrar |ΔM| ≥ 0.3 (1112)`** (tabla paginada de `1,112` parejas coincidiendo con el manuscrito) y en el *SQL explorer* resalta explícitamente `NULL · tipo no suministrado (SSN)`.
-   - **Captura:** [02-mejora-2.png](./capturas/sismos/parcial-3/02-mejora-2.png)
+   - **Captura:**<br>[![02-mejora-2.png](./capturas/sismos/parcial-3/02-mejora-2.png)](./capturas/sismos/parcial-3/02-mejora-2.png)

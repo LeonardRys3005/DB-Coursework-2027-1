@@ -1,0 +1,1 @@
+﻿SELECT u.estado, COUNT(*) AS total, ROUND(AVG(f.magnitud),2) AS mag_prom, MAX(f.magnitud) AS mag_max FROM fact_sismos f JOIN dim_ubicacion u ON f.id_ubicacion=u.id_ubicacion GROUP BY u.estado ORDER BY total DESC;

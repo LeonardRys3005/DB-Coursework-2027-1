@@ -79,7 +79,7 @@ The team implemented rescue intake, medical care, foster placement and adoption 
 
 #### Demo video
 
-YouTube recording and public link pending.
+[![Demo de HuellaRed](https://img.youtube.com/vi/54LdIGpRBtY/maxresdefault.jpg)](https://www.youtube.com/watch?v=54LdIGpRBtY)
 
 ### Assigned project · Seismic Data Visualization
 

@@ -1,0 +1,10 @@
+﻿Actual execution: 2026-12-14T10:41:32.9996989-06:00
+No existing repository, database, port or named volume will be modified.
+TRAZEX source verified: 61bbc9dea95e2bf45112f5d4dfecbe4cbd3098c5
+PostgreSQL: PASS - original regression tests, 7 candidate cases, repeated regression tests.
+Scope: tested sequential DML; no claim about concurrency or TRUNCATE.
+Original Water release downloaded: c4de86d76106ba6ad37b4016109cf37bfc6da1d4
+Captured: 01-articulo-original.png (foreground title: dw_agua_icokg2026_FINAL.pdf - Google Chrome)
+Captured: 02-repositorio-revision.png (foreground title: gabrielhuav/Data_Warehouse_static en c4de86d76106ba6ad37b4016109cf37bfc6da1d4 - Google Chrome)
+Captured: 03-carpeta-descargada.png (foreground title: Data_Warehouse_static-v1.5-icokg2026 - Explorador de archivos)
+Landing public URL did not return expected page; no screenshot fabricated.

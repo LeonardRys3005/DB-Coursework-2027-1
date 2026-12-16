@@ -1,0 +1,32 @@
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial','fontSize':'15px','primaryColor':'#e8f1f1','primaryBorderColor':'#0f3d3e','lineColor':'#0f3d3e','primaryTextColor':'#0b2a2b','clusterBkg':'#f7fafa','clusterBorder':'#0f3d3e'}}}%%
+flowchart LR
+  U["<b>Navegador</b><br/>cualquier red<br/>(fuera de la red local)"]
+
+  subgraph NET["INTERNET"]
+    N["<b>ngrok</b> (túnel HTTPS)<br/>dominio estático gratuito<br/>grimace-platypus-stegosaur<br/>.ngrok-free.dev<br/><i>único punto de entrada</i>"]
+  end
+
+  subgraph HOST["Computadora de José Carlos · Docker Compose (proyecto clinica-vet)"]
+    A["<b>Agente ngrok</b><br/>ngrok http 8080"]
+    subgraph RED["Red interna de Docker"]
+      W["<b>Contenedor web</b><br/>php:8.3-apache<br/>PHP 8.3 + pgsql / pdo_pgsql<br/>páginas .php, CSRF (seguridad.php)<br/>puerto 8080 → 80"]
+      D[("<b>Contenedor db</b><br/>PostgreSQL 17<br/>base clinica_vet<br/>rol usr_app (permisos mínimos)<br/>volumen vet_pgdata")]
+    end
+    G["pgAdmin local<br/>127.0.0.1:5435"]
+    E[".env<br/>(contraseñas, fuera del repo)"]
+  end
+
+  U -- "HTTPS 443" --> N
+  N -- "túnel cifrado" --> A
+  A -- "HTTP localhost:8080" --> W
+  W -- "SQL · db:5432<br/>(pg_connect, consultas parametrizadas)" --> D
+  G -. "solo desde esta computadora" .-> D
+  E -. "variables de entorno" .-> W
+  E -. "variables de entorno" .-> D
+
+  classDef ext fill:#fff3d6,stroke:#b07a00,color:#4a3200;
+  classDef app fill:#e8f1f1,stroke:#0f3d3e,color:#0b2a2b;
+  classDef db fill:#dbe9ff,stroke:#1f4e8c,color:#0b2447;
+  class U,N ext;
+  class A,W,G,E app;
+  class D db;

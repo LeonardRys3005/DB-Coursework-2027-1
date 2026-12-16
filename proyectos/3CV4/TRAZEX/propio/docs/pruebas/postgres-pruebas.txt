@@ -1,0 +1,213 @@
+﻿
+=== 01_esquema.sql ===
+BEGIN
+CREATE SCHEMA
+SET
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+COMMIT
+
+=== 02_migracion.sql ===
+BEGIN
+SET
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE FUNCTION
+psql:/tmp/p1.sql:53: NOTICE:  trigger "ct_operacion_requisitos" for relation "operacion" does not exist, skipping
+psql:/tmp/p1.sql:55: NOTICE:  trigger "ct_requisito_integridad" for relation "requisito_operacion" does not exist, skipping
+CREATE FUNCTION
+DROP TRIGGER
+CREATE TRIGGER
+DROP TRIGGER
+CREATE TRIGGER
+CREATE FUNCTION
+psql:/tmp/p1.sql:70: NOTICE:  trigger "ct_subtipo" for relation "version_documento" does not exist, skipping
+psql:/tmp/p1.sql:70: NOTICE:  trigger "ct_subtipo" for relation "factura_comercial" does not exist, skipping
+DO
+psql:/tmp/p1.sql:70: NOTICE:  trigger "ct_subtipo" for relation "pedimento" does not exist, skipping
+CREATE FUNCTION
+REVOKE
+CREATE FUNCTION
+REVOKE
+REVOKE
+COMMIT
+
+=== 03_carga.sql ===
+BEGIN
+SET
+INSERT 0 3
+INSERT 0 2
+INSERT 0 1
+INSERT 0 3
+INSERT 0 1
+INSERT 0 3
+UPDATE 1
+ abrir_operacion 
+-----------------
+               1
+(1 row)
+
+INSERT 0 1
+COMMIT
+
+=== 04_permisos.sql ===
+CREATE ROLE
+ALTER ROLE
+GRANT
+GRANT
+GRANT
+GRANT
+
+=== pruebas.sql ===
+SET
+ tablas 
+--------
+     17
+(1 row)
+
+     table_name      
+---------------------
+ cliente
+ cliente_telefono
+ documento
+ embarque
+ empleado
+ evento_operacion
+ factura_comercial
+ incidencia
+ operacion
+ partida
+ pedimento
+ politica_requisitos
+ regimen_aduanero
+ regla_requisito
+ requisito_operacion
+ tipo_documento
+ version_documento
+(17 rows)
+
+ id_operacion |    folio     |   estado   | obligatorios | satisfechos | avance_documental 
+--------------+--------------+------------+--------------+-------------+-------------------
+            1 | TRX-DEMO-001 | EN_GESTION |            3 |           0 |              0.00
+(1 row)
+
+psql:/tmp/p1.sql:14: NOTICE:  OK RFC inv├ílido: new row for relation "cliente" violates check constraint "ck_cliente_01"
+psql:/tmp/p1.sql:14: NOTICE:  OK RFC duplicado: duplicate key value violates unique constraint "uq_cliente_1"
+psql:/tmp/p1.sql:14: NOTICE:  OK FK inexistente: insert or update on table "cliente_telefono" violates foreign key constraint "fk20"
+psql:/tmp/p1.sql:14: NOTICE:  OK materializaci├│n y permisos
+DO
+
+=== Candidate integrity reinforcement ===
+BEGIN
+SET
+LOCK TABLE
+CREATE FUNCTION
+CREATE FUNCTION
+psql:/tmp/p1.sql:83: NOTICE:  trigger "ct_eer_global" for relation "trazex.operacion" does not exist, skipping
+psql:/tmp/p1.sql:83: NOTICE:  trigger "ct_eer_global" for relation "trazex.regla_requisito" does not exist, skipping
+psql:/tmp/p1.sql:83: NOTICE:  trigger "ct_eer_global" for relation "trazex.requisito_operacion" does not exist, skipping
+psql:/tmp/p1.sql:83: NOTICE:  trigger "ct_eer_global" for relation "trazex.tipo_documento" does not exist, skipping
+psql:/tmp/p1.sql:83: NOTICE:  trigger "ct_eer_global" for relation "trazex.documento" does not exist, skipping
+psql:/tmp/p1.sql:83: NOTICE:  trigger "ct_eer_global" for relation "trazex.version_documento" does not exist, skipping
+psql:/tmp/p1.sql:83: NOTICE:  trigger "ct_eer_global" for relation "trazex.factura_comercial" does not exist, skipping
+psql:/tmp/p1.sql:83: NOTICE:  trigger "ct_eer_global" for relation "trazex.pedimento" does not exist, skipping
+DO
+ validar_integridad_eer_global 
+-------------------------------
+ 
+(1 row)
+
+COMMIT
+
+=== Candidate positive and negative tests ===
+BEGIN
+SET
+psql:/tmp/p1.sql:68: NOTICE:  P1-OK: factura, pedimento y gen├®rico v├ílidos
+psql:/tmp/p1.sql:68: NOTICE:  P1-OK: cambio indirecto de categor├¡a rechazado
+psql:/tmp/p1.sql:68: NOTICE:  P1-OK: cambio indirecto de documento rechazado
+psql:/tmp/p1.sql:68: NOTICE:  P1-OK: solapamiento rechazado
+psql:/tmp/p1.sql:68: NOTICE:  P1-OK: factura sin subtipo rechazada
+psql:/tmp/p1.sql:68: NOTICE:  P1-OK: modificaci├│n de regla incompatible rechazada
+psql:/tmp/p1.sql:68: NOTICE:  P1-OK: operaci├│n sin requisitos rechazada
+DO
+ROLLBACK
+
+=== Existing regression tests after candidate ===
+SET
+ tablas 
+--------
+     17
+(1 row)
+
+     table_name      
+---------------------
+ cliente
+ cliente_telefono
+ documento
+ embarque
+ empleado
+ evento_operacion
+ factura_comercial
+ incidencia
+ operacion
+ partida
+ pedimento
+ politica_requisitos
+ regimen_aduanero
+ regla_requisito
+ requisito_operacion
+ tipo_documento
+ version_documento
+(17 rows)
+
+ id_operacion |    folio     |   estado   | obligatorios | satisfechos | avance_documental 
+--------------+--------------+------------+--------------+-------------+-------------------
+            1 | TRX-DEMO-001 | EN_GESTION |            3 |           0 |              0.00
+(1 row)
+
+psql:/tmp/p1.sql:14: NOTICE:  OK RFC inv├ílido: new row for relation "cliente" violates check constraint "ck_cliente_01"
+psql:/tmp/p1.sql:14: NOTICE:  OK RFC duplicado: duplicate key value violates unique constraint "uq_cliente_1"
+psql:/tmp/p1.sql:14: NOTICE:  OK FK inexistente: insert or update on table "cliente_telefono" violates foreign key constraint "fk20"
+psql:/tmp/p1.sql:14: NOTICE:  OK materializaci├│n y permisos
+DO

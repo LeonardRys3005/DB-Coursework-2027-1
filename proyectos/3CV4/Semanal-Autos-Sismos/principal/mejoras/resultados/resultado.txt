@@ -1,0 +1,24 @@
+SISMOS    /    MÉXICO    /    M >= 4.5    /    2016-2025
+Versión 61bdf734d72bef9e43b2efb8d6c7c472b3b6576f
+
+01   Revisión de pares
+Antes    889 pares candidatos de los dos catálogos.
+Después  184 pares en la muestra estratificada.
+   pendiente           889
+   indeterminada         0
+   confirmada            0
+   rechazada             0
+
+02   Cobertura y tipo de magnitud
+Registros en México    3036
+   SSN    1780 registros    1780 sin tipo (100.0 %)
+   USGS   1256 registros       0 sin tipo (0.0 %)
+
+Escenario                       Pares   Fuera   Acuerdos    Acuerdo   Jaccard
+Base                             889       0        772    86.84 %    0.4130
+Mismo año y celda                783     106        684    87.36 %    0.3884
+Además, mismo tipo conocido        0     889          0        N/D       N/D
+Confirmados por revisión           0     889          0        N/D       N/D
+
+N/D indica ausencia de denominador. La coincidencia de roles no prueba identidad.
+Controles de integridad, totales y exportaciones correctos.

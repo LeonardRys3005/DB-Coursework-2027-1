@@ -1,0 +1,36 @@
+// EER de EcoData (notacion de Chen extendida). Editable: graphviz (dot).
+graph EER {
+  graph [layout=neato, overlap=false, splines=true, sep="+12", fontname="Helvetica", label="EER · EcoData (jerarquía producto: parcial y disjunta)", labelloc=t, fontsize=20];
+  node [fontname="Helvetica", fontsize=11];
+  // entidades
+  node [shape=box, style=filled, fillcolor="#AED6F1"];
+  CATEGORIA; PAIS; PRODUCTO; MATERIAL; FUENTE; IMPACTO_AMBIENTAL;
+  REUTILIZABLE [label="PRODUCTO_REUTILIZABLE"]; DESECHABLE [label="PRODUCTO_DESECHABLE"];
+  // relaciones
+  node [shape=diamond, style=filled, fillcolor="#F9E79F"];
+  PERTENECE; ORIGINA; COMPONE; REGISTRA; DOCUMENTA;
+  // ISA
+  ISA [shape=circle, label="d", fillcolor="#FADBD8", style=filled, width=0.4];
+  // atributos
+  node [shape=ellipse, style=filled, fillcolor="#D5F5E3"];
+  c1 [label=<<u>id_categoria</u>>]; c2 [label="nombre"];
+  p0 [label=<<u>id_pais</u>>]; p1 [label="nombre"];
+  r1 [label=<<u>id_producto</u>>]; r2 [label="nombre"]; r3 [label="marca"]; r4 [label="precio_aproximado"]; r5 [label="vida_util"]; r6 [label="activo"];
+  m1 [label=<<u>id_material</u>>]; m2 [label="nombre"]; m3 [label="tipo"]; m4 [label="reciclable"];
+  f1 [label=<<u>id_fuente</u>>]; f2 [label="nombre"]; f3 [label="tipo"]; f4 [label="url"];
+  i1 [label=<<u>id_impacto</u>>]; i2 [label="consumo_agua"]; i3 [label="consumo_energia"]; i4 [label="emisiones_co2"]; i5 [label="residuos_generados"]; i6 [label="nivel_impacto"];
+  u1 [label="numero_reutilizaciones"]; u2 [label="requiere_mantenimiento"];
+  d1 [label="tiempo_descomposicion_anios"]; d2 [label="genera_residuos"];
+  CATEGORIA -- {c1 c2}; PAIS -- {p0 p1}; PRODUCTO -- {r1 r2 r3 r4 r5 r6};
+  MATERIAL -- {m1 m2 m3 m4}; FUENTE -- {f1 f2 f3 f4}; IMPACTO_AMBIENTAL -- {i1 i2 i3 i4 i5 i6};
+  REUTILIZABLE -- {u1 u2}; DESECHABLE -- {d1 d2};
+  // relaciones con cardinalidad (doble linea = participacion total)
+  edge [fontname="Helvetica", fontsize=12, fontcolor="#C0392B"];
+  CATEGORIA -- PERTENECE [label="1"]; PERTENECE -- PRODUCTO [label="N", color="black:invis:black"];
+  PAIS -- ORIGINA [label="1"]; ORIGINA -- PRODUCTO [label="N"];
+  PRODUCTO -- COMPONE [label="N"]; COMPONE -- MATERIAL [label="M"];
+  PRODUCTO -- REGISTRA [label="1"]; REGISTRA -- IMPACTO_AMBIENTAL [label="N", color="black:invis:black"];
+  FUENTE -- DOCUMENTA [label="1"]; DOCUMENTA -- IMPACTO_AMBIENTAL [label="N", color="black:invis:black"];
+  // especializacion parcial (linea simple) y disjunta (d)
+  PRODUCTO -- ISA [label="parcial"]; ISA -- REUTILIZABLE [label="⊂"]; ISA -- DESECHABLE [label="⊂"];
+}

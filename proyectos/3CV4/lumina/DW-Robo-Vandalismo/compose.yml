@@ -1,0 +1,17 @@
+services:
+  postgres_dw:
+    image: postgres:18
+    container_name: dw_robos_pg
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in a local .env file}
+      POSTGRES_DB: dw_robo
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata_18_robos:/var/lib/postgresql
+      - ./datos:/datos
+
+volumes:
+  pgdata_18_robos:

@@ -1,0 +1,15 @@
+flowchart TD
+    U["User - Computer or smartphone"]
+
+    subgraph R["Render - Docker"]
+        F["Frontend - HTML, CSS, JavaScript"]
+        B["Backend - Apache and PHP"]
+        F --> B
+    end
+
+    subgraph N["Neon Cloud"]
+        D[("PostgreSQL Database")]
+    end
+
+    U -->|HTTPS| F
+    B <-->|SQL / TLS| D

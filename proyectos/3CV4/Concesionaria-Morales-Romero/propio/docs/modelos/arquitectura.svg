@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1260" viewBox="0 0 2200 1260" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="100%" height="100%" fill="#121212"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f2f2f2"/></marker></defs>
+<text x="70" y="62" font-size="26" font-weight="700" text-anchor="start" fill="#ffffff">Arquitectura de despliegue – Concesionaria de venta y renta de automóviles</text>
+<rect x="70" y="120" width="340" height="130" rx="8" fill="#121212" stroke="#f2f2f2" stroke-width="1.6"/>
+<rect x="70" y="120" width="340" height="38" rx="8" fill="#2d2d2d" stroke="#f2f2f2" stroke-width="1.6"/>
+<rect x="71" y="142" width="338" height="16" fill="#2d2d2d"/>
+<line x1="70" y1="158" x2="410" y2="158" stroke="#f2f2f2" stroke-width="1.6"/>
+<text x="240.0" y="145" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">GitHub Pages</text>
+<text x="240.0" y="186" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Landing page estática (HTML y CSS)</text>
+<text x="240.0" y="208" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">romerosj26.github.io/Proyecto-BDD</text>
+<text x="240.0" y="230" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Enlaza a la aplicación y a los diagramas</text>
+<rect x="70" y="400" width="340" height="190" rx="8" fill="#121212" stroke="#f2f2f2" stroke-width="1.6"/>
+<rect x="70" y="400" width="340" height="38" rx="8" fill="#2d2d2d" stroke="#f2f2f2" stroke-width="1.6"/>
+<rect x="71" y="422" width="338" height="16" fill="#2d2d2d"/>
+<line x1="70" y1="438" x2="410" y2="438" stroke="#f2f2f2" stroke-width="1.6"/>
+<text x="240.0" y="425" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">Navegador del usuario</text>
+<text x="240.0" y="466" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Desde cualquier red de Internet</text>
+<text x="240.0" y="488" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Computadora o celular</text>
+<text x="240.0" y="510" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Ejecuta el JavaScript del sitio</text>
+<text x="240.0" y="532" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">(módulos ES, fetch)</text>
+<rect x="570" y="150" width="880" height="800" rx="12" fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-dasharray="10 7"/>
+<text x="1010.0" y="182" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff">Render · Web Service «concesionaria-ipn» · Oregon (US West)</text>
+<text x="1010.0" y="204" font-size="12" font-weight="400" text-anchor="middle" fill="#b5b5b5">Plan gratuito · el servicio se despliega desde el Dockerfile del repositorio</text>
+<rect x="620" y="235" width="780" height="150" rx="8" fill="#121212" stroke="#f2f2f2" stroke-width="1.6"/>
+<rect x="620" y="235" width="780" height="38" rx="8" fill="#2d2d2d" stroke="#f2f2f2" stroke-width="1.6"/>
+<rect x="621" y="257" width="778" height="16" fill="#2d2d2d"/>
+<line x1="620" y1="273" x2="1400" y2="273" stroke="#f2f2f2" stroke-width="1.6"/>
+<text x="1010.0" y="260" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">Entrada del tráfico de Internet · proxy HTTPS de Render</text>
+<text x="1010.0" y="301" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Puerto 443 · certificado TLS administrado por Render</text>
+<text x="1010.0" y="323" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Dominio: concesionaria-ipn.onrender.com (subdominio de onrender.com)</text>
+<text x="1010.0" y="345" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">DNS administrado por Render · sin dominio propio, túnel ni reenvío de puertos</text>
+<text x="1010.0" y="367" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Comprobación de salud: GET /salud</text>
+<rect x="620" y="440" width="780" height="450" rx="8" fill="#121212" stroke="#f2f2f2" stroke-width="1.6"/>
+<rect x="620" y="440" width="780" height="38" rx="8" fill="#2d2d2d" stroke="#f2f2f2" stroke-width="1.6"/>
+<rect x="621" y="462" width="778" height="16" fill="#2d2d2d"/>
+<line x1="620" y1="478" x2="1400" y2="478" stroke="#f2f2f2" stroke-width="1.6"/>
+<text x="1010.0" y="465" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">Contenedor Docker · imagen base python:3.12-slim</text>
+<text x="1010" y="500" font-size="12" font-weight="400" text-anchor="middle" fill="#b5b5b5">Un solo proceso: Uvicorn ejecuta la API y también sirve el sitio web</text>
+<rect x="650" y="530" width="310" height="270" rx="8" fill="#121212" stroke="#f2f2f2" stroke-width="1.6"/>
+<rect x="650" y="530" width="310" height="38" rx="8" fill="#2d2d2d" stroke="#f2f2f2" stroke-width="1.6"/>
+<rect x="651" y="552" width="308" height="16" fill="#2d2d2d"/>
+<line x1="650" y1="568" x2="960" y2="568" stroke="#f2f2f2" stroke-width="1.6"/>
+<text x="805.0" y="555" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">Sitio web (frontend)</text>
+<text x="805.0" y="596" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">HTML, CSS y JavaScript</text>
+<text x="805.0" y="618" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">módulos ES, sin framework</text>
+<text x="805.0" y="640" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Servido por StaticFiles</text>
+<text x="805.0" y="662" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">de Starlette 1.10.0</text>
+<text x="805.0" y="684" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Pantallas: inicio de sesión,</text>
+<text x="805.0" y="706" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">clientes, vehículos, ventas,</text>
+<text x="805.0" y="728" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">rentas, dashboard</text>
+<rect x="1060" y="530" width="310" height="270" rx="8" fill="#121212" stroke="#f2f2f2" stroke-width="1.6"/>
+<rect x="1060" y="530" width="310" height="38" rx="8" fill="#2d2d2d" stroke="#f2f2f2" stroke-width="1.6"/>
+<rect x="1061" y="552" width="308" height="16" fill="#2d2d2d"/>
+<line x1="1060" y1="568" x2="1370" y2="568" stroke="#f2f2f2" stroke-width="1.6"/>
+<text x="1215.0" y="555" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">API REST (backend)</text>
+<text x="1215.0" y="596" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">FastAPI 0.165.0</text>
+<text x="1215.0" y="618" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Uvicorn 0.54.0 · Pydantic 2.14.4</text>
+<text x="1215.0" y="640" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Autenticación JWT (PyJWT)</text>
+<text x="1215.0" y="662" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">y hash de contraseña Argon2</text>
+<text x="1215.0" y="684" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Rutas (entre otras): /api/auth,</text>
+<text x="1215.0" y="706" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">/clientes, /vehiculos, /ventas, /rentas,</text>
+<text x="1215.0" y="728" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">/salud y /db-check</text>
+<text x="1215.0" y="750" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Conexión con psycopg 3.3.9</text>
+<text x="1010" y="850" font-size="12" font-weight="400" text-anchor="middle" fill="#b5b5b5">Variables secretas de entorno: DATABASE_URL, JWT_SECRET_KEY, PORT</text>
+<rect x="1640" y="330" width="490" height="460" rx="12" fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-dasharray="10 7"/>
+<text x="1885.0" y="362" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff">Neon · AWS US East 1 (N. Virginia)</text>
+<text x="1885.0" y="384" font-size="12" font-weight="400" text-anchor="middle" fill="#b5b5b5">PostgreSQL administrado · acceso con credenciales y TLS</text>
+<rect x="1680" y="410" width="410" height="330" rx="8" fill="#121212" stroke="#f2f2f2" stroke-width="1.6"/>
+<rect x="1680" y="410" width="410" height="38" rx="8" fill="#2d2d2d" stroke="#f2f2f2" stroke-width="1.6"/>
+<rect x="1681" y="432" width="408" height="16" fill="#2d2d2d"/>
+<line x1="1680" y1="448" x2="2090" y2="448" stroke="#f2f2f2" stroke-width="1.6"/>
+<text x="1885.0" y="435" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">PostgreSQL 18.7</text>
+<text x="1885.0" y="476" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Base de datos ProyectoBDD</text>
+<text x="1885.0" y="498" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">15 tablas con claves, CHECK, UNIQUE</text>
+<text x="1885.0" y="520" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">y restricción de exclusión</text>
+<text x="1885.0" y="542" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Disparadores: trg_venta_total,</text>
+<text x="1885.0" y="564" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">trg_renta_validar, auditoría</text>
+<text x="1885.0" y="586" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Rol de aplicación con permisos</text>
+<text x="1885.0" y="608" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">limitados</text>
+<rect x="620" y="1040" width="380" height="170" rx="8" fill="#121212" stroke="#f2f2f2" stroke-width="1.6"/>
+<rect x="620" y="1040" width="380" height="38" rx="8" fill="#2d2d2d" stroke="#f2f2f2" stroke-width="1.6"/>
+<rect x="621" y="1062" width="378" height="16" fill="#2d2d2d"/>
+<line x1="620" y1="1078" x2="1000" y2="1078" stroke="#f2f2f2" stroke-width="1.6"/>
+<text x="810.0" y="1065" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">GitHub · romerosj26/Proyecto-BDD</text>
+<text x="810.0" y="1106" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Rama main</text>
+<text x="810.0" y="1128" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Dockerfile, render.yaml</text>
+<text x="810.0" y="1150" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Scripts SQL y migraciones</text>
+<rect x="1100" y="1040" width="500" height="170" rx="8" fill="#121212" stroke="#f2f2f2" stroke-width="1.6"/>
+<rect x="1100" y="1040" width="500" height="38" rx="8" fill="#2d2d2d" stroke="#f2f2f2" stroke-width="1.6"/>
+<rect x="1101" y="1062" width="498" height="16" fill="#2d2d2d"/>
+<line x1="1100" y1="1078" x2="1600" y2="1078" stroke="#f2f2f2" stroke-width="1.6"/>
+<text x="1350.0" y="1065" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">Equipo de desarrollo (Windows)</text>
+<text x="1350.0" y="1106" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Docker Desktop · Docker Compose v2</text>
+<text x="1350.0" y="1128" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">PostgreSQL 16 local para pruebas y consultas</text>
+<text x="1350.0" y="1150" font-size="13" font-weight="400" text-anchor="middle" fill="#ffffff">Servicio cargar-nube: carga el esquema en Neon</text>
+<polyline points="410,480 620,330" fill="none" stroke="#f2f2f2" stroke-width="1.6" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="440" y="540" font-size="13" font-weight="700" text-anchor="middle" fill="#e0b04a">① HTTPS (TLS)</text>
+<text x="440" y="557" font-size="13" font-weight="700" text-anchor="middle" fill="#e0b04a">peticiones</text>
+<polyline points="1010,385 1010,440" fill="none" stroke="#f2f2f2" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="1140" y="418" font-size="13" font-weight="700" text-anchor="middle" fill="#e0b04a">② reenvía al contenedor</text>
+<polyline points="960,665 1060,665" fill="none" stroke="#f2f2f2" stroke-width="1.6" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="1010" y="632" font-size="13" font-weight="700" text-anchor="middle" fill="#e0b04a">③ fetch</text>
+<text x="1010" y="649" font-size="13" font-weight="700" text-anchor="middle" fill="#e0b04a">JSON + JWT</text>
+<polyline points="1370,640 1680,560" fill="none" stroke="#f2f2f2" stroke-width="1.6" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="1535" y="560" font-size="13" font-weight="700" text-anchor="middle" fill="#e0b04a">④ SQL sobre TLS</text>
+<text x="1535" y="577" font-size="13" font-weight="700" text-anchor="middle" fill="#e0b04a">(psycopg)</text>
+<polyline points="240,400 240,250" fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-dasharray="8 6" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="330" y="330" font-size="13" font-weight="700" text-anchor="middle" fill="#e0b04a">abre la landing</text>
+<polyline points="810,1040 810,950" fill="none" stroke="#f2f2f2" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="960" y="985" font-size="13" font-weight="700" text-anchor="middle" fill="#e0b04a">despliegue automático:</text>
+<text x="960" y="1002" font-size="13" font-weight="700" text-anchor="middle" fill="#e0b04a">construye el Dockerfile</text>
+<polyline points="1600,1125 1885,1125 1885,790" fill="none" stroke="#f2f2f2" stroke-width="1.6" stroke-dasharray="8 6" marker-end="url(#a)"/>
+<text x="1750" y="1085" font-size="13" font-weight="700" text-anchor="middle" fill="#e0b04a">carga inicial del esquema</text>
+<text x="1750" y="1102" font-size="13" font-weight="700" text-anchor="middle" fill="#e0b04a">y los datos (cargar-nube)</text>
+<polyline points="1000,1125 1100,1125" fill="none" stroke="#f2f2f2" stroke-width="1.6" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="1050" y="1108" font-size="13" font-weight="700" text-anchor="middle" fill="#e0b04a">git push</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2MjE0ODBlOS00NWIwLTQyNzEtYTY5NS1lNDkwMGNlOTZiYTYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGEpQyniLtgDsr0BfTVn+xoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkY2RmN2FhNy0zY2U1LTQxY2EtOTAzYS1mMDcxZjA3NGZjMDlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoivNIQYUWG0bKQUN9UMpnDwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg1erzwbdr1Yg5PbUOstSmu9RiN126drEew9fhcKDtw6ekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaE9+v0zpStEzfWiR2UgsyFAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPuJyo60H4ojVyLqZOFN+rHzUUQqZzB9rXuZuNOzjU4HZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTZ9Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjYyMTQ4MGU5LTQ1YjAtNDI3MS1hNjk1LWU0OTAwY2U5NmJhNi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjEzMGE4NGU4LWJmNTEtNGJhNS1iNWJmLTUwMmI0MDNhNDEzNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDV6vPBt2vViDk9tQ6y1Ka71GI3Xbp2sR7D1+FwoO3Dp6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggudN5WK66Zt4Z+xVSAqefTqctYwjA+iMO+JmJOEpz+tCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgghGWnj/RcIaHJl+GZClzbc/2flZVuYwhJsz+vui6HEfF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQH24O4LGZiExra+noTFUvNGG89Z6mCICtXrMcWWWrcXioS9jiT1GFFttzm4qi+yO1z2zbgU4SBSVwsPsUN0ac/o=</c2pa:manifest></metadata></svg>

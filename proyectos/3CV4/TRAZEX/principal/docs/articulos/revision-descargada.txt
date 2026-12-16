@@ -1,0 +1,9 @@
+origin	https://github.com/gabrielhuav/Data_Warehouse_static.git (fetch)
+origin	https://github.com/gabrielhuav/Data_Warehouse_static.git (push)
+commit c4de86d76106ba6ad37b4016109cf37bfc6da1d4
+Author:     Gabriel Hurtado <contacto omitido>
+AuthorDate: Sun Aug 9 16:48:24 2026 -0600
+Commit:     Gabriel Hurtado <contacto omitido>
+CommitDate: Sun Aug 9 16:48:24 2026 -0600
+
+    Freeze ICOKG 2026 artifact v1.5

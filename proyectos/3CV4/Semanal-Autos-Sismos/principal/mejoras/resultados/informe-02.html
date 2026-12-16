@@ -1,0 +1,23 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Cómo cambia la comparación al filtrar?</title><style>
+*{box-sizing:border-box}
+html{background:#f2f6f6}body{max-width:1060px;margin:30px auto;padding:0 24px}
+main{display:block;background-color:white;border-top:7px solid #106553;padding:25px 34px 28px}
+body,table{font-family:Arial,sans-serif;color:#16363f;font-size:17px;line-height:1.4}
+h1{font-size:32px;color:#173942;margin:7px 0 8px}
+.kicker{font-size:14px;letter-spacing:1.4px;color:#106553;font-weight:bold;margin:0}
+p{margin:8px 0 16px}b,strong{color:#095b50}
+table{width:100%;border-collapse:collapse;margin:14px 0}
+th{color:#15483e;background-color:#e4f0ee;text-align:left;font-weight:normal;font-size:16px}
+th,td{padding:9px 8px;border-bottom:1px solid #cedfdf}
+.alt td{background-color:#edf6f4}td.num,th.num{text-align:right}
+.val{font-size:31px;font-weight:bold;line-height:1.15;color:#135e52}
+.cards td{background-color:#f0f7f6;border-right:4px solid white;border-bottom:0}
+.hint{font-size:16px;color:#355766;padding-left:13px;border-left:4px solid #deaa55;margin:18px 0 12px}
+.foot{font-family:monospace;font-size:13px;color:#45646f;margin-bottom:0}
+@media(max-width:690px){body{margin:0;padding:0}main{padding:16px 12px}table,th{font-size:13px}th,td{padding:6px 3px}h1,.val{font-size:24px}div{overflow-x:auto}}
+</style></head><body><main>
+<p class="kicker">SISMOS &nbsp; / &nbsp; MÉXICO &nbsp; / &nbsp; 2016–2025 &nbsp; / &nbsp; M ≥ 4.5 &nbsp; / &nbsp; 02</p>
+<h1>¿Cómo cambia la comparación al filtrar?</h1><p>El SSN registra 1780 de 1780 filas sin tipo de magnitud. En el USGS faltan 0 de 1256. Se conserva el valor de origen.</p><table class="cards"><tr><td><span class="val">3036</span><br>registros fuente</td><td><span class="val">889</span><br>pares de partida</td><td><span class="val">783</span><br>mismo año y celda</td></tr></table><div><table><tr><th>Escenario</th><th class="num">Pares</th><th class="num">Fuera</th><th class="num">Roles iguales</th><th class="num">Acuerdo</th><th class="num">Jaccard</th></tr><tr><td>Base</td><td class="num">889</td><td class="num">0</td><td class="num">772</td><td class="num">86.84%</td><td class="num">0.4130</td></tr><tr class="alt"><td>Mismo año y celda</td><td class="num">783</td><td class="num">106</td><td class="num">684</td><td class="num">87.36%</td><td class="num">0.3884</td></tr><tr><td>Además, mismo tipo conocido</td><td class="num">0</td><td class="num">889</td><td class="num">0</td><td class="num">N/D</td><td class="num">N/D</td></tr></table></div><p class="hint">El año se toma en UTC y la celda mide 2° por 2°. Exigir un tipo conocido e igual deja cero pares. N/D significa que falta un denominador para comparar.</p><p class="foot">SQLite · perfil / cobertura / escenarios · datos 61bdf734d7</p>
+</main></body></html>

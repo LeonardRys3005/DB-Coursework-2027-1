@@ -1,0 +1,50 @@
+flowchart TB
+  subgraph GEN["Generalizacion / Especializacion (Usuarios y Roles)"]
+    USR["<b>usuarios</b><br/>PK id_usuario · UNIQUE correo, usuario<br/>rol (Director..Alumno)<br/>FK id_docente (UNIQUE) · FK id_alumno (UNIQUE)"]
+    DOC["<b>docentes</b><br/>PK id_docente · UNIQUE num_empleado, correo"]
+    ALU["<b>alumnos</b><br/>PK id_alumno · UNIQUE curp"]
+    PER["<b>personal</b><br/>PK id_empleado · UNIQUE clave_empleado<br/>puesto (Docente titular, Enfermeria, Cafeteria, Mantenimiento...)"]
+    TUT["<b>tutores</b><br/>PK id_tutor · UNIQUE correo · parentesco"]
+  end
+
+  subgraph ACAD["Nucleo Academico y Espacios"]
+    CIC["<b>ciclos_escolares</b><br/>PK / ciclo_escolar"]
+    GRP["<b>grupos</b><br/>PK id_grupo · grado, letra, ciclo_escolar<br/>FK id_salon (UNIQUE)"]
+    SAL["<b>salones</b><br/>PK id_salon · UNIQUE clave_salon, codigo_svg<br/>planta, capacidad"]
+    MAT["<b>materias</b><br/>PK id_materia · UNIQUE clave_materia, grado_sugerido"]
+    HOR["<b>horarios</b><br/>PK id_horario · FK id_grupo, id_salon, id_materia<br/>dia_semana, hora_inicio, hora_fin"]
+    CAL["<b>calificaciones</b><br/>PK id_calificacion · FK id_alumno, id_materia<br/>calificacion, creditos, ciclo_escolar"]
+  end
+
+  subgraph MOD["Modulos Operativos y Comunicacion"]
+    AT_TUT["<b>alumno_tutores</b><br/>PK (id_alumno, id_tutor) · FK id_tutor (UNIQUE)"]
+    PAG["<b>pagos_colegiatura</b><br/>PK id_pago · FK id_alumno, id_periodo<br/>UNIQUE referencia · monto_pagado, metodo_pago, estatus"]
+    PER_P["<b>periodos_colegiatura</b><br/>PK id_periodo · UNIQUE nombre_periodo"]
+    ENF["<b>registros_enfermeria</b><br/>PK id_atencion · FK id_alumno<br/>estatus (En observacion, Atendido, Canalizado)"]
+    CAF["<b>ventas_cafeteria</b><br/>PK id_venta · UNIQUE folio · total"]
+    MANT["<b>reportes_mantenimiento</b><br/>PK id_reporte · UNIQUE folio · FK id_salon<br/>estado (Pendiente, En proceso, Completado)"]
+    REC["<b>recados</b><br/>PK id_recado · FK id_grupo, id_alumno, id_tutor<br/>tipo, estatus"]
+    RESP["<b>recado_respuestas</b><br/>PK id_respuesta · FK id_recado, id_alumno<br/>estado_respuesta"]
+  end
+
+  USR -.->|"especializa (0..1)"| DOC
+  USR -.->|"especializa (0..1)"| ALU
+  DOC --- PER
+  ALU --- AT_TUT
+  TUT --- AT_TUT
+  ALU --- CAL
+  MAT --- CAL
+  ALU --- PAG
+  PER_P --- PAG
+  ALU --- ENF
+  GRP --- HOR
+  SAL --- HOR
+  MAT --- HOR
+  SAL --- GRP
+  SAL --- MANT
+  GRP --- REC
+  ALU --- REC
+  TUT --- REC
+  REC --- RESP
+  ALU --- RESP
+  CIC --- GRP

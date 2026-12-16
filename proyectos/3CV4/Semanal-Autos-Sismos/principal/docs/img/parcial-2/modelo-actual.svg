@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="770" viewBox="0 0 1450 770" font-family="Inter, Arial, sans-serif" role="img"><title>Sismos R3 · modelo relacional</title><desc>Claves de las tres tablas de la instantánea SQLite del explorador.</desc><rect width="100%" height="100%" fill="#fff"/>
+<rect x="0" y="0" width="1450" height="8" rx="0" fill="#09685b" stroke="none"/>
+<text  x="49" y="53" text-anchor="start" font-size="18" font-weight="700" fill="#09685b">SISMOS     /     OBSERVATORIO     /     SQLITE EN EL NAVEGADOR</text>
+<text  x="48" y="107" text-anchor="start" font-size="40" font-weight="700" fill="#103043">Cómo se identifica cada registro de origen</text>
+<text  x="49" y="149" text-anchor="start" font-size="22" font-weight="400" fill="#415e68">La vista resume las columnas del explorador. Ambas flechas apuntan al catálogo de procedencia.</text>
+<rect x="48" y="199" width="419" height="334" rx="9" fill="#f3f7f8" stroke="none"/>
+<rect x="48" y="199" width="419" height="63" rx="7" fill="#103043" stroke="none"/>
+<text font-family="DejaVu Sans Mono, monospace" x="68" y="240" text-anchor="start" font-size="26" font-weight="700" fill="white">records</text>
+<text font-family="DejaVu Sans Mono, monospace" x="63" y="305" text-anchor="start" font-size="21" font-weight="700" fill="#09685b">PK   row_no</text>
+<text font-family="DejaVu Sans Mono, monospace" x="63" y="344" text-anchor="start" font-size="21" font-weight="700" fill="#09685b">FK   catalogue_id</text>
+<text font-family="DejaVu Sans Mono, monospace" x="63" y="383" text-anchor="start" font-size="21" font-weight="400" fill="#193e4b">     record_key, event_id</text>
+<text font-family="DejaVu Sans Mono, monospace" x="63" y="422" text-anchor="start" font-size="21" font-weight="400" fill="#193e4b">     year, mag, mag_type</text>
+<text font-family="DejaVu Sans Mono, monospace" x="63" y="461" text-anchor="start" font-size="21" font-weight="400" fill="#193e4b">     provider, time</text>
+<text font-family="DejaVu Sans Mono, monospace" x="63" y="500" text-anchor="start" font-size="21" font-weight="400" fill="#193e4b">     exact_group_key</text>
+<rect x="539" y="199" width="371" height="334" rx="9" fill="#f3f7f8" stroke="none"/>
+<rect x="539" y="199" width="371" height="63" rx="7" fill="#09685b" stroke="none"/>
+<text font-family="DejaVu Sans Mono, monospace" x="559" y="240" text-anchor="start" font-size="26" font-weight="700" fill="white">catalogs</text>
+<text font-family="DejaVu Sans Mono, monospace" x="554" y="305" text-anchor="start" font-size="21" font-weight="700" fill="#09685b">PK   catalogue_id</text>
+<text font-family="DejaVu Sans Mono, monospace" x="554" y="344" text-anchor="start" font-size="21" font-weight="400" fill="#193e4b">     label, provider</text>
+<text font-family="DejaVu Sans Mono, monospace" x="554" y="383" text-anchor="start" font-size="21" font-weight="400" fill="#193e4b">     snapshot</text>
+<text font-family="DejaVu Sans Mono, monospace" x="554" y="422" text-anchor="start" font-size="21" font-weight="400" fill="#193e4b">     source_hash</text>
+<text font-family="DejaVu Sans Mono, monospace" x="554" y="461" text-anchor="start" font-size="21" font-weight="400" fill="#193e4b">     manifest_hash</text>
+<text font-family="DejaVu Sans Mono, monospace" x="554" y="500" text-anchor="start" font-size="21" font-weight="400" fill="#193e4b">     identifier_kind</text>
+<rect x="984" y="199" width="417" height="334" rx="9" fill="#f3f7f8" stroke="none"/>
+<rect x="984" y="199" width="417" height="63" rx="7" fill="#103043" stroke="none"/>
+<text font-family="DejaVu Sans Mono, monospace" x="1004" y="240" text-anchor="start" font-size="26" font-weight="700" fill="white">exact_membership</text>
+<text font-family="DejaVu Sans Mono, monospace" x="999" y="305" text-anchor="start" font-size="21" font-weight="700" fill="#09685b">PK   member_key</text>
+<text font-family="DejaVu Sans Mono, monospace" x="999" y="344" text-anchor="start" font-size="21" font-weight="700" fill="#09685b">FK   catalogue_id</text>
+<text font-family="DejaVu Sans Mono, monospace" x="999" y="383" text-anchor="start" font-size="21" font-weight="400" fill="#193e4b">     group_key</text>
+<text font-family="DejaVu Sans Mono, monospace" x="999" y="422" text-anchor="start" font-size="21" font-weight="400" fill="#193e4b">     representative_key</text>
+<text font-family="DejaVu Sans Mono, monospace" x="999" y="461" text-anchor="start" font-size="21" font-weight="400" fill="#193e4b">     source_event_id</text>
+<path d="M469 338H529" fill="none" stroke="#09685b" stroke-width="3"/><path d="M519 330l15 8 -15 8z" fill="#09685b"/>
+<path d="M983 338H920" stroke="#09685b" stroke-width="3"/><path d="M933 330l-15 8 15 8z" fill="#09685b"/>
+<text  x="48" y="588" text-anchor="start" font-size="23" font-weight="700" fill="#09685b">Qué determina la clave</text>
+<text  x="48" y="625" text-anchor="start" font-size="22" font-weight="400" fill="#193e4b">catalogue_id determina la etiqueta y la versión de la fuente. row_no identifica una fila de la selección activa.</text>
+<text  x="48" y="664" text-anchor="start" font-size="22" font-weight="400" fill="#193e4b">Dos fuentes pueden reportar el mismo evento. Para vincularlas se necesita evidencia adicional.</text>
+<text  x="48" y="727" text-anchor="start" font-size="19" font-weight="400" fill="#415e68">Fuente   system/dist/sql-explorer.js   ·   revisión 61bdf734   ·   PK = clave primaria   ·   FK = clave foránea</text>
+</svg>

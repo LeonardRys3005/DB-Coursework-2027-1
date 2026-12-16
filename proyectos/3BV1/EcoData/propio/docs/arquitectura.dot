@@ -1,0 +1,21 @@
+// Diagrama de despliegue de EcoData. Editable: graphviz (dot).
+digraph A {
+  graph [rankdir=LR, fontname="Helvetica", label="Arquitectura de despliegue · EcoData", labelloc=t, fontsize=20, nodesep=0.6, ranksep=0.9];
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, fillcolor="#FDFEFE"];
+  edge [fontname="Helvetica", fontsize=10];
+  usuario [label="Usuario\nnavegador web", shape=oval, fillcolor="#F9E79F"];
+  subgraph cluster_gh { label="GitHub Pages"; style="rounded,dashed"; landing [label="Landing page (HTML estático)\nlisie02.github.io/Practica-1-Modelo-entidad-relaci-n-"]; }
+  subgraph cluster_render { label="Render (nube) · ecodata-web.onrender.com"; style="rounded,filled"; fillcolor="#EBF5FB";
+    proxy [label="Proxy HTTPS de Render\n(entrada del tráfico de Internet,\ncertificado TLS, DNS *.onrender.com)", fillcolor="#D6EAF8"];
+    app [label="Servicio web Node.js >= 20 + Express 4.21\nserver.js (API y páginas) · pg 8.13\ntrust proxy · variables de entorno", fillcolor="#D6EAF8"]; }
+  subgraph cluster_db { label="SGBD"; style="rounded,filled"; fillcolor="#F5EEF8";
+    pg [label="PostgreSQL administrado\nbase ecodata · conexión con SSL\nrol ecodata_web (solo permisos necesarios)", shape=cylinder, fillcolor="#E8DAEF"]; }
+  subgraph cluster_dev { label="Desarrollo y pruebas (equipo local / GitHub Actions)"; style="rounded,dashed";
+    dc [label="Docker Compose\npostgres:18 + runner\n24 migraciones, consultas y pruebas"]; ci [label="GitHub Actions\nservicio postgres:18"]; }
+  usuario -> landing [label="HTTPS"];
+  landing -> proxy [label="enlace a la app"];
+  usuario -> proxy [label="HTTPS"];
+  proxy -> app [label="HTTP interno"];
+  app -> pg [label="TCP 5432 · node-postgres (pg)\ncadena de conexión en variable de entorno"];
+  dc -> ci [style=dashed, label="mismos scripts"];
+}

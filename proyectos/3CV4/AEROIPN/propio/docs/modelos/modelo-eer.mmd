@@ -1,0 +1,35 @@
+flowchart TD
+    P[PASAJERO]
+    R[RESERVACION]
+    PA[PAGO]
+    A[AEROLINEA]
+    AE[AERONAVE]
+    AP[AEROPUERTO]
+    V[VUELO]
+
+    P ---|1 a N| R
+    V ---|1 a N| R
+    R ---|1 a 0..1| PA
+    A ---|1 a N| V
+    AE ---|1 a N| V
+    AP ---|1 a N - Origen| V
+    AP ---|1 a N - Destino| V
+
+    V === S((d))
+    S --- VN[VUELO NACIONAL]
+    S --- VI[VUELO INTERNACIONAL]
+    S --- VC[VUELO CHARTER]
+
+    VN --- AN["requiere_identificacion"]
+    VI --- AI["pais_destino<br/>requiere_pasaporte"]
+    VC --- AC["empresa_contratante<br/>tipo_servicio"]
+
+    S -.- L["Especializacion total y disjunta<br/>Exactamente un subtipo por vuelo"]
+
+    classDef entity fill:#e3f0ff,stroke:#2563eb,color:#111827
+    classDef subtype fill:#dcfce7,stroke:#16a34a,color:#111827
+    classDef attribute fill:#f8fafc,stroke:#64748b,color:#111827
+
+    class P,R,PA,A,AE,AP,V entity
+    class VN,VI,VC subtype
+    class AN,AI,AC,L attribute

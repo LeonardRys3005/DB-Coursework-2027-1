@@ -1,0 +1,104 @@
+
+Project AEROIPN {
+  database_type: 'PostgreSQL'
+  Note: 'Flight reservation system - IPN ESCOM'
+}
+
+Table pasajero {
+  id_pasajero bigint [pk, increment]
+  nombre varchar(100) [not null]
+  correo varchar(150) [not null, unique]
+  telefono varchar(20)
+}
+
+Table aeropuerto {
+  codigo_iata char(3) [pk]
+  nombre varchar(150) [not null]
+  ciudad varchar(100) [not null]
+  estado varchar(100)
+  pais varchar(100) [not null]
+}
+
+Table aerolinea {
+  id_aerolinea bigint [pk, increment]
+  nombre varchar(100) [not null]
+  pais_origen varchar(100) [not null]
+  codigo_aerolinea varchar(10) [not null, unique]
+}
+
+Table aeronave {
+  id_aeronave bigint [pk, increment]
+  matricula varchar(20) [not null, unique]
+  fabricante varchar(80) [not null]
+  modelo varchar(80) [not null]
+  anio_fabricacion smallint
+}
+
+Table vuelo {
+  id_vuelo bigint [pk, increment]
+  numero_vuelo varchar(20) [not null]
+  fecha_salida date [not null]
+  hora_salida time [not null]
+  fecha_llegada date [not null]
+  hora_llegada time [not null]
+  capacidad integer [not null, note: 'Must be greater than zero']
+  estado varchar(20) [not null, default: 'programado']
+  origen_iata char(3) [not null]
+  destino_iata char(3) [not null]
+  id_aerolinea bigint [not null]
+  id_aeronave bigint [not null]
+
+  Note: 'Origin and destination must differ. States: programado, cancelado, finalizado. Total and disjoint specialization.'
+}
+
+Table reservacion {
+  id_reservacion bigint [pk, increment]
+  fecha_reservacion timestamp [not null, default: `CURRENT_TIMESTAMP`]
+  estado varchar(20) [not null, default: 'pendiente']
+  id_pasajero bigint [not null]
+  id_vuelo bigint [not null]
+
+  Note: 'States: pendiente, confirmada, cancelada. Partial unique index prevents duplicate active reservations. Availability is validated by a PostgreSQL trigger.'
+}
+
+Table pago {
+  id_pago bigint [pk, increment]
+  fecha_pago timestamp [not null, default: `CURRENT_TIMESTAMP`]
+  monto numeric(10,2) [not null, note: 'Must be greater than zero']
+  metodo_pago varchar(30) [not null]
+  estado_pago varchar(20) [not null, default: 'pendiente']
+  id_reservacion bigint [not null, unique]
+
+  Note: 'States: pendiente, pagado, rechazado, reembolsado.'
+}
+
+Table vuelo_nacional {
+  id_vuelo bigint [pk]
+  requiere_identificacion boolean [not null, default: true]
+}
+
+Table vuelo_internacional {
+  id_vuelo bigint [pk]
+  pais_destino varchar(100) [not null]
+  requiere_pasaporte boolean [not null, default: true]
+}
+
+Table vuelo_charter {
+  id_vuelo bigint [pk]
+  empresa_contratante varchar(150) [not null]
+  tipo_servicio varchar(80) [not null]
+}
+
+Ref: vuelo.origen_iata > aeropuerto.codigo_iata
+Ref: vuelo.destino_iata > aeropuerto.codigo_iata
+Ref: vuelo.id_aerolinea > aerolinea.id_aerolinea
+Ref: vuelo.id_aeronave > aeronave.id_aeronave
+
+Ref: reservacion.id_pasajero > pasajero.id_pasajero
+Ref: reservacion.id_vuelo > vuelo.id_vuelo
+
+Ref: reservacion.id_reservacion - pago.id_reservacion
+
+Ref: vuelo.id_vuelo - vuelo_nacional.id_vuelo [delete: cascade]
+Ref: vuelo.id_vuelo - vuelo_internacional.id_vuelo [delete: cascade]
+Ref: vuelo.id_vuelo - vuelo_charter.id_vuelo [delete: cascade]
